@@ -61,7 +61,7 @@ interface ContactLinkEntry {
     '[attr.inert]': 'busy() ? "" : null',
     '[attr.aria-busy]': 'busy()',
     class:
-      'relative flex min-w-0 flex-col gap-2 rounded-2xl border border-ink-100 bg-surface-card p-3 sm:p-4 shadow-[0_1px_2px_-1px_rgba(23,21,31,0.06),0_1px_3px_rgba(23,21,31,0.04)] transition-shadow hover:shadow-[0_2px_4px_-1px_rgba(23,21,31,0.08),0_4px_8px_rgba(23,21,31,0.05)]',
+      'panel-card relative flex min-w-0 flex-col gap-3 p-4 sm:p-5',
   },
 })
 export class ProfessionalCard {

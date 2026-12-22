@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
+import { MatIconModule } from '@angular/material/icon';
 import { RouterLink } from '@angular/router';
 import { SectionService } from '../../../guide/services/section.service';
 import { ResourceService } from '../../../resources/services/resource.service';
@@ -12,6 +13,7 @@ type ItemStatus = 'draft' | 'published' | 'paused';
 interface DashboardCard {
   key: string;
   label: string;
+  icon: string;
   total: number;
   published: number;
   draft: number;
@@ -21,7 +23,7 @@ interface DashboardCard {
 
 @Component({
   selector: 'app-dashboard',
-  imports: [RouterLink],
+  imports: [MatIconModule, RouterLink],
   templateUrl: './dashboard.page.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
@@ -39,25 +41,29 @@ export class DashboardPage {
       this.toCard(
         'sections',
         labels.sectionsLabel,
+        'menu_book',
         this.sectionService.sections(),
         '/guide/sections',
       ),
       this.toCard(
         'resources',
         labels.resourcesLabel,
+        'collections_bookmark',
         this.resourceService.resources(),
         '/resources',
       ),
-      this.toCard('news', labels.newsLabel, this.newsItemService.items(), '/news'),
+      this.toCard('news', labels.newsLabel, 'newspaper', this.newsItemService.items(), '/news'),
       this.toCard(
         'organizations',
         labels.organizationsLabel,
+        'groups',
         this.organizationService.organizations(),
         '/organizations',
       ),
       this.toCard(
         'professionals',
         labels.professionalsLabel,
+        'medical_services',
         this.professionalService.professionals(),
         '/professionals',
       ),
@@ -67,12 +73,14 @@ export class DashboardPage {
   private toCard(
     key: string,
     label: string,
+    icon: string,
     items: { status: ItemStatus }[],
     routerLink: string,
   ): DashboardCard {
     return {
       key,
       label,
+      icon,
       total: items.length,
       published: items.filter((item) => item.status === 'published').length,
       draft: items.filter((item) => item.status === 'draft').length,

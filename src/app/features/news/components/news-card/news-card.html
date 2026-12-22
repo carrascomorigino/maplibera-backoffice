@@ -1,4 +1,4 @@
-<div class="flex items-start justify-between gap-2">
+<div class="flex items-center justify-between gap-2">
   <div class="flex items-center gap-2">
     <mat-checkbox
       data-testid="select-checkbox"
@@ -8,7 +8,7 @@
     />
     <span
       data-testid="category-badge"
-      class="rounded-full bg-brand-50 px-2 py-1 text-xs font-medium text-brand-700"
+      class="rounded-full bg-brand-100 px-2.5 py-1 text-xs font-medium text-brand-700"
     >
       {{
         item().category === 'event'
@@ -32,23 +32,23 @@
 
 <p
   data-testid="news-title"
-  class="line-clamp-2 break-words font-medium text-ink-900"
+  class="line-clamp-2 break-words text-lg font-bold leading-6 text-ink-900"
   [attr.title]="translation()?.title"
 >
   {{ translation()?.title }}
 </p>
 <p class="line-clamp-3 break-words text-sm text-ink-500">{{ translation()?.subtitle }}</p>
 
-<p data-testid="published-at" class="text-xs text-ink-400">
+<p data-testid="published-at" class="text-xs text-ink-500">
   {{ language.t().news.newsList.publishedAtIndicator(item().publishedAt) }}
 </p>
 @if (item().category === 'event' && item().eventDate) {
-  <p data-testid="event-date" class="text-xs text-ink-400">
+  <p data-testid="event-date" class="text-xs text-ink-500">
     {{ language.t().news.newsList.eventDateIndicator(item().eventDate!) }}
   </p>
 }
 
-<p data-testid="country-availability-indicator" class="text-xs text-ink-400">
+<p data-testid="country-availability-indicator" class="text-xs text-ink-500">
   {{ countryAvailabilityIndicator() }}
 </p>
 

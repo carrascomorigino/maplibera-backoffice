@@ -22,7 +22,7 @@ export interface CarouselImage {
   templateUrl: './image-carousel.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
-    class: 'block aspect-square w-full',
+    class: 'block aspect-[4/3] w-full',
   },
 })
 export class ImageCarousel {

@@ -1,4 +1,5 @@
 import { Component, inject } from '@angular/core';
+import { NgOptimizedImage } from '@angular/common';
 import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { AuthService } from './core/auth/auth.service';
 import { LanguageService } from './core/i18n/language.service';
@@ -6,7 +7,7 @@ import { LanguageToggle } from './core/i18n/components/language-toggle/language-
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, LanguageToggle],
+  imports: [NgOptimizedImage, RouterOutlet, RouterLink, RouterLinkActive, LanguageToggle],
   templateUrl: './app.html',
   styleUrl: './app.css',
   host: {
