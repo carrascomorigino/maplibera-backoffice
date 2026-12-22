@@ -4,7 +4,7 @@
   class="flex h-full w-full min-w-0 max-w-full flex-col overflow-hidden sm:w-[26rem]"
 >
   <div class="flex min-w-0 flex-1 flex-col gap-4 overflow-y-auto overflow-x-hidden p-6">
-    <h2 class="text-lg font-semibold tracking-tight text-ink-900">
+    <h2 class="headline headline-sm">
       {{
         professional()
           ? language.t().professionals.professionalForm.editHeading
@@ -14,7 +14,7 @@
 
     <span
       data-testid="working-language-indicator"
-      class="w-fit rounded-full bg-brand-50 px-2 py-1 text-xs font-medium text-brand-700"
+      class="w-fit rounded-full bg-brand-100 px-2.5 py-1 text-xs font-medium text-brand-700"
     >
       {{
         language
@@ -160,7 +160,7 @@
             id="country-select"
             data-testid="country-select"
             formControlName="countryCode"
-            class="rounded-lg border border-ink-300 bg-surface-sunken p-2 text-ink-900 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-200"
+            class="rounded-lg border border-ink-400 bg-surface-card p-3 text-ink-900 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30"
           >
             <option [value]="null"></option>
             @for (option of countryOptions; track option.code) {
@@ -244,7 +244,7 @@
     }
   </div>
 
-  <div class="flex gap-2 border-t border-ink-100 bg-surface-muted p-6">
+  <div class="flex flex-wrap gap-2 border-t border-ink-900/12 bg-surface p-4 sm:px-6">
     <button
       mat-flat-button
       type="button"

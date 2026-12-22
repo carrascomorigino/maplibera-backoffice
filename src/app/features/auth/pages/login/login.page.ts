@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
+import { NgOptimizedImage } from '@angular/common';
 import { ActivatedRoute, Router } from '@angular/router';
 import { MatButtonModule } from '@angular/material/button';
 import { AuthService } from '../../../../core/auth/auth.service';
@@ -8,7 +9,7 @@ import { LanguageService } from '../../../../core/i18n/language.service';
 /** Google is the only sign-in method; admins are Google accounts with a `role: 'admin'` claim. */
 @Component({
   selector: 'app-login',
-  imports: [MatButtonModule],
+  imports: [MatButtonModule, NgOptimizedImage],
   templateUrl: './login.page.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {

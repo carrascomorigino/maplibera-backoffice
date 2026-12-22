@@ -1,6 +1,7 @@
 <mat-button-toggle-group
   [value]="language.language()"
   aria-label="Language"
+  hideSingleSelectionIndicator
   (change)="onChange($event.value)"
 >
   <mat-button-toggle value="es" data-testid="language-toggle-es">ES</mat-button-toggle>

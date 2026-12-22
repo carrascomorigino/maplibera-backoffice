@@ -41,8 +41,61 @@ html {
   --mat-sys-outline: #6f7279;
   --mat-sys-outline-variant: #d4d3ca;
   --mat-sys-corner-full: 999px;
-  --mdc-outlined-button-container-shape: 12px;
-  --mdc-filled-button-container-shape: 12px;
+  --mat-sys-secondary-container: #e5f2f5;
+  --mat-sys-on-secondary-container: #25272c;
+  --mat-sys-surface-variant: #e5f2f5;
+
+  // Component shapes from the Mapagino web: 12px bold buttons, white inputs with a 12px
+  // corner, pill toggles with a borgona tint, 24px dialogs.
+  @include mat.button-overrides(
+    (
+      filled-container-shape: 12px,
+      filled-container-height: 48px,
+      filled-horizontal-padding: 20px,
+      filled-label-text-size: 16px,
+      filled-label-text-weight: 700,
+      filled-label-text-tracking: 0,
+      outlined-container-shape: 12px,
+      outlined-container-height: 48px,
+      outlined-horizontal-padding: 16px,
+      outlined-outline-color: #6f7279,
+      outlined-label-text-weight: 700,
+      outlined-label-text-tracking: 0,
+    )
+  );
+  @include mat.button-toggle-overrides(
+    (
+      shape: 999px,
+      height: 44px,
+      text-color: #25272c,
+      divider-color: #a9aaa8,
+      selected-state-background-color: rgb(115 12 53 / 0.1),
+      selected-state-text-color: #730c35,
+      label-text-weight: 500,
+    )
+  );
+  @include mat.form-field-overrides(
+    (
+      outlined-container-shape: 12px,
+    )
+  );
+  @include mat.sidenav-overrides(
+    (
+      container-background-color: #ffffff,
+      content-background-color: #f8f7db,
+      container-shape: 24px,
+    )
+  );
+  @include mat.dialog-overrides(
+    (
+      container-color: #ffffff,
+      container-shape: 24px,
+      subhead-font: (Anton, Impact, sans-serif),
+      subhead-size: 28px,
+      subhead-line-height: 32px,
+      subhead-weight: 400,
+    )
+  );
 }
 
 body {

@@ -53,12 +53,17 @@
   --font-sans: 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
 
-  --radius-xl: 12px; /* radius-md */
+  --radius-lg: 12px; /* radius-md: buttons, inputs */
+  --radius-xl: 12px;
   --radius-2xl: 16px; /* radius-lg: cards */
-  --radius-3xl: 24px; /* radius-xl: dialogs */
+  --radius-3xl: 24px; /* radius-xl: cards from sm up, dialogs */
+
+  --shadow-card: 0 1px 2px rgb(37 39 44 / 0.06), 0 8px 24px rgb(37 39 44 / 0.08);
 }
 
 html {
+  /* Native radios and checkboxes. */
+  accent-color: var(--color-primary);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -71,11 +76,70 @@ body {
   color: var(--color-brand-900);
 }
 
-/* Active nav link indicator — kept as a plain class (not a Tailwind arbitrary
-   utility) so it can be toggled via [class.x] without cascade-order collisions
-   against the sibling text-color utilities. */
-.shadow-nav-active {
-  box-shadow: inset 0 -2px 0 0 var(--color-brand-500);
+/* Shapes copied from the Mapagino web (style.css): .headline, .app-card, .feature-icon and the
+   header controls. Anton has one weight (400), so never add a font-weight utility to a headline. */
+@utility headline {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 5vw, 36px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--color-ink-900);
+}
+
+@utility headline-sm {
+  font-size: 28px;
+}
+
+@utility panel-card {
+  border: 1px solid rgb(37 39 44 / 0.12);
+  border-radius: 16px;
+  background-color: var(--color-surface-card);
+  box-shadow: var(--shadow-card);
+
+  @media (width >= 40rem) {
+    border-radius: 24px;
+  }
+}
+
+@utility icon-chip {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background-color: var(--color-brand-400);
+  color: var(--color-ink-900);
+}
+
+@utility nav-pill {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  height: 44px;
+  padding-inline: 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--color-ink-900);
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+
+  &:hover,
+  &.nav-pill-active {
+    background-color: rgb(115 12 53 / 0.1);
+    color: var(--color-primary);
+  }
+
+  &.nav-pill-active {
+    font-weight: 700;
+  }
 }
 
 /* Hides the native scrollbar on a scrollable element while keeping it
@@ -90,8 +154,27 @@ body {
   display: none;
 }
 
+/* Lets a long filter group scroll on phones; Material clips it by default. The `html` prefix
+   outranks Material's own single-class rule. */
+html .mat-button-toggle-group {
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
 /* Mapagino focus ring: solid 2px borgona with 2px offset. */
 :focus-visible {
   outline: 2px solid var(--color-primary);
   outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

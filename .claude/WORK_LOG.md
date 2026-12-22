@@ -12,6 +12,19 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-22 — Component shapes aligned with the Mapagino web
+
+The colors already came from the Mapagino tokens, but the shapes did not, so the app still looked like
+stock Material. The reference is `tokens.css` and `style.css` in the `mapagino` web repo.
+
+**Where to change things.** Material parts (buttons, toggles, fields, dialogs, drawers) are set with the
+`mat.*-overrides` mixins in `src/material-theme.scss`; the old `--mdc-*` variables had no effect in
+Material 21. Shared shapes are the `headline`, `panel-card`, `icon-chip` and `nav-pill` utilities in
+`src/styles.css`. Anton has one weight, so a font-weight utility on a headline gives fake bold.
+
+**Deliberately different from the web.** Card titles stay in Roboto with normal case, because editors
+must see the real capitals. The dark theme of the web is not ported.
+
 ## 2026-08-29 — Firebase Auth, token interceptor, and a real production backend URL
 
 The starting request was "replace localStorage with HTTP calls". That part was already done in

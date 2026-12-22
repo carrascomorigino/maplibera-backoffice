@@ -42,7 +42,7 @@ export class LanguageTags {
     if (!this.isTranslated(lang)) {
       return `${base} bg-ink-100 text-ink-500${selected}`;
     }
-    return `${base} bg-brand-50 text-brand-700${selected}`;
+    return `${base} bg-brand-100 text-brand-700${selected}`;
   }
 
   protected onTagClick(lang: ContentLanguage): void {

@@ -21,7 +21,7 @@
 
   <mat-drawer-content class="p-4 sm:p-6 md:p-8">
     <div class="mb-6 flex flex-wrap items-center justify-between gap-4">
-      <h1 class="font-display text-3xl uppercase tracking-wide text-ink-900">
+      <h1 class="headline">
         {{ language.t().professionals.professionalsList.heading }}
       </h1>
 
@@ -63,7 +63,7 @@
         @if (professionalsBySpecialty()[specialty].length === 0) {
           <p
             [attr.data-testid]="'empty-specialty-' + specialty"
-            class="rounded-xl border border-dashed border-ink-200 bg-surface-muted p-8 text-center text-sm text-ink-500"
+            class="rounded-2xl bg-surface-sunken p-8 text-center text-base text-ink-500"
           >
             {{ language.t().professionals.professionalsList.emptySpecialtyState }}
           </p>
@@ -72,7 +72,7 @@
             cdkDropList
             [cdkDropListData]="professionalsBySpecialty()[specialty]"
             class="grid gap-4"
-            style="grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr))"
+            style="grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr))"
             (cdkDropListDropped)="onDrop(specialty, $event)"
           >
             @for (professional of professionalsBySpecialty()[specialty]; track professional.slug) {
