@@ -2,7 +2,7 @@ import { ContentLanguage } from '../../guide/models/content-language.model';
 
 export type ResourceCategory = 'nutrition' | 'recipes' | 'multimedia' | 'apps';
 export type ResourceStatus = 'draft' | 'published' | 'paused';
-export type MultimediaType = 'documentary' | 'book' | 'podcast';
+export type MultimediaType = 'documentary' | 'movie' | 'series' | 'cartoon' | 'book' | 'podcast';
 
 interface ResourceBase {
   /** Stable backend identifier — unlike slug, this never changes on rename. */
@@ -63,6 +63,8 @@ export interface MultimediaResource extends ResourceBase {
   externalUrl: string;
   /** Absent on documents saved before the multi-image gallery was introduced. */
   images?: ResourceImage[];
+  /** Trailer or preview. */
+  videoUrl?: string;
   translations: Partial<Record<ContentLanguage, MultimediaTranslation>>;
 }
 

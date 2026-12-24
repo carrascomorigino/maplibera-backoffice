@@ -247,9 +247,13 @@ export interface Translations {
       multimedia: {
         mediaTypeLabel: string;
         mediaTypeDocumentary: string;
+        mediaTypeMovie: string;
+        mediaTypeSeries: string;
+        mediaTypeCartoon: string;
         mediaTypeBook: string;
         mediaTypePodcast: string;
         externalUrlLabel: string;
+        trailerUrlLabel: string;
       };
       apps: {
         appStoreUrlLabel: string;
@@ -272,6 +276,8 @@ export interface Translations {
       categoryBadgeEvent: string;
       publishedAtIndicator: (date: string) => string;
       eventDateIndicator: (date: string) => string;
+      pastEventBadge: string;
+      pastEventHint: string;
       countryAvailabilityIndicator: (countries: string) => string;
       countryAvailabilityWorldwide: string;
     };

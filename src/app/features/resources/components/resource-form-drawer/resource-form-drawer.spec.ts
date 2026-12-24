@@ -252,7 +252,7 @@ describe('ResourceFormDrawer', () => {
   });
 
   describe('video link', () => {
-    it.each(['nutrition', 'recipes', 'apps'] as const)(
+    it.each(['nutrition', 'recipes', 'multimedia', 'apps'] as const)(
       'shows the video link field for %s',
       (category) => {
         const fixture = createFixture(category);
@@ -262,12 +262,6 @@ describe('ResourceFormDrawer', () => {
         ).not.toBeNull();
       },
     );
-
-    it('hides the video link field for multimedia', () => {
-      const fixture = createFixture('multimedia');
-
-      expect(fixture.nativeElement.querySelector('input[formcontrolname="videoUrl"]')).toBeNull();
-    });
 
     it('rejects a malformed URL and accepts a valid one', () => {
       const fixture = createFixture('nutrition');
@@ -288,7 +282,7 @@ describe('ResourceFormDrawer', () => {
       expect(buttons(fixture).save.disabled).toBe(false);
     });
 
-    it('persists the video link for a category that supports it', async () => {
+    it('persists the video link', async () => {
       const fixture = createFixture('apps');
       const component = fixture.componentInstance;
 
@@ -303,22 +297,24 @@ describe('ResourceFormDrawer', () => {
       expect(updated.videoUrl).toBe('https://example.com/video.mp4');
     });
 
-    it('omits the video link from the persisted payload for multimedia', async () => {
+    it('persists the trailer link of a film', async () => {
       const fixture = createFixture('multimedia');
       const component = fixture.componentInstance;
 
       component.form.controls.title.setValue('Doc');
       component.form.controls.shortDescription.setValue('A documentary');
       component.form.controls.categoryFields.setValue({
-        mediaType: 'documentary',
+        mediaType: 'movie',
         externalUrl: 'https://example.com/watch',
       });
+      component.form.controls.videoUrl.setValue('https://example.com/trailer');
       fixture.detectChanges();
       buttons(fixture).save.click();
       await settle();
 
-      const updated = service.resources()[0] as unknown as Record<string, unknown>;
-      expect(updated['videoUrl']).toBeUndefined();
+      const updated = service.resources()[0] as MultimediaResource;
+      expect(updated.mediaType).toBe('movie');
+      expect(updated.videoUrl).toBe('https://example.com/trailer');
     });
   });
 

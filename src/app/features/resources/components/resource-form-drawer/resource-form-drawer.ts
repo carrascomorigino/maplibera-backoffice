@@ -454,9 +454,7 @@ export class ResourceFormDrawer {
         })),
     );
     sharedFields['images'] = imagesPayload;
-    if (category !== 'multimedia') {
-      sharedFields['videoUrl'] = videoUrl || undefined;
-    }
+    sharedFields['videoUrl'] = videoUrl || undefined;
 
     const existing = this.resource();
     if (existing) {

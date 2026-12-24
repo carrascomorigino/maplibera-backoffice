@@ -1,5 +1,5 @@
 <div class="flex items-center justify-between gap-2">
-  <div class="flex items-center gap-2">
+  <div class="flex flex-wrap items-center gap-2">
     <mat-checkbox
       data-testid="select-checkbox"
       [checked]="selected()"
@@ -16,6 +16,14 @@
           : language.t().news.newsList.categoryBadgeNews
       }}
     </span>
+    @if (pastEvent()) {
+      <span
+        data-testid="past-event-badge"
+        class="rounded-full bg-ink-100 px-2.5 py-1 text-xs font-medium text-ink-600"
+      >
+        {{ language.t().news.newsList.pastEventBadge }}
+      </span>
+    }
   </div>
   <span
     data-testid="status-badge"
@@ -27,7 +35,12 @@
 </div>
 
 @if (item().images?.[0]?.url; as thumbnailUrl) {
-  <img [src]="thumbnailUrl" alt="" class="aspect-[4/3] w-full rounded-xl object-cover" />
+  <img
+    [src]="thumbnailUrl"
+    alt=""
+    class="aspect-[4/3] w-full rounded-xl object-cover"
+    [class.grayscale]="pastEvent()"
+  />
 }
 
 <p
@@ -62,6 +75,16 @@
   (languageRemoved)="onLanguageRemoved($event)"
 />
 
+@if (publishBlocked()) {
+  <p
+    data-testid="past-event-hint"
+    [id]="'past-event-hint-' + item().id"
+    class="text-xs text-ink-600"
+  >
+    {{ language.t().news.newsList.pastEventHint }}
+  </p>
+}
+
 <div class="mt-auto flex flex-wrap gap-2">
   <button mat-stroked-button type="button" data-testid="edit-button" (click)="onEdit()">
     {{ language.t().news.newsList.editButton }}
@@ -70,6 +93,9 @@
     mat-stroked-button
     type="button"
     [attr.data-testid]="'status-action-' + item().slug"
+    [disabled]="publishBlocked()"
+    disabledInteractive
+    [attr.aria-describedby]="publishBlocked() ? 'past-event-hint-' + item().id : null"
     (click)="onStatusAction()"
   >
     {{ statusActionLabel(item().status) }}

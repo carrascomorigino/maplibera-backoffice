@@ -6,15 +6,14 @@ import { NewsItemService } from '../../services/news-item.service';
 import { TranslationSuggestionService } from '../../../../shared/services/translation-suggestion.service';
 import { LanguageService } from '../../../../core/i18n/language.service';
 import { FakeNewsItemService, makeNewsItem } from '../../testing/fake-news-item-service';
+import { TODAY } from '../../../../shared/utils/today';
 import {
   TITLE_MAX_LENGTH,
   SUBTITLE_MAX_LENGTH,
   DESCRIPTION_MAX_LENGTH,
 } from '../../utils/field-limits';
 
-function todayIso(): string {
-  return new Date().toISOString().slice(0, 10);
-}
+const FIXED_TODAY = '2026-12-23';
 
 // A plain chain of microtask `await`s isn't deep enough here: resolving gallery images
 // goes through `resolveImagePayload` (itself async) inside a `Promise.all(...).map(...)`,
@@ -40,6 +39,7 @@ describe('NewsFormDrawer', () => {
         { provide: NewsItemService, useValue: service },
         { provide: TranslationSuggestionService, useValue: suggestionService },
         { provide: MatSnackBar, useValue: { open: snackBarOpen } },
+        { provide: TODAY, useValue: () => FIXED_TODAY },
       ],
     });
     language = TestBed.inject(LanguageService);
@@ -76,7 +76,7 @@ describe('NewsFormDrawer', () => {
   function existingItem() {
     const item = makeNewsItem({
       slug: 'existing',
-      publishedAt: todayIso(),
+      publishedAt: FIXED_TODAY,
       translations: { en: { title: 'Existing', subtitle: 'Sub', description: 'Desc' } },
     });
     service.seed([item]);
@@ -88,7 +88,7 @@ describe('NewsFormDrawer', () => {
     const component = fixture.componentInstance;
 
     expect(component.form.controls.category.value).toBe('news');
-    expect(component.form.controls.publishedAt.value).toBe(todayIso());
+    expect(component.form.controls.publishedAt.value).toBe(FIXED_TODAY);
   });
 
   it('enables the category control only when creating a new item', () => {
@@ -181,6 +181,28 @@ describe('NewsFormDrawer', () => {
     await settle();
 
     expect(service.items()[0].status).toBe('published');
+  });
+
+  it('disables Publish, but not Save, for a new event with a past date', () => {
+    const fixture = createFixture();
+    const component = fixture.componentInstance;
+
+    component.form.controls.category.setValue('event');
+    fillRequiredFields(component);
+    component.form.controls.eventDate.setValue('2026-12-22');
+    fixture.detectChanges();
+
+    expect(buttons(fixture).save.disabled).toBe(false);
+    expect(buttons(fixture).publish?.disabled).toBe(true);
+    expect(
+      fixture.nativeElement.querySelector('[data-testid="past-event-hint"]')?.textContent?.trim(),
+    ).toBe(language.t().news.newsList.pastEventHint);
+
+    component.form.controls.eventDate.setValue('2027-01-10');
+    fixture.detectChanges();
+
+    expect(buttons(fixture).publish?.disabled).toBe(false);
+    expect(fixture.nativeElement.querySelector('[data-testid="past-event-hint"]')).toBeNull();
   });
 
   it('shows an error notice when Save fails', async () => {
@@ -403,7 +425,7 @@ describe('NewsFormDrawer', () => {
       const existing = makeNewsItem({
         slug: 'with-video',
         videoUrl: 'https://example.com/video.mp4',
-        publishedAt: todayIso(),
+        publishedAt: FIXED_TODAY,
         translations: { en: { title: 'With video', subtitle: 'Sub', description: 'Desc' } },
       });
       service.seed([existing]);

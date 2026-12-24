@@ -210,6 +210,13 @@
   </div>
 
   <div class="flex flex-wrap gap-2 border-t border-ink-900/12 bg-surface p-4 sm:px-6">
+    <div role="status" class="w-full empty:-mb-2">
+      @if (!item() && publishBlocked()) {
+        <p id="past-event-form-hint" data-testid="past-event-hint" class="text-xs text-ink-600">
+          {{ language.t().news.newsList.pastEventHint }}
+        </p>
+      }
+    </div>
     <button
       mat-flat-button
       type="button"
@@ -224,7 +231,8 @@
         mat-flat-button
         type="button"
         data-testid="publish-button"
-        [disabled]="form.invalid || saving()"
+        [disabled]="form.invalid || saving() || publishBlocked()"
+        [attr.aria-describedby]="publishBlocked() ? 'past-event-form-hint' : null"
         (click)="publish()"
       >
         {{ language.t().news.newsForm.publishButton }}

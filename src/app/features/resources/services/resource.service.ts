@@ -54,6 +54,7 @@ export type ResourceCreateInput =
         mediaType: MultimediaType;
         externalUrl: string;
         images?: ResourceImageInput[];
+        videoUrl?: string;
       };
       language: ContentLanguage;
       translation: MultimediaTranslation;
