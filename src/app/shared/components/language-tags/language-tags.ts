@@ -37,12 +37,13 @@ export class LanguageTags {
 
   protected tagClass(lang: ContentLanguage): string {
     const base =
-      'flex items-center gap-1 rounded-full px-2 py-1 text-xs font-medium transition-colors';
+      'flex cursor-pointer items-center rounded-full py-1 pl-2 text-xs font-medium transition-colors ' +
+      (this.canRemove(lang) ? 'pr-6' : 'pr-2');
     const selected = lang === this.selectedLanguage() ? ' ring-2 ring-brand-500 ring-offset-1' : '';
     if (!this.isTranslated(lang)) {
       return `${base} bg-ink-100 text-ink-500${selected}`;
     }
-    return `${base} bg-brand-50 text-brand-700${selected}`;
+    return `${base} bg-brand-100 text-brand-700${selected}`;
   }
 
   protected onTagClick(lang: ContentLanguage): void {
@@ -51,10 +52,5 @@ export class LanguageTags {
     } else {
       this.translateRequested.emit(lang);
     }
-  }
-
-  protected onRemoveClick(event: Event, lang: ContentLanguage): void {
-    event.stopPropagation();
-    this.languageRemoved.emit(lang);
   }
 }

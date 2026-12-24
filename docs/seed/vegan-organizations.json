@@ -1,0 +1,663 @@
+[
+  {
+    "slug": "the-vegan-society",
+    "type": "ngo",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://www.vegansociety.com/",
+      "instagram": "https://instagram.com/theoriginalvegansociety",
+      "volunteerFormUrl": "https://www.vegansociety.com/get-involved/volunteering-vegan-society"
+    },
+    "images": [
+      {
+        "url": "https://www.vegansociety.com/sites/default/files/Definition%20of%20veganism%20thumbnail.jpg",
+        "description": "Campo de girasoles; imagen de la página de The Vegan Society sobre qué es el veganismo."
+      }
+    ],
+    "es": {
+      "name": "The Vegan Society",
+      "description": "Organización benéfica británica fundada en 1944. Dio origen a una definición de veganismo muy usada: una filosofía y forma de vivir que busca excluir, en lo posible y practicable, toda explotación y crueldad hacia los animales, sea para comida, ropa u otro fin. Ofrece información, guías y campañas para quien quiere hacerse vegano. También gestiona la Vegan Trademark, un sello que indica que un producto está registrado como vegano. Al comprar, busca ese sello; que un producto no lo tenga no significa que no sea vegano."
+    },
+    "en": {
+      "name": "The Vegan Society",
+      "description": "A British charity founded in 1944. Its definition of veganism is a widely used reference: a way of thinking and living that avoids, as far as you realistically can, using or harming animals, whether for food, clothes or anything else. It offers information, guides and campaigns for people who want to go vegan. It also runs the Vegan Trademark, a label showing that a product is registered as vegan. Look for it when you shop; a product without it may still be vegan."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "GB"
+      ],
+      "officialUrl": "https://www.vegansociety.com/",
+      "sources": [
+        "https://www.vegansociety.com/about-us/history",
+        "https://www.vegansociety.com/go-vegan/definition-veganism",
+        "https://www.vegansociety.com/trademark",
+        "https://www.vegansociety.com/news/news/historic-court-decision-vegans-peru"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Founding vegan charity; its definition covers every use of animals.",
+      "claims": [
+        {
+          "claim": "Founded in 1944.",
+          "quote": "The Vegan Society was founded in November 1944",
+          "source": "https://www.vegansociety.com/about-us/history"
+        },
+        {
+          "claim": "Definition of veganism.",
+          "quote": "Veganism is a philosophy and way of living which seeks to exclude",
+          "source": "https://www.vegansociety.com/go-vegan/definition-veganism"
+        },
+        {
+          "claim": "Runs a vegan certification.",
+          "quote": "The Vegan Trademark is the leading third-party vegan certification scheme",
+          "source": "https://www.vegansociety.com/trademark"
+        },
+        {
+          "claim": "Active in 2026 (news of 9 July 2026).",
+          "quote": "Historic Court Decision for Vegans in Peru",
+          "source": "https://www.vegansociety.com/news/news/historic-court-decision-vegans-peru"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://www.vegansociety.com/sites/default/files/Definition%20of%20veganism%20thumbnail.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.vegansociety.com/go-vegan/definition-veganism"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "The image is a generic sunflower photo from the official site, not the logo (the logo file did not download as an image)."
+      ]
+    }
+  },
+  {
+    "slug": "veganuary",
+    "type": "campaign",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://veganuary.com/",
+      "instagram": "https://www.instagram.com/weareveganuary/"
+    },
+    "images": [
+      {
+        "url": "https://veganuary.com/wp-content/uploads/2020/10/about-hero.jpg",
+        "description": "Ternero recostado en el pasto mientras una persona lo acaricia; imagen oficial de Veganuary."
+      }
+    ],
+    "es": {
+      "name": "Veganuary",
+      "description": "Campaña de una organización benéfica registrada en Inglaterra y Gales que invita a probar la alimentación vegana durante enero y el resto del año. Ofrece recetas, consejos y apoyo gratuito para empezar. En español se conoce como Enero Vegano y en Perú ha contado con la colaboración de ARBA. Es un buen primer paso, pero ten en cuenta que el reto se centra en la comida. El veganismo es más que una dieta: también rechaza usar animales para ropa, cosméticos, pruebas o entretenimiento."
+    },
+    "en": {
+      "name": "Veganuary",
+      "description": "A campaign by a charity registered in England and Wales that invites people to try vegan food in January and for the rest of the year. It offers free recipes, tips and support to get started. In Spanish it is known as Enero Vegano, and in Peru ARBA has been its partner. It is a good first step, but the challenge focuses on food. Veganism is more than a diet: it also rejects using animals for clothing, cosmetics, testing or entertainment."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "GB",
+        "PE"
+      ],
+      "officialUrl": "https://veganuary.com/",
+      "sources": [
+        "https://veganuary.com/about/",
+        "https://www.elrancahuaso.cl/noticia/sociedad/organizaciones-por-los-derechos-de-los-animales-y-plant-based-en-latinoamerica-se-u"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Invites people to try eating vegan; diet-focused.",
+      "claims": [
+        {
+          "claim": "What the charity does.",
+          "quote": "inspiring people to try vegan for January and throughout the rest of the year",
+          "source": "https://veganuary.com/about/"
+        },
+        {
+          "claim": "Active in 2026: ARBA was its partner in Peru (article of 23-02-2026).",
+          "quote": "como partner oficial de Veganuary",
+          "source": "https://www.elrancahuaso.cl/noticia/sociedad/organizaciones-por-los-derechos-de-los-animales-y-plant-based-en-latinoamerica-se-u"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://veganuary.com/wp-content/uploads/2020/10/about-hero.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://veganuary.com/about/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "veganuary.com opened by script earlier on 2026-12-24 and later answered 403 (Cloudflare). Not worked around."
+      ]
+    }
+  },
+  {
+    "slug": "peta",
+    "type": "ngo",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://www.peta.org/",
+      "instagram": "https://www.instagram.com/peta/",
+      "volunteerFormUrl": "https://www.peta.org/about-peta/volunteer/"
+    },
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Peta-logo.svg/960px-Peta-logo.svg.png",
+        "description": "Logo de PETA: letras blancas dentro de un círculo azul."
+      }
+    ],
+    "es": {
+      "name": "PETA",
+      "description": "Organización por los derechos de los animales con sede en Estados Unidos. Se opone al especismo, es decir, a tratar a otros animales como inferiores por su especie. Trabaja sobre todo contra su uso en laboratorios, en la industria alimentaria, en la ropa y en el entretenimiento, con investigaciones, campañas y protestas. Promueve vivir vegano y ofrece guías para empezar. También ha recibido críticas por la eutanasia de animales en su refugio de Virginia. Sus campañas suelen ser provocadoras y no todas las personas veganas comparten su estilo o sus decisiones."
+    },
+    "en": {
+      "name": "PETA",
+      "description": "An animal rights organization based in the United States. It opposes speciesism, that is, treating other animals as inferior because of their species. It works mainly against their use in laboratories, the food industry, clothing and entertainment, through investigations, campaigns and protests. It promotes vegan living and offers starter guides. It has also been criticized for euthanizing animals at its shelter in Virginia. Its campaigns are often provocative, and not all vegans share its style or decisions."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "US"
+      ],
+      "officialUrl": "https://www.peta.org/",
+      "sources": [
+        "https://www.peta.org/about-peta/",
+        "https://www.peta.org/news/peta-celebrates-26-victories-against-experiments-on-animals-in-2026/",
+        "https://en.wikipedia.org/wiki/People_for_the_Ethical_Treatment_of_Animals"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Opposes speciesism and every main use of animals; promotes vegan living.",
+      "claims": [
+        {
+          "claim": "Opposes speciesism.",
+          "quote": "PETA opposes speciesism",
+          "source": "https://www.peta.org/about-peta/"
+        },
+        {
+          "claim": "Active in 2026 (article of 16 December 2026).",
+          "quote": "Victories Against Experiments on Animals",
+          "source": "https://www.peta.org/news/peta-celebrates-26-victories-against-experiments-on-animals-in-2026/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Peta-logo.svg/960px-Peta-logo.svg.png",
+          "license": "Public domain (Wikimedia Commons; may be a registered trademark), author: People for the Ethical Treatment of Animals",
+          "page": "https://commons.wikimedia.org/wiki/File:Peta-logo.svg"
+        }
+      ],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "Public controversy: PETA has been criticized, with legal action and a response from lawmakers, for euthanizing animals at its shelter in Norfolk, Virginia (https://en.wikipedia.org/wiki/People_for_the_Ethical_Treatment_of_Animals).",
+        "PETA Latino (petalatino.com) answered 403 to the script, so it is not linked."
+      ]
+    }
+  },
+  {
+    "slug": "v-label",
+    "type": "certification",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://www.v-label.com/",
+      "instagram": "https://www.instagram.com/vlabel.official/"
+    },
+    "images": [
+      {
+        "url": "https://www.v-label.com/wp-content/uploads/2022/12/cropped-v-label-logo.png",
+        "description": "Sello V-Label: una V verde con una hoja sobre un círculo amarillo."
+      }
+    ],
+    "es": {
+      "name": "V-Label",
+      "description": "Sello internacional creado en Suiza en 1996 para identificar productos y servicios veganos y vegetarianos. Atención: el sello puede indicar \"vegano\" o \"vegetariano\". No basta con ver la V: busca la palabra \"vegan\" en el sello. Un producto vegetariano puede llevar leche, huevo u otros ingredientes de origen animal. En Perú tiene un sitio propio donde las empresas pueden informarse para certificar sus productos."
+    },
+    "en": {
+      "name": "V-Label",
+      "description": "An international label created in Switzerland in 1996 to identify vegan and vegetarian products and services. Note: the label can say \"vegan\" or \"vegetarian\". Seeing the V is not enough: look for the word \"vegan\" on the label. A vegetarian product may contain milk, egg or other animal ingredients. In Peru it has its own site where companies can learn how to certify their products."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "CH",
+        "PE"
+      ],
+      "officialUrl": "https://www.v-label.com/",
+      "sources": [
+        "https://www.v-label.com/",
+        "https://www.v-label.com/news/press/celebrating-30-years-of-v-label-and-50-years-of-the-iconic-v-symbol/",
+        "https://www.uvp.org.pe/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Label that helps find vegan products; it also certifies vegetarian ones.",
+      "claims": [
+        {
+          "claim": "Vegan and vegetarian seal from Switzerland, 1996.",
+          "quote": "registered seal for labelling vegan and vegetarian products and services",
+          "source": "https://www.v-label.com/"
+        },
+        {
+          "claim": "Active in 2026 (30th anniversary news).",
+          "quote": "30th anniversary",
+          "source": "https://www.v-label.com/news/press/celebrating-30-years-of-v-label-and-50-years-of-the-iconic-v-symbol/"
+        },
+        {
+          "claim": "Present in Peru.",
+          "quote": "asegura a los consumidores que productos y servicios son veganos o vegetarianos",
+          "source": "https://www.uvp.org.pe/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://www.v-label.com/wp-content/uploads/2022/12/cropped-v-label-logo.png",
+          "license": "official, permission not confirmed",
+          "page": "https://www.v-label.com/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "Who holds the V-Label licence in Peru is not stated in the readable text of uvp.org.pe; not claimed."
+      ]
+    }
+  },
+  {
+    "slug": "plant-based-treaty",
+    "type": "campaign",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://plantbasedtreaty.org/",
+      "instagram": "https://www.instagram.com/plantbasedtreaty/",
+      "volunteerFormUrl": "https://plantbasedtreaty.org/volunteer/"
+    },
+    "images": [
+      {
+        "url": "https://plantbasedtreaty.org/wp-content/uploads/2021/08/PBT-social.jpg",
+        "description": "Logo de Plant Based Treaty junto a una planta que brota de la tierra."
+      }
+    ],
+    "es": {
+      "name": "Plant Based Treaty",
+      "description": "Campaña internacional que propone un tratado, como complemento de los acuerdos climáticos, para cambiar los sistemas de alimentación basados en animales por sistemas basados en plantas. Pide a ciudades, instituciones y personas que lo respalden, y frenar la deforestación ligada a la ganadería. Se enfoca en la alimentación y el clima. El veganismo es más que comida: es una posición ética contra todo uso de animales."
+    },
+    "en": {
+      "name": "Plant Based Treaty",
+      "description": "An international campaign proposing a treaty, as a companion to climate agreements, to move from animal-based food systems to plant-based ones. It asks cities, institutions and people to endorse it, and to stop deforestation linked to animal farming. It focuses on food and climate. Veganism is more than food: it is an ethical position against every use of animals."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [],
+      "officialUrl": "https://plantbasedtreaty.org/",
+      "sources": [
+        "https://plantbasedtreaty.org/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Pushes food systems away from animal products; climate and diet focus, not a full vegan campaign.",
+      "claims": [
+        {
+          "claim": "Its aim.",
+          "quote": "put food systems at the heart of combating the climate crisis",
+          "source": "https://plantbasedtreaty.org/"
+        },
+        {
+          "claim": "First principle.",
+          "quote": "An active transition away from animal-based food systems to plant-based systems",
+          "source": "https://plantbasedtreaty.org/"
+        },
+        {
+          "claim": "Active in 2026.",
+          "quote": "ENDORSED October 2, 2026",
+          "source": "https://plantbasedtreaty.org/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://plantbasedtreaty.org/wp-content/uploads/2021/08/PBT-social.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://plantbasedtreaty.org/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "No country of registration was checked."
+      ]
+    }
+  },
+  {
+    "slug": "arba-peru",
+    "type": "ngo",
+    "scopeType": "country",
+    "countryCode": "PE",
+    "contactLinks": {
+      "website": "https://arba.pe/",
+      "instagram": "https://www.instagram.com/arbaperu/",
+      "volunteerFormUrl": "https://arba.pe/unete_al_voluntariado/"
+    },
+    "images": [
+      {
+        "url": "https://arba.pe/wp-content/uploads/2021/10/cropped-favicon-arba-192x192.png",
+        "description": "Logo de ARBA: la palabra arba en blanco sobre una forma verde."
+      }
+    ],
+    "es": {
+      "name": "ARBA",
+      "description": "La Asociación para el Rescate y Bienestar de los Animales es una organización peruana que trabaja por mejorar la vida de los animales. Asesora en la transición hacia una alimentación vegetal y el veganismo, tiene el programa BeVegan y ha sido socia de Veganuary (Enero Vegano) en Perú. Ten en cuenta que no es solo vegana: también hace rescate y campañas de bienestar, como Perú Sin Jaulas, y asesora sobre crianza de animales de producción \"sin crueldad\", algo que el veganismo no considera suficiente."
+    },
+    "en": {
+      "name": "ARBA",
+      "description": "The Asociación para el Rescate y Bienestar de los Animales (association for animal rescue and welfare) is a Peruvian organization working to improve animals' lives. It advises on moving to plant-based eating and veganism, runs the BeVegan program and has been a Veganuary partner in Peru. Note that it is not only vegan: it also does rescue and welfare campaigns, such as Perú Sin Jaulas (cage-free Peru), and advises on \"cruelty-free\" farming, which veganism does not consider enough."
+    },
+    "meta": {
+      "scope": "country",
+      "countries": [
+        "PE"
+      ],
+      "officialUrl": "https://arba.pe/",
+      "sources": [
+        "https://arba.pe/",
+        "https://arba.pe/nosotros/",
+        "https://www.beveganarba.org/",
+        "https://www.elrancahuaso.cl/noticia/sociedad/organizaciones-por-los-derechos-de-los-animales-y-plant-based-en-latinoamerica-se-u",
+        "https://www.votoanimalista.com/peru/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Promotes plant-based eating and veganism alongside rescue and welfare reform.",
+      "claims": [
+        {
+          "claim": "Advises on veganism.",
+          "quote": "transición hacia una alimentación basada en plantas, veganismo",
+          "source": "https://arba.pe/nosotros/"
+        },
+        {
+          "claim": "Also advises on animal farming without cruelty.",
+          "quote": "crianza de animales de producción sin crueldad",
+          "source": "https://arba.pe/nosotros/"
+        },
+        {
+          "claim": "Active in 2026: Veganuary partner in January 2026 (article of 23-02-2026).",
+          "quote": "como partner oficial de Veganuary",
+          "source": "https://www.elrancahuaso.cl/noticia/sociedad/organizaciones-por-los-derechos-de-los-animales-y-plant-based-en-latinoamerica-se-u"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://arba.pe/wp-content/uploads/2021/10/cropped-favicon-arba-192x192.png",
+          "license": "official, permission not confirmed",
+          "page": "https://arba.pe/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "Mixed position: welfare reform and \"cruelty-free\" farming advice together with vegan outreach. Kept by the owner on 2026-12-24, because the text says this.",
+        "BeVegan site shows a 2023 footer; its current activity was not checked."
+      ]
+    }
+  },
+  {
+    "slug": "lima-animal-save",
+    "type": "local-group",
+    "scopeType": "city",
+    "countryCode": "PE",
+    "city": "Lima",
+    "contactLinks": {
+      "website": "https://www.tiktok.com/@limaanimalsave"
+    },
+    "images": [
+      {
+        "url": "https://thesavemovement.org/wp-content/uploads/2019/11/cropped-animal2-270x270.png",
+        "description": "Logo de Animal Save Movement, la red internacional de la que forma parte Lima Animal Save."
+      }
+    ],
+    "es": {
+      "name": "Lima Animal Save",
+      "description": "Grupo de Lima que forma parte de Animal Save Movement, una red internacional que busca el fin de la explotación animal y un mundo vegano. En Perú actúa desde 2017. Organiza vigilias, que en esta red se hacen frente a mataderos para ser testigos de la llegada de los animales, y actividades de sensibilización y diálogo con la ciudadanía. Se define como un grupo de activistas por la liberación animal. Puedes sumarte a sus vigilias; consulta las fechas en su cuenta de TikTok."
+    },
+    "en": {
+      "name": "Lima Animal Save",
+      "description": "A Lima group that is part of Animal Save Movement, an international network working to end animal exploitation and for a vegan world. It has been active in Peru since 2017. It holds vigils, which in this network take place outside slaughterhouses to bear witness to the animals arriving, and runs awareness and dialogue activities with the public. It describes itself as activists for animal liberation. You can join its vigils; check the dates on its TikTok account."
+    },
+    "meta": {
+      "scope": "city",
+      "countries": [
+        "PE"
+      ],
+      "officialUrl": "https://www.tiktok.com/@limaanimalsave",
+      "sources": [
+        "https://revistaentrepatas.pe/lima-animal-save-cuando-la-empatia-se-convierte-en-accion/",
+        "https://www.tiktok.com/@limaanimalsave",
+        "https://thesavemovement.org/animal-save-movement/",
+        "https://thesavemovement.org/about/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Chapter of a network whose stated goal is a vegan society.",
+      "claims": [
+        {
+          "claim": "Own words on its official TikTok.",
+          "quote": "Activistas luchando por la liberación animal. Únete a las vigilias",
+          "source": "https://www.tiktok.com/@limaanimalsave"
+        },
+        {
+          "claim": "Chapter in Peru since 2017; active in 2026 (interview of 22 July 2026).",
+          "quote": "Desde 2017, Lima Animal Save desarrolla actividades de sensibilización y activismo",
+          "source": "https://revistaentrepatas.pe/lima-animal-save-cuando-la-empatia-se-convierte-en-accion/"
+        },
+        {
+          "claim": "The parent network has a vegan goal.",
+          "quote": "Our goal is to create a nonviolent, eco-vegan society",
+          "source": "https://thesavemovement.org/animal-save-movement/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thesavemovement.org/wp-content/uploads/2019/11/cropped-animal2-270x270.png",
+          "license": "official, permission not confirmed",
+          "page": "https://thesavemovement.org/animal-save-movement/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "The vegan position is proven by the parent network; the local pages that were readable do not use the word vegan.",
+        "Its Facebook page and bio.link were not readable by script.",
+        "The image is the logo of the parent network, not of the local group.",
+        "The link is TikTok because no own website was found. No other readable page confirms that this TikTok account is official (name and bio match)."
+      ]
+    }
+  },
+  {
+    "slug": "animal-libre",
+    "type": "ngo",
+    "scopeType": "country",
+    "countryCode": "CL",
+    "contactLinks": {
+      "website": "https://animallibre.org/",
+      "instagram": "https://www.instagram.com/animallibre/"
+    },
+    "images": [
+      {
+        "url": "https://animallibre.org/img/marca/og-animal-libre.png",
+        "description": "Logo de Animal Libre: un ave en vuelo en tonos rojos y violetas junto al nombre."
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Protesta_por_Animal_Libre.jpg/960px-Protesta_por_Animal_Libre.jpg",
+        "description": "Activista de Animal Libre con un cartel que dice \"Fin al rodeo\"."
+      }
+    ],
+    "es": {
+      "name": "Animal Libre",
+      "description": "Organización chilena fundada en 2010 que defiende a los animales como seres que sienten y no como recursos. Investiga lo que ocurre en la producción animal, hace campañas, participa en debates sobre leyes y ofrece cursos veganos gratuitos en español, que puedes tomar desde cualquier país. Presenta el veganismo como la decisión de no participar en la explotación animal, en la comida, la ropa y el entretenimiento."
+    },
+    "en": {
+      "name": "Animal Libre",
+      "description": "A Chilean organization founded in 2010 that defends animals as sentient beings, not resources. It investigates animal production, runs campaigns, takes part in debates on laws and offers free vegan courses in Spanish that you can take from any country. It presents veganism as the decision not to take part in animal exploitation, in food, clothing and entertainment."
+    },
+    "meta": {
+      "scope": "country",
+      "countries": [
+        "CL"
+      ],
+      "officialUrl": "https://animallibre.org/",
+      "sources": [
+        "https://animallibre.org/",
+        "https://animallibre.org/quienes-somos",
+        "https://animallibre.org/veganismo"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Explicit ethical vegan position and animal rights.",
+      "claims": [
+        {
+          "claim": "Ethical vegan position.",
+          "quote": "Es la decisión de no participar en la explotación de los animales",
+          "source": "https://animallibre.org/veganismo"
+        },
+        {
+          "claim": "Founded in 2010.",
+          "quote": "Fundada en 2010 por Mauricio Serrano",
+          "source": "https://animallibre.org/quienes-somos"
+        },
+        {
+          "claim": "Active in 2026.",
+          "quote": "2026 Tres países, más de 100 millones de visualizaciones",
+          "source": "https://animallibre.org/quienes-somos"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://animallibre.org/img/marca/og-animal-libre.png",
+          "license": "official, permission not confirmed",
+          "page": "https://animallibre.org/"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Protesta_por_Animal_Libre.jpg/960px-Protesta_por_Animal_Libre.jpg",
+          "license": "CC BY-SA 4.0, author: Mauricio Serrano Palma",
+          "page": "https://commons.wikimedia.org/wiki/File:Protesta_por_Animal_Libre.jpg"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "Latest dated videos seen on its YouTube channel: November and December 2026."
+      ]
+    }
+  },
+  {
+    "slug": "veeleaf",
+    "type": "ngo",
+    "scopeType": "country",
+    "countryCode": "MX",
+    "contactLinks": {
+      "website": "https://veeleaf.org/",
+      "instagram": "https://www.instagram.com/veeleaforg/"
+    },
+    "images": [
+      {
+        "url": "https://veeleaf.org/wp-content/uploads/2022/07/Favicon.png",
+        "description": "Logo de Veeleaf: un ave amarilla en vuelo con una hoja en el pico."
+      }
+    ],
+    "es": {
+      "name": "Veeleaf",
+      "description": "Asociación civil mexicana sin fines de lucro que lucha por los derechos de los animales. Brinda educación gratuita sobre el veganismo, entendido como un principio ético que rechaza todo uso y explotación animal. Hace intervenciones públicas, forma activistas y documenta casos, por ejemplo de animales en cautiverio."
+    },
+    "en": {
+      "name": "Veeleaf",
+      "description": "A Mexican non-profit civil association fighting for animal rights. It offers free education on veganism, understood as an ethical principle that rejects all use and exploitation of animals. It does public actions, trains activists and documents cases, for example of animals in captivity."
+    },
+    "meta": {
+      "scope": "country",
+      "countries": [
+        "MX"
+      ],
+      "officialUrl": "https://veeleaf.org/",
+      "sources": [
+        "https://veeleaf.org/",
+        "https://www.youtube.com/@veeleaforg",
+        "https://www.youtube.com/watch?v=OOxmmrcqYjE"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Explicit antispeciesist, ethical vegan education.",
+      "claims": [
+        {
+          "claim": "Vegan education.",
+          "quote": "Brindamos educación gratuita acerca del Veganismo, principio ético",
+          "source": "https://veeleaf.org/"
+        },
+        {
+          "claim": "Active in 2026 (video of 5 December 2026).",
+          "quote": "5 de diciembre de 2026",
+          "source": "https://www.youtube.com/watch?v=OOxmmrcqYjE"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://veeleaf.org/wp-content/uploads/2022/07/Favicon.png",
+          "license": "official, permission not confirmed",
+          "page": "https://veeleaf.org/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "Small organization; its size was not checked.",
+        "Country MX comes from the association form (A.C.) and tax registration shown on its site."
+      ]
+    }
+  },
+  {
+    "slug": "union-vegana-argentina",
+    "type": "ngo",
+    "scopeType": "country",
+    "countryCode": "AR",
+    "contactLinks": {
+      "website": "https://www.unionvegana.org/",
+      "instagram": "https://www.instagram.com/unionvegana/"
+    },
+    "images": [
+      {
+        "url": "https://www.unionvegana.org/wp-content/uploads/2017/06/uvalogotrans.png",
+        "description": "Logo de la Unión Vegana Argentina: las letras UVA con una hoja que forma la V."
+      }
+    ],
+    "es": {
+      "name": "Unión Vegana Argentina",
+      "description": "Organización argentina fundada en el año 2000 que difunde el veganismo como una posición ética que rechaza el uso y la explotación de los animales para cualquier fin. Publica artículos sobre ética, salud, leyes y ambiente, y ha organizado el Vegan Fest en Argentina."
+    },
+    "en": {
+      "name": "Unión Vegana Argentina",
+      "description": "An Argentine organization founded in 2000 that spreads veganism as an ethical position rejecting the use and exploitation of animals for any purpose. It publishes articles on ethics, health, law and the environment, and has organized the Vegan Fest in Argentina."
+    },
+    "meta": {
+      "scope": "country",
+      "countries": [
+        "AR"
+      ],
+      "officialUrl": "https://www.unionvegana.org/",
+      "sources": [
+        "https://www.unionvegana.org/",
+        "https://www.unionvegana.org/25-anos/",
+        "https://www.unionvegana.org/una-simple-gota-hace-la-diferencia/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Explicit ethical vegan position.",
+      "claims": [
+        {
+          "claim": "Ethical position, founded in 2000.",
+          "quote": "veganismo como posición ética que rechaza el uso y la explotación",
+          "source": "https://www.unionvegana.org/25-anos/"
+        },
+        {
+          "claim": "Active in 2026 (post of 17 April 2026).",
+          "quote": "UNA SIMPLE GOTA HACE LA DIFERENCIA",
+          "source": "https://www.unionvegana.org/una-simple-gota-hace-la-diferencia/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://www.unionvegana.org/wp-content/uploads/2017/06/uvalogotrans.png",
+          "license": "official, permission not confirmed",
+          "page": "https://www.unionvegana.org/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "Weak 2026 trace: the only 2026 post found is one from 17 April 2026. The date comes from the site API, not from the page text.",
+        "The year of the latest Vegan Fest was not checked."
+      ]
+    }
+  }
+]

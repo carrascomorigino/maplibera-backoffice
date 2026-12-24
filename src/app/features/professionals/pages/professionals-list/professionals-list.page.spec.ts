@@ -1,6 +1,8 @@
 import { TestBed } from '@angular/core/testing';
 import { CdkDragDrop, CdkDropList } from '@angular/cdk/drag-drop';
+import { MatDialog } from '@angular/material/dialog';
 import { MatSnackBar } from '@angular/material/snack-bar';
+import { of } from 'rxjs';
 import { ProfessionalsListPage } from './professionals-list.page';
 import { ProfessionalService } from '../../services/professional.service';
 import { TranslationSuggestionService } from '../../../../shared/services/translation-suggestion.service';
@@ -51,6 +53,30 @@ describe('ProfessionalsListPage', () => {
       ...sharedFields,
     } as Partial<Professional>);
   }
+
+  it('keeps the keyboard focus on the item after a move', async () => {
+    service.seed(['a', 'b', 'c'].map((slug, i) => professionalFixture('nutritionist', slug, i)));
+    const fixture = createFixture();
+    document.body.append(fixture.nativeElement);
+    const find = (name: string, slug: string) =>
+      [
+        ...(fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>(
+          `[data-testid="move-${name}-button"]`,
+        ),
+      ].find((button) => button.getAttribute('aria-label')!.includes(` ${slug} `))!;
+
+    find('up', 'c').focus();
+    find('up', 'c').click();
+    await fixture.whenStable();
+    expect(document.activeElement).toBe(find('up', 'c'));
+
+    // It is the first one now, so "up" is off and the focus goes to the next button that works.
+    find('up', 'c').click();
+    await fixture.whenStable();
+    expect(find('up', 'c').disabled).toBe(true);
+    expect(document.activeElement).toBe(find('down', 'c'));
+    fixture.nativeElement.remove();
+  });
 
   it('shows an empty-specialty state for each specialty with no professionals', () => {
     const fixture = createFixture();
@@ -136,6 +162,27 @@ describe('ProfessionalsListPage', () => {
     expect(bySlug.get(doctor.slug)).toBe(0);
   });
 
+  it.each([
+    ['to-top', 'c', ['c', 'a', 'b']],
+    ['up', 'c', ['a', 'c', 'b']],
+    ['down', 'a', ['b', 'a', 'c']],
+  ])('moves an item with the move-%s button, only inside its own group', async (name, slug, order) => {
+    const items = ['a', 'b', 'c'].map((s, i) => professionalFixture('nutritionist', s, i));
+    service.seed([...items, professionalFixture('doctor', 'other', 0)]);
+    const fixture = createFixture();
+    const buttons = fixture.nativeElement.querySelectorAll(
+      `[data-testid="move-${name}-button"]`,
+    ) as NodeListOf<HTMLButtonElement>;
+    const button = [...buttons].find((b) => b.getAttribute('aria-label')!.includes(` ${slug} `))!;
+
+    button.click();
+    await new Promise((resolve) => setTimeout(resolve));
+
+    const moved = service.professionals().filter((x) => x.slug !== 'other');
+    expect(moved.sort((x, y) => x.order - y.order).map((x) => x.slug)).toEqual(order);
+    expect(service.professionals().find((x) => x.slug === 'other')!.order).toBe(0);
+  });
+
   it('closes the drawer when the form emits saved', () => {
     const fixture = createFixture();
     (
@@ -149,5 +196,37 @@ describe('ProfessionalsListPage', () => {
     fixture.detectChanges();
 
     expect(fixture.nativeElement.querySelector('app-professional-form-drawer')).toBeNull();
+  });
+
+  describe('bulk selection', () => {
+    async function removeSelected(confirmed: boolean) {
+      const professional = professionalFixture('nutritionist', 'a');
+      service.seed([professional]);
+      const fixture = createFixture();
+      vi.spyOn(TestBed.inject(MatDialog), 'open').mockReturnValue({
+        afterClosed: () => of(confirmed),
+      } as ReturnType<MatDialog['open']>);
+      const root = fixture.nativeElement as HTMLElement;
+
+      root.querySelector<HTMLInputElement>('[data-testid="select-checkbox"] input')!.click();
+      fixture.detectChanges();
+      root.querySelector<HTMLButtonElement>('[data-testid="bulk-delete-button"]')!.click();
+      await fixture.whenStable();
+      return { professional, root };
+    }
+
+    it('moves the selected professional to the trash after confirming', async () => {
+      const { professional, root } = await removeSelected(true);
+
+      expect(service.delete).toHaveBeenCalledWith(professional.id);
+      expect(root.querySelector('[data-testid="bulk-delete-button"]')).toBeNull();
+      expect(root.querySelector('app-professional-card')).toBeNull();
+    });
+
+    it('removes nothing when the dialog is cancelled', async () => {
+      await removeSelected(false);
+
+      expect(service.delete).not.toHaveBeenCalled();
+    });
   });
 });

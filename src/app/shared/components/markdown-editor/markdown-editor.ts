@@ -30,6 +30,8 @@ export class MarkdownEditor implements ControlValueAccessor {
   protected readonly language = inject(LanguageService);
 
   readonly maxLength = input<number | undefined>(undefined);
+  /** Name of the field for screen readers. A `<label>` next to this component cannot reach the textarea. */
+  readonly label = input<string>();
 
   private readonly textareaRef = viewChild<ElementRef<HTMLTextAreaElement>>('textarea');
 

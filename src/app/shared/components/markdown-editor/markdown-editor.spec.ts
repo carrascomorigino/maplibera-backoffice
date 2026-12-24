@@ -43,6 +43,14 @@ describe('MarkdownEditor', () => {
     fixture.detectChanges();
   }
 
+  it('names the textarea with the label of the field', () => {
+    const fixture = createFixture();
+    fixture.componentRef.setInput('label', 'Description');
+    fixture.detectChanges();
+
+    expect(textarea(fixture).getAttribute('aria-label')).toBe('Description');
+  });
+
   describe('ControlValueAccessor', () => {
     it('writes the initial value into the textarea', () => {
       const fixture = createFixture();

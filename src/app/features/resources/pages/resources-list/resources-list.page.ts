@@ -1,4 +1,12 @@
-import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  Injector,
+  computed,
+  inject,
+  signal,
+  viewChild,
+} from '@angular/core';
 import { CdkDrag, CdkDragDrop, CdkDropList, moveItemInArray } from '@angular/cdk/drag-drop';
 import { MatButtonModule } from '@angular/material/button';
 import { MatButtonToggleModule } from '@angular/material/button-toggle';
@@ -15,6 +23,10 @@ import {
   ResourceTranslateRequestedEvent,
 } from '../../components/resource-card/resource-card';
 import { LanguageService } from '../../../../core/i18n/language.service';
+import { bulkRemove } from '../../../../shared/utils/bulk-remove';
+import { moveDown, moveToTop, moveUp } from '../../../../shared/utils/list-reorder';
+import { rememberFocus } from '../../../../shared/utils/remember-focus';
+import { TrashButton } from '../../../../shared/components/trash-button/trash-button';
 import { ConfirmDialog } from '../../../../shared/components/confirm-dialog/confirm-dialog';
 import { SelectionToolbar } from '../../../../shared/components/selection-toolbar/selection-toolbar';
 import { categoryLabel } from '../../utils/category-labels';
@@ -47,14 +59,18 @@ type DrawerContext =
     ResourceFormDrawer,
     ResourceCard,
     SelectionToolbar,
+    TrashButton,
   ],
   templateUrl: './resources-list.page.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ResourcesListPage {
   private readonly resourceService = inject(ResourceService);
+  protected readonly trash = this.resourceService.trash;
+  private readonly trashButton = viewChild.required(TrashButton);
   private readonly snackBar = inject(MatSnackBar);
   private readonly dialog = inject(MatDialog);
+  private readonly injector = inject(Injector);
   protected readonly language = inject(LanguageService);
 
   protected readonly categories = RESOURCE_CATEGORIES;
@@ -135,7 +151,32 @@ export class ResourcesListPage {
   onDrop(category: ResourceCategory, event: CdkDragDrop<Resource[]>): void {
     const ids = event.container.data.map((resource) => resource.id);
     moveItemInArray(ids, event.previousIndex, event.currentIndex);
-    this.resourceService.reorder(category, ids).catch(() => {
+    void this.saveOrder(category, ids);
+  }
+
+  protected onMoveToTop(category: ResourceCategory, id: string): void {
+    this.saveMove(category, moveToTop(this.idsOf(category), id));
+  }
+
+  protected onMoveUp(category: ResourceCategory, id: string): void {
+    this.saveMove(category, moveUp(this.idsOf(category), id));
+  }
+
+  protected onMoveDown(category: ResourceCategory, id: string): void {
+    this.saveMove(category, moveDown(this.idsOf(category), id));
+  }
+
+  private idsOf(category: ResourceCategory): string[] {
+    return this.resourcesByCategory()[category].map((resource) => resource.id);
+  }
+
+  private saveMove(category: ResourceCategory, ids: string[]): void {
+    const restoreFocus = rememberFocus(this.injector);
+    void this.saveOrder(category, ids).then(restoreFocus);
+  }
+
+  private saveOrder(category: ResourceCategory, ids: string[]): Promise<void> {
+    return this.resourceService.reorder(category, ids).catch(() => {
       const form = this.language.t().resources.resourceForm;
       this.snackBar.open(form.actionFailedNotice, form.actionFailedDismiss);
     });
@@ -156,6 +197,8 @@ export class ResourcesListPage {
         return labels.addMultimediaButton;
       case 'apps':
         return labels.addAppButton;
+      case 'games':
+        return labels.addGameButton;
     }
   }
 
@@ -170,6 +213,8 @@ export class ResourcesListPage {
         return labels.filterMultimediaLabel;
       case 'apps':
         return labels.filterAppsLabel;
+      case 'games':
+        return labels.filterGamesLabel;
     }
   }
 
@@ -211,13 +256,18 @@ export class ResourcesListPage {
   }
 
   private async performBulkDelete(): Promise<void> {
+    const labels = this.language.t().bulkSelection;
     const ids = [...this.selectedIds()];
-    try {
-      await Promise.all(ids.map((id) => this.resourceService.delete(id)));
-      this.clearSelection();
-    } catch {
-      const labels = this.language.t().bulkSelection;
+    const failed = await bulkRemove(ids, (id) => this.resourceService.delete(id));
+    this.selectedIds.set(new Set(failed));
+    if (failed.length > 0) {
       this.snackBar.open(labels.actionFailedNotice, labels.actionFailedDismiss);
+      return;
     }
+    this.snackBar.open(labels.movedToTrashNotice(ids.length), labels.actionFailedDismiss, {
+      duration: 6000,
+    });
+    // The toolbar that held the focus is gone now.
+    this.trashButton().focus();
   }
 }

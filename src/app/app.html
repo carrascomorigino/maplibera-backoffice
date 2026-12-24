@@ -1,111 +1,92 @@
-<header class="sticky top-0 z-20 shrink-0 border-b border-ink-100 bg-surface-card/90 backdrop-blur supports-[backdrop-filter]:bg-surface-card/75">
-  <div class="h-0.5 w-full bg-gradient-to-r from-primary via-brand-400 to-gold-400"></div>
-  <nav class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-3 sm:px-6">
-    <div class="flex min-w-0 flex-wrap items-center gap-x-6 gap-y-2">
+<header class="sticky top-0 z-20 shrink-0 border-b border-ink-900/12 bg-surface/92 backdrop-blur-[10px]">
+  <nav class="flex flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3 sm:px-6">
+    <div class="contents">
       <div class="flex items-center gap-2">
-        <span
-          aria-hidden="true"
-          class="flex h-7 w-7 items-center justify-center rounded-full bg-primary font-display text-sm text-on-primary"
-          >M</span
-        >
-        <span data-testid="nav-title" class="text-sm font-semibold tracking-tight text-ink-900">
+        <img
+          ngSrc="logotipo.png"
+          alt="Mapagino"
+          width="180"
+          height="55"
+          priority
+          class="w-[124px] sm:w-[148px]"
+        />
+        <span data-testid="nav-title" class="hidden text-xs font-medium text-ink-500 sm:inline">
           {{ language.t().nav.appTitle }}
         </span>
       </div>
       @if (auth.isAuthenticated()) {
-        <div class="scrollbar-hide -mx-4 flex w-[calc(100%+2rem)] items-center gap-1 overflow-x-auto px-4 sm:mx-0 sm:w-auto sm:px-0">
+        <div class="scrollbar-hide order-last -mx-4 flex w-[calc(100%+2rem)] items-center gap-1 overflow-x-auto px-4 xl:order-none xl:mx-0 xl:w-auto xl:px-0">
           <a
             routerLink="/"
-            routerLinkActive
+            routerLinkActive="nav-pill-active"
             [routerLinkActiveOptions]="{ exact: true }"
-            #dashboardActive="routerLinkActive"
-            [class.text-brand-700]="dashboardActive.isActive"
-            [class.text-ink-600]="!dashboardActive.isActive"
-            [class.font-semibold]="dashboardActive.isActive"
-            [class.font-medium]="!dashboardActive.isActive"
-            [class.shadow-nav-active]="dashboardActive.isActive"
-            class="shrink-0 whitespace-nowrap rounded-md px-3 py-2 text-sm transition-colors hover:bg-brand-50 hover:text-brand-700"
+            ariaCurrentWhenActive="page"
+            class="nav-pill"
           >
             {{ language.t().nav.dashboardLink }}
           </a>
           <a
             routerLink="/guide/sections"
-            routerLinkActive
-            #sectionsActive="routerLinkActive"
-            [class.text-brand-700]="sectionsActive.isActive"
-            [class.text-ink-600]="!sectionsActive.isActive"
-            [class.font-semibold]="sectionsActive.isActive"
-            [class.font-medium]="!sectionsActive.isActive"
-            [class.shadow-nav-active]="sectionsActive.isActive"
-            class="shrink-0 whitespace-nowrap rounded-md px-3 py-2 text-sm transition-colors hover:bg-brand-50 hover:text-brand-700"
+            routerLinkActive="nav-pill-active"
+            ariaCurrentWhenActive="page"
+            class="nav-pill"
           >
             {{ language.t().nav.sectionsLink }}
           </a>
           <a
             routerLink="/resources"
-            routerLinkActive
-            #resourcesActive="routerLinkActive"
-            [class.text-brand-700]="resourcesActive.isActive"
-            [class.text-ink-600]="!resourcesActive.isActive"
-            [class.font-semibold]="resourcesActive.isActive"
-            [class.font-medium]="!resourcesActive.isActive"
-            [class.shadow-nav-active]="resourcesActive.isActive"
-            class="shrink-0 whitespace-nowrap rounded-md px-3 py-2 text-sm transition-colors hover:bg-brand-50 hover:text-brand-700"
+            routerLinkActive="nav-pill-active"
+            ariaCurrentWhenActive="page"
+            class="nav-pill"
           >
             {{ language.t().nav.resourcesLink }}
           </a>
           <a
             routerLink="/news"
-            routerLinkActive
-            #newsActive="routerLinkActive"
-            [class.text-brand-700]="newsActive.isActive"
-            [class.text-ink-600]="!newsActive.isActive"
-            [class.font-semibold]="newsActive.isActive"
-            [class.font-medium]="!newsActive.isActive"
-            [class.shadow-nav-active]="newsActive.isActive"
-            class="shrink-0 whitespace-nowrap rounded-md px-3 py-2 text-sm transition-colors hover:bg-brand-50 hover:text-brand-700"
+            routerLinkActive="nav-pill-active"
+            ariaCurrentWhenActive="page"
+            class="nav-pill"
           >
             {{ language.t().nav.newsLink }}
           </a>
           <a
             routerLink="/organizations"
-            routerLinkActive
-            #organizationsActive="routerLinkActive"
-            [class.text-brand-700]="organizationsActive.isActive"
-            [class.text-ink-600]="!organizationsActive.isActive"
-            [class.font-semibold]="organizationsActive.isActive"
-            [class.font-medium]="!organizationsActive.isActive"
-            [class.shadow-nav-active]="organizationsActive.isActive"
-            class="shrink-0 whitespace-nowrap rounded-md px-3 py-2 text-sm transition-colors hover:bg-brand-50 hover:text-brand-700"
+            routerLinkActive="nav-pill-active"
+            ariaCurrentWhenActive="page"
+            class="nav-pill"
           >
             {{ language.t().nav.organizationsLink }}
           </a>
           <a
             routerLink="/professionals"
-            routerLinkActive
-            #professionalsActive="routerLinkActive"
-            [class.text-brand-700]="professionalsActive.isActive"
-            [class.text-ink-600]="!professionalsActive.isActive"
-            [class.font-semibold]="professionalsActive.isActive"
-            [class.font-medium]="!professionalsActive.isActive"
-            [class.shadow-nav-active]="professionalsActive.isActive"
-            class="shrink-0 whitespace-nowrap rounded-md px-3 py-2 text-sm transition-colors hover:bg-brand-50 hover:text-brand-700"
+            routerLinkActive="nav-pill-active"
+            ariaCurrentWhenActive="page"
+            class="nav-pill"
           >
             {{ language.t().nav.professionalsLink }}
+          </a>
+          <a
+            routerLink="/public-figures"
+            routerLinkActive="nav-pill-active"
+            ariaCurrentWhenActive="page"
+            class="nav-pill"
+          >
+            {{ language.t().nav.publicFiguresLink }}
           </a>
         </div>
       }
     </div>
-    <div class="flex items-center gap-3">
+    <div class="ml-auto flex items-center gap-1 sm:gap-3">
       @if (auth.user(); as user) {
-        <span data-testid="signed-in-as" class="hidden text-xs text-ink-600 sm:inline">
+        <span data-testid="signed-in-as" class="hidden text-xs text-ink-600 2xl:inline">
           {{ language.t().auth.signedInAs(user.email ?? '') }}
         </span>
         <button
           type="button"
           data-testid="sign-out"
+          [attr.title]="language.t().auth.signedInAs(user.email ?? '')"
           (click)="signOut()"
-          class="rounded-md px-3 py-1.5 text-sm font-medium text-ink-600 transition-colors hover:bg-brand-50 hover:text-brand-700"
+          class="nav-pill cursor-pointer"
         >
           {{ language.t().nav.signOutButton }}
         </button>
@@ -115,6 +96,6 @@
   </nav>
 </header>
 
-<div class="min-h-0 flex-1 overflow-y-auto">
+<main class="min-h-0 flex-1 overflow-y-auto">
   <router-outlet />
-</div>
+</main>

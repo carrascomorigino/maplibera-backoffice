@@ -8,9 +8,9 @@
       "port": 4200
     },
     {
-      "name": "maplibera-dev-verify",
-      "runtimeExecutable": "npx",
-      "runtimeArgs": ["ng", "serve", "--port", "4201"],
+      "name": "maplibera-local",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "start:local"],
       "port": 4201
     }
   ]

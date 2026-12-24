@@ -195,4 +195,26 @@ describe('ProfessionalService', () => {
 
     await expect(promise).rejects.toBeTruthy();
   });
+
+  it('DELETEs /:id on delete and removes the professional from the list', async () => {
+    await setup([professional({ id: 'a' }), professional({ id: 'b' })]);
+
+    const promise = service.delete('a');
+    const req = httpMock.expectOne(`${BASE_URL}/a`);
+    expect(req.request.method).toBe('DELETE');
+    req.flush(null);
+
+    await promise;
+    expect(service.professionals().map((p) => p.id)).toEqual(['b']);
+  });
+
+  it('puts a restored item back in the list', async () => {
+    await setup([professional({ id: 'a' })]);
+
+    const promise = service.trash.restore('b');
+    httpMock.expectOne(`${BASE_URL}/trash/b/restore`).flush(professional({ id: 'b' }));
+    await promise;
+
+    expect(service.professionals().map((entry) => entry.id)).toEqual(['a', 'b']);
+  });
 });

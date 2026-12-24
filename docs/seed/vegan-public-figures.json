@@ -1,0 +1,943 @@
+[
+  {
+    "slug": "ben-finegold",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/2013_08_Ben_Finegold_%289430861911%29_%28cropped%29.png/960px-2013_08_Ben_Finegold_%289430861911%29_%28cropped%29.png",
+        "description": "Ben Finegold en 2013, sentado con camisa azul"
+      }
+    ],
+    "group": "streamer",
+    "countryCode": "US",
+    "sourceUrl": "https://www.youtube.com/watch?v=zWyUauVdbOc",
+    "sourceDate": "2025-06-16",
+    "videoUrl": "https://www.youtube.com/watch?v=zWyUauVdbOc",
+    "socialLinks": {
+      "youtube": "https://www.youtube.com/@GMBenjaminFinegold",
+      "twitch": "https://www.twitch.tv/thevegangrandmaster"
+    },
+    "es": {
+      "name": "Ben Finegold",
+      "bio": "Ben Finegold es gran maestro de ajedrez de Estados Unidos. Transmite partidas y clases en vivo en Twitch, y también publica videos en YouTube. Fue vegetariano desde los 16 años y es vegano desde enero de 2019. En una entrevista de 2025 explicó que no le parecía correcto matar animales para comerlos. También dijo que el veganismo no es solo una dieta, y que evita comprar productos que dañan a los animales."
+    },
+    "en": {
+      "name": "Ben Finegold",
+      "bio": "Ben Finegold is a chess grandmaster from the United States. He streams games and lessons live on Twitch, and he also posts videos on YouTube. He was a vegetarian from the age of 16 and has been vegan since January 2019. In a 2025 interview he explained that he did not think it was right to kill animals to eat them. He also said that veganism is not only a diet, and that he avoids products that harm animals."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "US"
+      ],
+      "officialUrl": "https://www.twitch.tv/thevegangrandmaster",
+      "sources": [
+        "https://www.youtube.com/watch?v=zWyUauVdbOc",
+        "https://en.wikipedia.org/wiki/Ben_Finegold",
+        "https://www.perpetualchesspod.com/new-blog/2026/4/14/ep-478-gm-ben-finegold-on-the-candidates-the-hansmagnus-netflix-documentary-and-taketaketakes-bold-business-move"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "In a filmed interview he says he did not think it was right to kill animals and eat them, so he became vegan.",
+      "claims": [
+        {
+          "claim": "His reason is the animals (spoken at 1:44, automatic transcript)",
+          "quote": "I didn't think it was right to to murder animals and eat them",
+          "source": "https://www.youtube.com/watch?v=zWyUauVdbOc"
+        },
+        {
+          "claim": "Vegan since 2019",
+          "quote": "has been vegan since New Year's Day 2019",
+          "source": "https://en.wikipedia.org/wiki/Ben_Finegold"
+        },
+        {
+          "claim": "Still active in 2026, streaming is one of his topics",
+          "quote": "health, streaming, poker, travel",
+          "source": "https://www.perpetualchesspod.com/new-blog/2026/4/14/ep-478-gm-ben-finegold-on-the-candidates-the-hansmagnus-netflix-documentary-and-taketaketakes-bold-business-move"
+        },
+        {
+          "claim": "Veganism is more than a diet (spoken at 2:14, automatic transcript)",
+          "quote": "isn't just a diet. It's a lifestyle",
+          "source": "https://www.youtube.com/watch?v=zWyUauVdbOc"
+        },
+        {
+          "claim": "He avoids products that harm animals (spoken at 2:03, automatic transcript)",
+          "quote": "I try to buy things that are vegan now",
+          "source": "https://www.youtube.com/watch?v=zWyUauVdbOc"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/2013_08_Ben_Finegold_%289430861911%29_%28cropped%29.png/960px-2013_08_Ben_Finegold_%289430861911%29_%28cropped%29.png",
+          "license": "CC BY 2.0, T.V.A.",
+          "page": "https://commons.wikimedia.org/wiki/File:2013_08_Ben_Finegold_(9430861911)_(cropped).png"
+        }
+      ],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "not readable by script: https://www.youtube.com/watch?v=zWyUauVdbOc (the quote is spoken; read in the transcript panel of the video at 1:44)",
+        "Borderline: he gives the animals as a reason, but in the same answer he says that a New Year's resolution \"was the important part\".",
+        "His old Twitch name still appears on some pages; the channel in the link is the one that streams now (last stream seen: December 2026).",
+        "The photo is from 2013."
+      ],
+      "openedInBrowser": [
+        "https://www.youtube.com/watch?v=zWyUauVdbOc"
+      ]
+    }
+  },
+  {
+    "slug": "bernardo-ficarella",
+    "images": [],
+    "group": "athlete",
+    "countryCode": "BR",
+    "sourceUrl": "https://plantbasednews.org/culture/sport/judo-brazilian-jiu-jitsu-vegan-animals/",
+    "sourceDate": "2026-08-12",
+    "socialLinks": {},
+    "es": {
+      "name": "Bernardo Ficarella",
+      "bio": "Bernardo Ficarella es un atleta brasileño de judo y jiu-jitsu que vive en Irlanda. Es cinturón negro en las dos disciplinas y copropietario de la academia JSBJJ Cavan. Cuenta que ganó cuatro veces su división de peso en torneos ADCC de lucha y sumisión, y dos veces la división absoluta. Es vegano desde hace unos diez años. Dice que lo eligió por los animales, porque no ve justificación para matarlos por el gusto de un momento."
+    },
+    "en": {
+      "name": "Bernardo Ficarella",
+      "bio": "Bernardo Ficarella is a Brazilian judo and jiu-jitsu athlete who lives in Ireland. He is a black belt in both disciplines and co-owns the JSBJJ Cavan academy. He says he has won his weight division four times at ADCC submission fighting events, and the absolute division twice. He has been vegan for about ten years. He says he chose it for the animals, because he sees no justification for killing them for a moment of taste."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "BR"
+      ],
+      "officialUrl": "https://www.instagram.com/jsbjjcavan/",
+      "sources": [
+        "https://plantbasednews.org/culture/sport/judo-brazilian-jiu-jitsu-vegan-animals/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "He says directly that he chose to become vegan for the animals.",
+      "claims": [
+        {
+          "claim": "Vegan for the animals",
+          "quote": "I chose to become vegan for the animals",
+          "source": "https://plantbasednews.org/culture/sport/judo-brazilian-jiu-jitsu-vegan-animals/"
+        }
+      ],
+      "imageCredits": [],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "He is not widely known, and there is only one source. His results are his own statement to the outlet.",
+        "No free photo found, and no personal account confirmed. The official link is the Instagram of his academy, as linked by the article."
+      ]
+    }
+  },
+  {
+    "slug": "emma-garcia",
+    "images": [],
+    "group": "athlete",
+    "countryCode": "ES",
+    "sourceUrl": "https://unionvegetariana.org/emma-garcia-deportista-vegana-campeona-europea-y-subcampeona-mundial-de-natacion-artistica/",
+    "sourceDate": "2024-10-25",
+    "socialLinks": {},
+    "es": {
+      "name": "Emma García",
+      "bio": "Emma García es una exnadadora artística española. Compitió con la selección de su país, fue campeona de Europa y ganó medallas en campeonatos mundiales. Completó su cambio al veganismo en 2021, cuando todavía competía al máximo nivel. Dice que el veganismo es por los animales y que esa fue su razón para cambiar. Por eso también lo aplica a la ropa y los cosméticos, no solo a la comida."
+    },
+    "en": {
+      "name": "Emma García",
+      "bio": "Emma García is a former artistic swimmer from Spain. She competed for her national team, was a European champion and won medals at world championships. She completed her change to veganism in 2021, while she was still competing at the top level. She says that veganism is for the animals and that this was her reason to change. For that reason she also applies it to clothes and cosmetics, not only to food."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "ES"
+      ],
+      "officialUrl": "https://unionvegetariana.org/emma-garcia-deportista-vegana-campeona-europea-y-subcampeona-mundial-de-natacion-artistica/",
+      "sources": [
+        "https://unionvegetariana.org/emma-garcia-deportista-vegana-campeona-europea-y-subcampeona-mundial-de-natacion-artistica/",
+        "https://www.directoalpaladar.com/recetas-vegetarianas/nadadora-olimpica-a-mentora-historia-emma-garcia-quiero-ayudar-a-personas-que-quieran-ser-veganas-a-hacerlo-bien",
+        "https://www.greatveganathletes.com/emma-garcia-artistic-swimmer/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "She says that veganism is for the animals and that this was her reason to change her life.",
+      "claims": [
+        {
+          "claim": "Vegan for the animals",
+          "quote": "Siempre digo que el veganismo es por los animales",
+          "source": "https://unionvegetariana.org/emma-garcia-deportista-vegana-campeona-europea-y-subcampeona-mundial-de-natacion-artistica/"
+        }
+      ],
+      "imageCredits": [],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "The official link is an interview, not a site of her own.",
+        "The pages do not give the same count of medals, so the text gives no count.",
+        "No official website and no free photo found. Two interviews link https://www.instagram.com/emma.garcia13/ but no page of her own confirms it.",
+        "The newest page found about her is from 2025-05-25. A Spanish TV presenter has the same name."
+      ]
+    }
+  },
+  {
+    "slug": "alberto-pelaez-serrano",
+    "images": [
+      {
+        "url": "https://albertopelaez.com/wp-content/uploads/2021/03/03.jpg",
+        "description": "Alberto Peláez corre por un sendero de bosque"
+      }
+    ],
+    "group": "athlete",
+    "countryCode": "ES",
+    "sourceUrl": "https://somosveganos.es/alberto-pelaez-el-atleta-que-no-come-animales-y-gana-carreras-de-mas-de-100-kilometros/",
+    "sourceDate": "2021-08-17",
+    "socialLinks": {
+      "website": "https://albertopelaez.com/"
+    },
+    "es": {
+      "name": "Alberto Peláez Serrano",
+      "bio": "Alberto Peláez Serrano es un corredor de ultradistancia de montaña y ciclista de larga distancia de España. Es vegano desde 2011 y usa el deporte para defender a los animales. En 2025 ganó una prueba de ciclismo de 720 kilómetros por España, con la foto de un cerdito en la bicicleta para recordar por quién competía. Es autor del libro No como animales."
+    },
+    "en": {
+      "name": "Alberto Peláez Serrano",
+      "bio": "Alberto Peláez Serrano is a mountain ultrarunner and long-distance cyclist from Spain. He has been vegan since 2011 and uses sport to defend animals. In 2025 he won a 720-kilometre cycling event across Spain, with a photo of a piglet on his bike to remind him who he was competing for. He is the author of the book No como animales (in Spanish)."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "ES"
+      ],
+      "officialUrl": "https://albertopelaez.com/",
+      "sources": [
+        "https://somosveganos.es/alberto-pelaez-el-atleta-que-no-come-animales-y-gana-carreras-de-mas-de-100-kilometros/",
+        "https://www.greatveganathletes.com/news/vegan-cyclist-crosses-spain-in-a-heatwave-for-convincing-win/",
+        "https://albertopelaez.com/quien-soy/",
+        "https://albertopelaez.com/el-libro/",
+        "https://unionvegetariana.org/entrevista-a-alberto-pelaez-deportista-vegpower/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "He says that his goal has been to defend animals from the moment he became vegan.",
+      "claims": [
+        {
+          "claim": "His goal is to defend animals",
+          "quote": "Mi objetivo es defender a los animales",
+          "source": "https://somosveganos.es/alberto-pelaez-el-atleta-que-no-come-animales-y-gana-carreras-de-mas-de-100-kilometros/"
+        },
+        {
+          "claim": "Same reason in the report on his 2025 win",
+          "quote": "I had a photo of a piglet on my bike to remind me",
+          "source": "https://www.greatveganathletes.com/news/vegan-cyclist-crosses-spain-in-a-heatwave-for-convincing-win/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://albertopelaez.com/wp-content/uploads/2021/03/03.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://albertopelaez.com/fotos/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "The report on the 2025 win shows the date 10 July 2025 on the page.",
+        "His Instagram is linked only by a third-party profile, so it is not included."
+      ]
+    }
+  },
+  {
+    "slug": "fiona-oakes",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/FionaOakes.jpg",
+        "description": "Fiona Oakes en 2016 con una camiseta de su fundación"
+      }
+    ],
+    "group": "athlete",
+    "countryCode": "GB",
+    "sourceUrl": "https://theecologist.org/2020/jan/30/vegan-running",
+    "sourceDate": "2020-01-30",
+    "socialLinks": {
+      "website": "https://fionaoakesfoundation.com/",
+      "youtube": "https://www.youtube.com/channel/UCfTQBI82QDN1nrGVpUKR2Aw"
+    },
+    "es": {
+      "name": "Fiona Oakes",
+      "bio": "Fiona Oakes es una corredora británica de maratón y ultradistancia, con cuatro récords Guinness en pruebas de resistencia. Es vegana desde los seis años, por su rechazo a la violencia contra otros seres vivos. Fundó el santuario Tower Hill Stables, que cuida a cientos de animales rescatados, y en 2004 inició el club Vegan Runners. Corre para dar visibilidad al veganismo y dice que los animales son su motivación para entrenar."
+    },
+    "en": {
+      "name": "Fiona Oakes",
+      "bio": "Fiona Oakes is a British marathon and ultra-distance runner with four Guinness World Records in endurance events. She has been vegan since the age of six, because she rejects violence against other living beings. She founded the Tower Hill Stables sanctuary, which cares for hundreds of rescued animals, and in 2004 she started the Vegan Runners club. She runs to make veganism visible and says that the animals are her motivation to train."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "GB"
+      ],
+      "officialUrl": "https://fionaoakesfoundation.com/",
+      "sources": [
+        "https://theecologist.org/2020/jan/30/vegan-running",
+        "https://www.watsonwolfe.com/2021/08/03/inspirational-vegans-fiona-oakes-record-breaking-athlete/",
+        "https://plantbasednews.org/culture/sport/vegan-athlete-fiona-oakes-running-sanctuary/",
+        "https://fionaoakesfoundation.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "In an article that she wrote, she says she has been vegan since she was six out of abhorrence of violence against other living things.",
+      "claims": [
+        {
+          "claim": "Vegan because she rejects violence against animals",
+          "quote": "moved by my abhorrence of violence against other living things",
+          "source": "https://theecologist.org/2020/jan/30/vegan-running"
+        },
+        {
+          "claim": "The animals are her motivation",
+          "quote": "They are my motivation and inspiration to train",
+          "source": "https://www.watsonwolfe.com/2021/08/03/inspirational-vegans-fiona-oakes-record-breaking-athlete/"
+        },
+        {
+          "claim": "Four records",
+          "quote": "four Guinness recognised World Records in endurance events",
+          "source": "https://fionaoakesfoundation.com/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/FionaOakes.jpg",
+          "license": "CC BY-SA 3.0, Martin Morgan",
+          "page": "https://commons.wikimedia.org/wiki/File:FionaOakes.jpg"
+        }
+      ],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "The newest dated page found about her veganism is from 2024-12-14."
+      ]
+    }
+  },
+  {
+    "slug": "dotsie-bausch",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Dotsie_Bausch_WCh_2011.jpg",
+        "description": "Dotsie Bausch con su medalla en el Mundial de pista de 2011"
+      }
+    ],
+    "group": "athlete",
+    "countryCode": "US",
+    "sourceUrl": "https://www.runspirited.com/single-post/olympic-medalist-inspires-with-her-plant-based-milk-advocacy",
+    "sourceDate": "2020-10-04",
+    "socialLinks": {},
+    "es": {
+      "name": "Dotsie Bausch",
+      "bio": "Dotsie Bausch es una exciclista de pista de Estados Unidos. Ganó la medalla de plata en persecución por equipos en los Juegos Olímpicos de Londres 2012. Se hizo vegana antes de esos Juegos, después de ver imágenes de un matadero, porque ya no quería contribuir a la explotación de los animales. Luego fundó Switch4Good, una organización que promueve dejar los lácteos."
+    },
+    "en": {
+      "name": "Dotsie Bausch",
+      "bio": "Dotsie Bausch is a former track cyclist from the United States. She won the silver medal in team pursuit at the London 2012 Olympic Games. She went vegan before those Games, after she saw footage from a slaughterhouse, because she no longer wanted to contribute to the exploitation of animals. She later founded Switch4Good, an organization that promotes giving up dairy."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "US"
+      ],
+      "officialUrl": "https://switch4good.org/",
+      "sources": [
+        "https://www.runspirited.com/single-post/olympic-medalist-inspires-with-her-plant-based-milk-advocacy",
+        "https://celiacselfcare.christinaheiser.com/p/dotsie-bausch-vegan-athlete",
+        "https://switch4good.org/news/",
+        "https://en.wikipedia.org/wiki/Dotsie_Bausch"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "She says she could no longer contribute to animal agriculture after she saw footage from a slaughterhouse.",
+      "claims": [
+        {
+          "claim": "She stopped because of what is done to animals",
+          "quote": "I decided I no longer could contribute to the horrors",
+          "source": "https://www.runspirited.com/single-post/olympic-medalist-inspires-with-her-plant-based-milk-advocacy"
+        },
+        {
+          "claim": "Same reason in a 2024 interview",
+          "quote": "Why am I eating my friends?",
+          "source": "https://celiacselfcare.christinaheiser.com/p/dotsie-bausch-vegan-athlete"
+        },
+        {
+          "claim": "Presented as vegan in September 2026",
+          "quote": "Vegan Olympian Dotsie Bausch",
+          "source": "https://switch4good.org/news/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Dotsie_Bausch_WCh_2011.jpg",
+          "license": "CC BY-SA 3.0, Nicola (Wikipedia en alemán)",
+          "page": "https://commons.wikimedia.org/wiki/File:Dotsie_Bausch_WCh_2011.jpg"
+        }
+      ],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "Her organization often uses health arguments against dairy. Her own reason, in the two interviews, is the animals.",
+        "No personal social account confirmed. Her own site opened as an empty page."
+      ]
+    }
+  },
+  {
+    "slug": "ahmed-labban",
+    "images": [],
+    "group": "athlete",
+    "countryCode": "LB",
+    "sourceUrl": "https://plantbasednews.org/culture/sport/veganism-fight-world-vegan-mma-fighter/",
+    "sourceDate": "2026-08-09",
+    "socialLinks": {},
+    "es": {
+      "name": "Ahmed Labban",
+      "bio": "Ahmed Labban es un peleador profesional libanés de artes marciales mixtas (MMA) que vive y entrena en Croacia. Es vegano desde abril de 2023. Cuenta que su razón principal fueron unos videos que le mostraron la crueldad contra los animales. En 2026 fue la imagen del festival ZeGeVege de Zagreb. Para él, ser fuerte significa proteger a los más vulnerables, y el veganismo es una lucha por un mundo más justo."
+    },
+    "en": {
+      "name": "Ahmed Labban",
+      "bio": "Ahmed Labban is a professional mixed martial arts (MMA) fighter from Lebanon who lives and trains in Croatia. He has been vegan since April 2023. He says his main reason was some videos that showed him the cruelty against animals. In 2026 he was the face of the ZeGeVege festival in Zagreb. For him, being strong means protecting the most vulnerable, and veganism is a fight for a more just world."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "LB"
+      ],
+      "officialUrl": "https://plantbasednews.org/culture/sport/veganism-fight-world-vegan-mma-fighter/",
+      "sources": [
+        "https://plantbasednews.org/culture/sport/veganism-fight-world-vegan-mma-fighter/",
+        "https://www.middleeastvegansociety.org/blog/interview-with-ahmed-el-labban-aka-the-shadow-a-vegan-and-a-professional-mma-fighter",
+        "https://metro-portal.hr/profesionalni-mma-borac-u-kampanji-za-pravedniji-svijet/156893"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "He says animals feel pain and want to live like us, and that this is why veganism is a fight for a more just world for him.",
+      "claims": [
+        {
+          "claim": "His reason is the animals (2026)",
+          "quote": "Animals feel pain and fear and want to live just like us",
+          "source": "https://plantbasednews.org/culture/sport/veganism-fight-world-vegan-mma-fighter/"
+        },
+        {
+          "claim": "Same main reason in a 2024 interview",
+          "quote": "learned how cruel it is to torture animals",
+          "source": "https://www.middleeastvegansociety.org/blog/interview-with-ahmed-el-labban-aka-the-shadow-a-vegan-and-a-professional-mma-fighter"
+        }
+      ],
+      "imageCredits": [],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "He also praises the effect on health and performance, but names the animals as the main reason.",
+        "The newest fight found is from May 2025, so it is not confirmed that he still competes.",
+        "The official link is a news article. No official website, free photo or personal account confirmed from a page of his own."
+      ]
+    }
+  },
+  {
+    "slug": "nisha-vora",
+    "images": [
+      {
+        "url": "https://rainbowplantlife.com/wp-content/uploads/2025/12/nisha-peeling-vegetables-over-counter.jpg",
+        "description": "Nisha Vora prepara verduras en una cocina"
+      }
+    ],
+    "group": "creator",
+    "countryCode": "US",
+    "sourceUrl": "https://impactpodcast.com/episode/2025/02/dishing-up-big-vegan-flavor-with-nisha-vora/",
+    "sourceDate": "2025-02-11",
+    "socialLinks": {
+      "website": "https://rainbowplantlife.com/",
+      "instagram": "https://www.instagram.com/rainbowplantlife/",
+      "youtube": "https://www.youtube.com/channel/UCDbZvuDA_tZ6XP5wKKFuemQ"
+    },
+    "es": {
+      "name": "Nisha Vora",
+      "bio": "Nisha Vora es la creadora de Rainbow Plant Life, un sitio web y canal de YouTube con recetas veganas. Estudió Derecho en Harvard y trabajó como abogada antes de dedicarse a la cocina. Cuenta que se hizo vegana sobre todo por razones éticas, después de ver documentales sobre cómo se trata a los animales. Es autora del libro de cocina Big Vegan Flavor."
+    },
+    "en": {
+      "name": "Nisha Vora",
+      "bio": "Nisha Vora is the creator of Rainbow Plant Life, a website and YouTube channel with vegan recipes. She studied law at Harvard and worked as a lawyer before she moved to cooking. She says she went vegan mainly for ethical reasons, after she watched documentaries about how animals are treated. She is the author of the cookbook Big Vegan Flavor."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "US"
+      ],
+      "officialUrl": "https://rainbowplantlife.com/",
+      "sources": [
+        "https://impactpodcast.com/episode/2025/02/dishing-up-big-vegan-flavor-with-nisha-vora/",
+        "https://www.plantstrongpodcast.com/blog/nisha-vora",
+        "https://rainbowplantlife.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "She says in her own words that she went vegan primarily for ethical reasons and was aghast at how animals are treated.",
+      "claims": [
+        {
+          "claim": "She went vegan mainly for ethics",
+          "quote": "I did go vegan for primarily ethical reasons.",
+          "source": "https://impactpodcast.com/episode/2025/02/dishing-up-big-vegan-flavor-with-nisha-vora/"
+        },
+        {
+          "claim": "The treatment of animals moved her",
+          "quote": "I was aghast at how we treat animals",
+          "source": "https://impactpodcast.com/episode/2025/02/dishing-up-big-vegan-flavor-with-nisha-vora/"
+        },
+        {
+          "claim": "Same reason in an older interview",
+          "quote": "I went vegan for ethical reasons",
+          "source": "https://www.plantstrongpodcast.com/blog/nisha-vora"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://rainbowplantlife.com/wp-content/uploads/2025/12/nisha-peeling-vegetables-over-counter.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://rainbowplantlife.com/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "In the same interview she also names environment and human health as reasons, after ethics."
+      ],
+      "openedInBrowser": [
+        "https://rainbowplantlife.com/"
+      ]
+    }
+  },
+  {
+    "slug": "gloria-carrion",
+    "images": [
+      {
+        "url": "https://www.lagloriavegana.com/wp-content/uploads/2021/01/Gloria-2021-1049-scaled.jpg",
+        "description": "Gloria Carrión aliña una ensalada en una cocina"
+      }
+    ],
+    "group": "creator",
+    "countryCode": "ES",
+    "sourceUrl": "https://www.buenoyvegano.com/2026/05/04/entrevista-gloria-carrion/",
+    "sourceDate": "2026-05-04",
+    "socialLinks": {
+      "website": "https://www.lagloriavegana.com/",
+      "instagram": "https://www.instagram.com/gloriacarrion_"
+    },
+    "es": {
+      "name": "Gloria Carrión",
+      "bio": "Gloria Carrión, también conocida como La Gloria Vegana, es una creadora de recetas de Córdoba (España) que vive en Barcelona. Comparte platos veganos fáciles, muchos de ellos versiones de la cocina tradicional. Explica que el veganismo es una postura ética y política, y que los animales no están a nuestro servicio. Es autora de La Biblia de la cocina vegana y participa en Cor, un proyecto de cocina vegetal."
+    },
+    "en": {
+      "name": "Gloria Carrión",
+      "bio": "Gloria Carrión, also known as La Gloria Vegana, is a recipe creator from Córdoba (Spain) who lives in Barcelona. She shares easy vegan dishes, many of them versions of traditional food. She explains that veganism is an ethical and political position, and that animals are not at our service. She is the author of La Biblia de la cocina vegana and takes part in Cor, a plant-based cooking project."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "ES"
+      ],
+      "officialUrl": "https://www.lagloriavegana.com/",
+      "sources": [
+        "https://www.buenoyvegano.com/2026/05/04/entrevista-gloria-carrion/",
+        "https://www.diezminutos.es/cocina/alimentos-nutricion/a70323516/gloria-carrion-influencer-cocina-vegana-alimentacion-vegetal-entrevista/",
+        "https://www.lagloriavegana.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "She defines veganism as an ethical position against using animals and hopes for a world without animal exploitation.",
+      "claims": [
+        {
+          "claim": "She links the change to not exploiting animals",
+          "quote": "es el camino para no explotar a los animales",
+          "source": "https://www.buenoyvegano.com/2026/05/04/entrevista-gloria-carrion/"
+        },
+        {
+          "claim": "She hopes for a world without animal exploitation",
+          "quote": "luchando por un mundo sin explotación animal",
+          "source": "https://www.buenoyvegano.com/2026/05/04/entrevista-gloria-carrion/"
+        },
+        {
+          "claim": "She sees veganism as ethics, not only food",
+          "quote": "considera que los animales no están a nuestro servicio",
+          "source": "https://www.diezminutos.es/cocina/alimentos-nutricion/a70323516/gloria-carrion-influencer-cocina-vegana-alimentacion-vegetal-entrevista/"
+        },
+        {
+          "claim": "She speaks as a vegan (\"we do not use animals\")",
+          "quote": "no usamos a los animales ni para comer, ni para vestirnos",
+          "source": "https://www.diezminutos.es/cocina/alimentos-nutricion/a70323516/gloria-carrion-influencer-cocina-vegana-alimentacion-vegetal-entrevista/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://www.lagloriavegana.com/wp-content/uploads/2021/01/Gloria-2021-1049-scaled.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.lagloriavegana.com/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "In early 2026 she changed her Instagram name from @lagloriavegana to @gloriacarrion_. Interviews after that still show her as vegan. Her website still links the old name; two magazines give the new one.",
+        "Bueno y Vegano says she has been vegan for \"more than four years\"; an article from 2021 on the same site says since 2014. The bio gives no year."
+      ],
+      "openedInBrowser": [
+        "https://www.diezminutos.es/cocina/alimentos-nutricion/a70323516/gloria-carrion-influencer-cocina-vegana-alimentacion-vegetal-entrevista/"
+      ]
+    }
+  },
+  {
+    "slug": "james-cromwell",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/James_Cromwell_2010.jpg/960px-James_Cromwell_2010.jpg",
+        "description": "James Cromwell en un evento en Beverly Hills, 2010"
+      }
+    ],
+    "group": "celebrity",
+    "countryCode": "US",
+    "sourceUrl": "https://plantbasednews.org/?p=361230",
+    "sourceDate": "2025-07-24",
+    "socialLinks": {},
+    "es": {
+      "name": "James Cromwell",
+      "bio": "James Cromwell es un actor y activista estadounidense, conocido por la película Babe (1995). Era vegetariano desde los años setenta, después de visitar un corral de ganado. Cuenta que decidió ser vegano en el segundo día de rodaje de Babe, cuando vio en la mesa del almuerzo carne de los mismos tipos de animales con los que había trabajado. Colabora con organizaciones por los animales, como PETA y Mercy For Animals."
+    },
+    "en": {
+      "name": "James Cromwell",
+      "bio": "James Cromwell is an American actor and activist, known for the film Babe (1995). He had been vegetarian since the 1970s, after he visited a stockyard. He says he decided to go vegan on the second day of filming Babe, when he saw on the lunch table the same kinds of animals he had worked with. He works with organizations for animals, such as PETA and Mercy For Animals."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "US"
+      ],
+      "officialUrl": "https://plantbasednews.org/?p=361230",
+      "sources": [
+        "https://plantbasednews.org/?p=361230",
+        "https://www.dickkingsmith.com/james-cromwell-on-making-babe-the-talking-pig-classic/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "He says he decided to become vegan when he saw animals like his co-stars served as food.",
+      "claims": [
+        {
+          "claim": "He tells why he went vegan",
+          "quote": "That was when I decided to become a vegan.",
+          "source": "https://plantbasednews.org/?p=361230"
+        },
+        {
+          "claim": "The reason was the animals on set",
+          "quote": "All the animals I’d worked with that morning were on the table",
+          "source": "https://plantbasednews.org/?p=361230"
+        },
+        {
+          "claim": "He says it again in another text",
+          "quote": "I went vegan on the second day of filming",
+          "source": "https://www.dickkingsmith.com/james-cromwell-on-making-babe-the-talking-pig-classic/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/James_Cromwell_2010.jpg/960px-James_Cromwell_2010.jpg",
+          "license": "CC BY-SA 3.0, Toglenn (Glenn Francis)",
+          "page": "https://commons.wikimedia.org/wiki/File:James_Cromwell_2010.jpg"
+        }
+      ],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "The quote was first given to The Guardian (July 2025); Plant Based News repeats it.",
+        "No official website or profile was confirmed: there are no social links, and officialUrl is the proof page."
+      ]
+    }
+  },
+  {
+    "slug": "clara-lago",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Clara_Lago_en_los_Premios_Goya_2017_%28cropped%29.jpg/960px-Clara_Lago_en_los_Premios_Goya_2017_%28cropped%29.jpg",
+        "description": "Clara Lago en los Premios Goya, 2017"
+      }
+    ],
+    "group": "celebrity",
+    "countryCode": "ES",
+    "sourceUrl": "https://www.hola.com/belleza/20181122133353/clara-lago-entrevista-dieta/",
+    "sourceDate": "2018-11-22",
+    "socialLinks": {},
+    "es": {
+      "name": "Clara Lago",
+      "bio": "Clara Lago es una actriz española de cine, televisión y teatro. En 2024 contó que llevaba más de siete años siendo vegana. El primer impulso fue un documental sobre el medio ambiente. Explica que no fue por salud, sino por un tema ético y moral: no quiere contribuir a la crueldad hacia los animales ni al daño al medio ambiente. Es cofundadora de la Fundación Ochotumbao, que apoya proyectos de defensa animal, y abrió en Madrid el restaurante vegano La Huerta Funky Castizo."
+    },
+    "en": {
+      "name": "Clara Lago",
+      "bio": "Clara Lago is a Spanish film, television and theatre actress. In 2024 she said she had been vegan for more than seven years. The first push was a documentary about the environment. She explains that it was not for health but for ethical and moral reasons: she does not want to add to cruelty to animals or to harm to the environment. She is a co-founder of the Ochotumbao Foundation, which supports animal defence projects, and she opened the vegan restaurant La Huerta Funky Castizo in Madrid."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "ES"
+      ],
+      "officialUrl": "https://www.ochotumbao.org/",
+      "sources": [
+        "https://www.hola.com/belleza/20181122133353/clara-lago-entrevista-dieta/",
+        "https://www.hola.com/cocina/noticias/20240227249964/clara-lago-entrevista-restaurante-vegano-madrid-huerta-funky-castizo/",
+        "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a36770621/clara-lago-consejos-reducir-carne-dieta/",
+        "https://www.ochotumbao.org/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "She says she went vegan for ethical and moral reasons, to not add to cruelty to animals and to the environment.",
+      "claims": [
+        {
+          "claim": "Her reason was ethics, not health",
+          "quote": "sino por un tema ético y moral",
+          "source": "https://www.hola.com/belleza/20181122133353/clara-lago-entrevista-dieta/"
+        },
+        {
+          "claim": "She does not want to add to cruelty to animals",
+          "quote": "a la crueldad que supone para el medio animal",
+          "source": "https://www.hola.com/belleza/20181122133353/clara-lago-entrevista-dieta/"
+        },
+        {
+          "claim": "She was still vegan for ethics in 2024",
+          "quote": "lo somos por una convicción ético-moral",
+          "source": "https://www.hola.com/cocina/noticias/20240227249964/clara-lago-entrevista-restaurante-vegano-madrid-huerta-funky-castizo/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Clara_Lago_en_los_Premios_Goya_2017_%28cropped%29.jpg/960px-Clara_Lago_en_los_Premios_Goya_2017_%28cropped%29.jpg",
+          "license": "CC BY-SA 4.0, Ruben Ortega",
+          "page": "https://commons.wikimedia.org/wiki/File:Clara_Lago_en_los_Premios_Goya_2017_(cropped).jpg"
+        }
+      ],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "Her first trigger was the film Cowspiracy, which is about the environment. Her own reasons join animals and environment.",
+        "No proof newer than 2024 was found, and it was not checked if the restaurant is still open. No official profile was confirmed."
+      ]
+    }
+  },
+  {
+    "slug": "ed-winters",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Ed_Winters_speaking_at_an_Animal_Rebellion_protest_event_in_2019.png",
+        "description": "Ed Winters habla en una protesta de Animal Rebellion, 2019"
+      }
+    ],
+    "group": "activist",
+    "countryCode": "GB",
+    "sourceUrl": "https://uk.news.yahoo.com/vegan-propaganda-author-ed-winters-082852730.html",
+    "sourceDate": "2024-05-02",
+    "socialLinks": {
+      "website": "https://earthlinged.org/",
+      "instagram": "https://www.instagram.com/earthlinged",
+      "youtube": "https://www.youtube.com/@ed.winters"
+    },
+    "es": {
+      "name": "Ed Winters (Earthling Ed)",
+      "bio": "Ed Winters, conocido como Earthling Ed, es un educador vegano británico. Es conocido por sus conversaciones tranquilas con personas que no son veganas, en universidades y en YouTube. Empezó a cuestionarse lo que comía cuando leyó la noticia del accidente de un camión que llevaba pollos al matadero. Su meta es reducir la violencia, la explotación y el sufrimiento de los animales. Escribió los libros This Is Vegan Propaganda, How to Argue With a Meat Eater y How to Go (and Stay) Vegan."
+    },
+    "en": {
+      "name": "Ed Winters (Earthling Ed)",
+      "bio": "Ed Winters, known as Earthling Ed, is a British vegan educator. He is known for his calm conversations with people who are not vegan, at universities and on YouTube. He started to question what he ate when he read the news of a crash of a truck that took chickens to a slaughterhouse. His goal is to reduce the violence, exploitation and suffering of animals. He wrote the books This Is Vegan Propaganda, How to Argue With a Meat Eater and How to Go (and Stay) Vegan."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "GB"
+      ],
+      "officialUrl": "https://earthlinged.org/",
+      "sources": [
+        "https://uk.news.yahoo.com/vegan-propaganda-author-ed-winters-082852730.html",
+        "https://www.vegansociety.com/node/125157",
+        "https://www.thecrimson.com/article/2022/10/20/earthling-ed/",
+        "https://earthlinged.org/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "He says the change is largely about less violence, exploitation and suffering for animals.",
+      "claims": [
+        {
+          "claim": "His reason is the animals",
+          "quote": "reducing animal violence, exploitation and suffering",
+          "source": "https://uk.news.yahoo.com/vegan-propaganda-author-ed-winters-082852730.html"
+        },
+        {
+          "claim": "He saw farmed animals as equal to loved animals",
+          "quote": "just the same as the animals I loved",
+          "source": "https://www.vegansociety.com/node/125157"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Ed_Winters_speaking_at_an_Animal_Rebellion_protest_event_in_2019.png",
+          "license": "CC BY 3.0, Joey Carbstrong",
+          "page": "https://commons.wikimedia.org/wiki/File:Ed_Winters_speaking_at_an_Animal_Rebellion_protest_event_in_2019.png"
+        }
+      ],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "The proof is from 2024, but his YouTube channel had new vegan videos in December 2026."
+      ],
+      "nameOnPage": "Ed Winters"
+    }
+  },
+  {
+    "slug": "genesis-butler",
+    "images": [],
+    "group": "activist",
+    "countryCode": "US",
+    "sourceUrl": "https://www.vegansociety.com/node/104624",
+    "sourceDate": "2016-03-22",
+    "socialLinks": {},
+    "es": {
+      "name": "Genesis Butler",
+      "bio": "Genesis Butler es una activista estadounidense por los animales y el medio ambiente. Se hizo vegana a los seis años, cuando supo que se mataba a los animales para comer. Es una de las personas más jóvenes que ha dado una charla TEDx. Fundó Genesis for Animals, que reúne fondos para santuarios, y ha dirigido Youth Climate Save, un movimiento de jóvenes sobre la ganadería y el clima."
+    },
+    "en": {
+      "name": "Genesis Butler",
+      "bio": "Genesis Butler is an American activist for animals and the environment. She went vegan at six, when she learned that animals were killed for food. She is one of the youngest people to give a TEDx talk. She founded Genesis for Animals, which raises funds for sanctuaries, and she has led Youth Climate Save, a youth movement about animal farming and the climate."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "US"
+      ],
+      "officialUrl": "https://proveg.org/news/genesis-butler/",
+      "sources": [
+        "https://proveg.org/news/genesis-butler/",
+        "https://www.vegansociety.com/node/104624"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "She calls herself an ethical vegan and says animals should not be killed for food or their milk taken.",
+      "claims": [
+        {
+          "claim": "She calls herself an ethical vegan",
+          "quote": "As an ethical vegan, I would never promote a flexitarian or vegetarian diet",
+          "source": "https://proveg.org/news/genesis-butler/"
+        },
+        {
+          "claim": "Her reason is the animals",
+          "quote": "shouldn’t kill animals for food or steal their milk, so I went vegan",
+          "source": "https://www.vegansociety.com/node/104624"
+        }
+      ],
+      "imageCredits": [],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "The page that gives her reason is from 2016; in March 2023 she still called herself an ethical vegan (ProVeg).",
+        "Newest proof read is from March 2023. A Bucknell University interview from March 2026 exists, but it was not readable by script: https://griotintern.blogs.bucknell.edu/2026/03/23/an-interview-with-genesis-butler/",
+        "It was not confirmed if Genesis for Animals and Youth Climate Save are active today. No official page or profile was confirmed: officialUrl is the proof page."
+      ]
+    }
+  },
+  {
+    "slug": "leah-garces",
+    "images": [],
+    "group": "activist",
+    "countryCode": "US",
+    "sourceUrl": "https://unboundproject.org/leah-garces/",
+    "sourceDate": "2019-06-27",
+    "socialLinks": {
+      "website": "https://www.leahgarces.com/",
+      "instagram": "https://www.instagram.com/leahgarces/"
+    },
+    "es": {
+      "name": "Leah Garcés",
+      "bio": "Leah Garcés es una activista estadounidense contra la ganadería industrial. Se define como vegana ética, y cuenta que dio el paso cuando fue madre y pensó en el vínculo entre las vacas lecheras y sus crías. Es conocida por hablar con criadores de pollos y ayudarlos a dejar esa industria, en lugar de tratarlos como enemigos. Fue presidenta de Mercy For Animals y en 2026 fue nombrada embajadora global de Compassion in World Farming, una organización de bienestar animal."
+    },
+    "en": {
+      "name": "Leah Garcés",
+      "bio": "Leah Garcés is an American activist against factory farming. She calls herself an ethical vegan, and says she took the step when she became a mother and thought of the bond between dairy cows and their calves. She is known for talking with chicken farmers and helping them to leave that industry, instead of treating them as enemies. She was president of Mercy For Animals, and in 2026 she became Global Ambassador of Compassion in World Farming, an animal welfare organization."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "US"
+      ],
+      "officialUrl": "https://www.leahgarces.com/",
+      "sources": [
+        "https://80000hours.org/podcast/episodes/leah-garces-chicken-industry/",
+        "https://unboundproject.org/leah-garces/",
+        "https://vegconomist.com/company-news/people/leah-garces-returns-compassion-in-world-farming-lead-movement-building-push/",
+        "https://www.leahgarces.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "She calls herself an ethical vegan and works to end the exploitation of animals for food.",
+      "claims": [
+        {
+          "claim": "She went vegan when she linked her own children to dairy cows and their calves",
+          "quote": "that bond that I had with my son was the bond",
+          "source": "https://unboundproject.org/leah-garces/"
+        },
+        {
+          "claim": "She calls herself an ethical vegan",
+          "quote": "I’m an ethical vegan",
+          "source": "https://80000hours.org/podcast/episodes/leah-garces-chicken-industry/"
+        },
+        {
+          "claim": "Her goal is the end of animal use for food",
+          "quote": "ending the exploitation of animals for food",
+          "source": "https://unboundproject.org/leah-garces/"
+        },
+        {
+          "claim": "Her job in 2026",
+          "quote": "has appointed Leah Garcés as Global Ambassador",
+          "source": "https://vegconomist.com/company-news/people/leah-garces-returns-compassion-in-world-farming-lead-movement-building-push/"
+        }
+      ],
+      "imageCredits": [],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "The page that gives her reason is from 2019; she called herself an ethical vegan in 2021. No newer first-hand quote was found, and no news that she stopped.",
+        "Compassion in World Farming works for animal welfare; it is not a vegan organization."
+      ]
+    }
+  },
+  {
+    "slug": "oscar-horta",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Oscar_horta.jpg",
+        "description": "Óscar Horta en Colombia, 2012"
+      }
+    ],
+    "group": "activist",
+    "countryCode": "ES",
+    "sourceUrl": "https://www.christiankoeder.com/2010/09/interview-with-oscar-horta-english.html",
+    "sourceDate": "2010-09-02",
+    "socialLinks": {
+      "website": "https://masalladelaespecie.wordpress.com/"
+    },
+    "es": {
+      "name": "Óscar Horta",
+      "bio": "Óscar Horta es un filósofo y activista español, profesor de la Universidad de Santiago de Compostela. Estudia el especismo, que es la discriminación de quienes no pertenecen a cierta especie, y el sufrimiento de los animales salvajes. Es vegano desde 1994 y cuenta que lo convencieron los argumentos contra el especismo. Es cofundador de Animal Ethics (Ética Animal) y escribe el blog Más allá de la especie."
+    },
+    "en": {
+      "name": "Óscar Horta",
+      "bio": "Óscar Horta is a Spanish philosopher and activist, and a professor at the University of Santiago de Compostela. He studies speciesism, which is discrimination against those who do not belong to a certain species, and the suffering of wild animals. He has been vegan since 1994 and says the arguments against speciesism convinced him. He is a co-founder of Animal Ethics and writes the blog Más allá de la especie."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [
+        "ES"
+      ],
+      "officialUrl": "https://masalladelaespecie.wordpress.com/",
+      "sources": [
+        "https://fedecaro.com/oscar-horta/",
+        "https://www.christiankoeder.com/2010/09/interview-with-oscar-horta-english.html",
+        "https://www.vegansociety.com/oscar-horta",
+        "https://masalladelaespecie.wordpress.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "He became vegan because of the argument that the suffering of all animals counts, whatever their species.",
+      "claims": [
+        {
+          "claim": "He has been vegan since 1994",
+          "quote": "En el 94 ya me hice vegano",
+          "source": "https://fedecaro.com/oscar-horta/"
+        },
+        {
+          "claim": "The reason was the antispeciesist argument",
+          "quote": "These arguments were the ones that made me become vegan.",
+          "source": "https://www.christiankoeder.com/2010/09/interview-with-oscar-horta-english.html"
+        },
+        {
+          "claim": "His work",
+          "quote": "He’s a founding member of Animal Ethics",
+          "source": "https://www.vegansociety.com/oscar-horta"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Oscar_horta.jpg",
+          "license": "CC0, Nel 70",
+          "page": "https://commons.wikimedia.org/wiki/File:Oscar_horta.jpg"
+        }
+      ],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "The proof that gives his reason is from 2010; a 2020 interview confirms that he is vegan. A 2024 podcast about his story exists but only as audio: https://malditosveganos.com/podcast/127-la-historia-de-oscar-horta/"
+      ]
+    }
+  }
+]

@@ -26,7 +26,7 @@ consult it for the current AXE ruleset and audit methodology before starting.
 
 ## Live pass (verify, don't assume)
 
-1. `preview_start` with `{"name": "maplibera-dev-verify"}` (port 4201 — leaves
+1. `preview_start` with `{"name": "maplibera-local"}` (port 4201, local data — leaves
    the user's own `npm start` on 4200 untouched).
 2. `navigate` to the affected route(s).
 3. `read_page` to inspect the accessibility tree: confirm roles, labels, and

@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
 import { TestBed } from '@angular/core/testing';
+import { LanguageService } from '../../../../../core/i18n/language.service';
 import { provideNoopAnimations } from '@angular/platform-browser/animations';
 import { MultimediaFieldsForm, MultimediaFieldsValue } from './multimedia-fields-form';
 
@@ -43,6 +44,25 @@ describe('MultimediaFieldsForm', () => {
     fixture.detectChanges();
 
     expect(fixture.componentInstance.control.valid).toBe(true);
+  });
+
+  it('offers every media type in order', async () => {
+    const fixture = createFixture();
+    const labels = TestBed.inject(LanguageService).t().resources.categoryFields.multimedia;
+
+    (fixture.nativeElement.querySelector('.mat-mdc-select-trigger') as HTMLElement).click();
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    const options = [...document.querySelectorAll('mat-option')].map((o) => o.textContent?.trim());
+    expect(options).toEqual([
+      labels.mediaTypeDocumentary,
+      labels.mediaTypeMovie,
+      labels.mediaTypeSeries,
+      labels.mediaTypeCartoon,
+      labels.mediaTypeBook,
+      labels.mediaTypePodcast,
+    ]);
   });
 
   it('is invalid when the external URL is not a valid URL', () => {

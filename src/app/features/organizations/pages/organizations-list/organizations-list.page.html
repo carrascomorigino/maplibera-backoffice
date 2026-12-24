@@ -20,7 +20,7 @@
 
   <mat-drawer-content class="p-4 sm:p-6 md:p-8">
     <div class="mb-6 flex flex-wrap items-center justify-between gap-4">
-      <h1 class="font-display text-3xl uppercase tracking-wide text-ink-900">
+      <h1 class="headline">
         {{ language.t().organizations.organizationsList.heading }}
       </h1>
 
@@ -57,6 +57,7 @@
       <button mat-flat-button type="button" data-testid="add-button" (click)="openCreate()">
         {{ language.t().organizations.organizationsList.addButton }}
       </button>
+      <app-trash-button [store]="trash" />
     </div>
 
     @if (selectedCount() > 0) {
@@ -71,7 +72,7 @@
     @if (filteredOrganizations().length === 0) {
       <p
         data-testid="empty-state"
-        class="rounded-xl border border-dashed border-ink-200 bg-surface-muted p-8 text-center text-sm text-ink-500"
+        class="rounded-2xl bg-surface-sunken p-8 text-center text-base text-ink-500"
       >
         {{ language.t().organizations.organizationsList.emptyState }}
       </p>
@@ -81,7 +82,7 @@
         [cdkDropListData]="visibleOrganizations()"
         [cdkDropListDisabled]="!reorderingEnabled()"
         class="grid gap-4"
-        style="grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr))"
+        style="grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr))"
         (cdkDropListDropped)="onDrop($event)"
       >
         @for (
@@ -92,6 +93,7 @@
         ) {
           <div
             cdkDrag
+            role="group"
             tabindex="0"
             [attr.aria-label]="
               language.t().organizations.organizationsList.reorderAriaLabel(org.slug)

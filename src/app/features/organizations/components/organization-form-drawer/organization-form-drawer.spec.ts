@@ -81,6 +81,16 @@ describe('OrganizationFormDrawer', () => {
     expect(component.form.controls.scopeType.value).toBe('global');
   });
 
+  it('offers the certification type', () => {
+    const fixture = createFixture();
+
+    (
+      fixture.nativeElement.querySelector('[data-testid="type-certification"]') as HTMLInputElement
+    ).click();
+
+    expect(fixture.componentInstance.form.controls.type.value).toBe('certification');
+  });
+
   it('enables the type control only when creating a new organization', () => {
     const createFixtureInstance = createFixture();
     expect(createFixtureInstance.componentInstance.form.controls.type.disabled).toBe(false);

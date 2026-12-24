@@ -1,4 +1,5 @@
 import { computed, signal } from '@angular/core';
+import { FakeTrash } from '../../../shared/testing/fake-trash';
 import { NewsItem, NewsStatus } from '../models/news-item.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
 import { NewsItemCreateInput, NewsItemSharedFields } from '../services/news-item.service';
@@ -23,6 +24,8 @@ export function makeNewsItem(overrides: Partial<NewsItem> = {}): NewsItem {
 
 /** Component-level test double for NewsItemService — see FakeSectionService for rationale. */
 export class FakeNewsItemService {
+  readonly trash = new FakeTrash();
+
   /** Ids the test marks as having a write in flight; drives `isPending`. */
   readonly pendingIds = signal<ReadonlySet<string>>(new Set());
   isPending = (id: string): boolean => this.pendingIds().has(id);

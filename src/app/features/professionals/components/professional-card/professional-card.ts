@@ -10,6 +10,7 @@ import {
 import { NgOptimizedImage } from '@angular/common';
 import { CdkDragHandle } from '@angular/cdk/drag-drop';
 import { MatButtonModule } from '@angular/material/button';
+import { MatCheckboxModule } from '@angular/material/checkbox';
 import { MatIconModule } from '@angular/material/icon';
 import { MatDialog } from '@angular/material/dialog';
 import { MatSnackBar } from '@angular/material/snack-bar';
@@ -52,6 +53,7 @@ interface ContactLinkEntry {
     NgOptimizedImage,
     CdkDragHandle,
     MatButtonModule,
+    MatCheckboxModule,
     MatIconModule,
     LanguageTags,
   ],
@@ -60,8 +62,7 @@ interface ContactLinkEntry {
   host: {
     '[attr.inert]': 'busy() ? "" : null',
     '[attr.aria-busy]': 'busy()',
-    class:
-      'relative flex min-w-0 flex-col gap-2 rounded-2xl border border-ink-100 bg-surface-card p-3 sm:p-4 shadow-[0_1px_2px_-1px_rgba(23,21,31,0.06),0_1px_3px_rgba(23,21,31,0.04)] transition-shadow hover:shadow-[0_2px_4px_-1px_rgba(23,21,31,0.08),0_4px_8px_rgba(23,21,31,0.05)]',
+    class: 'panel-card relative flex min-w-0 flex-col gap-3 p-4 sm:p-5',
   },
 })
 export class ProfessionalCard {
@@ -79,6 +80,15 @@ export class ProfessionalCard {
     this.professionalService.isPending(this.professional().id),
   );
 
+  readonly selected = input<boolean>(false);
+  /** First and last inside its own group, so the moves that do nothing are off. */
+  readonly isFirst = input<boolean>(false);
+  readonly isLast = input<boolean>(false);
+
+  readonly selectionToggled = output<void>();
+  readonly moveToTopRequested = output<void>();
+  readonly moveUpRequested = output<void>();
+  readonly moveDownRequested = output<void>();
   readonly editRequested = output<ProfessionalEditRequestedEvent>();
   readonly translateRequested = output<ProfessionalTranslateRequestedEvent>();
 

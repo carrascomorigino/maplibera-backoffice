@@ -20,7 +20,11 @@
       <label class="mb-1 block text-sm font-medium text-ink-700">{{
         language.t().guide.questionEditor.detailLabel
       }}</label>
-      <app-markdown-editor formControlName="detail" [maxLength]="questionDetailMaxLength" />
+      <app-markdown-editor
+        formControlName="detail"
+        [maxLength]="questionDetailMaxLength"
+        [label]="language.t().guide.questionEditor.detailLabel"
+      />
     </div>
 
     <div class="flex min-w-0 flex-col gap-1">
@@ -31,7 +35,7 @@
         id="question-type-select"
         data-testid="question-type-select"
         formControlName="type"
-        class="w-full min-w-0 rounded-lg border border-ink-300 bg-surface-sunken p-2 text-sm text-ink-900 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-200"
+        class="w-full min-w-0 rounded-lg border border-ink-400 bg-surface-card p-3 text-sm text-ink-900 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30"
       >
         <option value="" disabled>
           {{ language.t().guide.questionEditor.selectTypePlaceholder }}

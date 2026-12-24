@@ -185,4 +185,14 @@ describe('OrganizationService', () => {
 
     await expect(promise).rejects.toBeTruthy();
   });
+
+  it('puts a restored item back in the list', async () => {
+    await setup([org({ id: 'a' })]);
+
+    const promise = service.trash.restore('b');
+    httpMock.expectOne(`${BASE_URL}/trash/b/restore`).flush(org({ id: 'b' }));
+    await promise;
+
+    expect(service.organizations().map((entry) => entry.id)).toEqual(['a', 'b']);
+  });
 });
