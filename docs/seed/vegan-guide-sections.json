@@ -1,0 +1,778 @@
+[
+  {
+    "slug": "que-es-el-veganismo",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/FreedomPig2.jpg/960px-FreedomPig2.jpg",
+        "description": "Una persona acaricia a un cerdo echado sobre la arena en un santuario"
+      }
+    ],
+    "es": {
+      "title": "¿Qué es el veganismo?",
+      "description": "El veganismo es una postura ética. Busca dejar fuera, en la medida de lo posible y practicable, toda forma de explotación y crueldad hacia los animales: en la comida, la ropa, los cosméticos, las pruebas, los espectáculos y cualquier otro uso.\n\nNo es una dieta. Comer sin productos de origen animal es una de sus consecuencias, porque los animales no son recursos nuestros.\n\nLa palabra \"vegan\" nació en 1944, cuando Donald Watson y otras cinco personas fundaron The Vegan Society en el Reino Unido. En 1949, Leslie Cross propuso definir el principio: liberar a los animales de la explotación humana.\n\n\"En la medida de lo posible y practicable\" importa: nadie es perfecto. Por ejemplo, The Vegan Society pide no dejar la medicina que te recetó tu médico.",
+      "question": {
+        "text": "¿Cuál frase describe mejor el veganismo?",
+        "type": "single",
+        "detail": "El centro del veganismo son los animales. La salud y el ambiente pueden ser motivos extra, pero no lo definen.",
+        "answers": [
+          {
+            "text": "Una dieta para bajar de peso",
+            "isCorrect": false
+          },
+          {
+            "text": "Una postura ética contra la explotación de los animales",
+            "isCorrect": true
+          },
+          {
+            "text": "Comer menos carne entre semana",
+            "isCorrect": false
+          },
+          {
+            "text": "Comprar solo productos orgánicos",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "en": {
+      "title": "What is veganism?",
+      "description": "Veganism is an ethical position. It seeks to leave out, as far as possible and practicable, every form of exploitation of and cruelty to animals: in food, clothing, cosmetics, testing, shows and any other use.\n\nIt is not a diet. Eating without animal products is one of its consequences, because animals are not our resources.\n\nThe word \"vegan\" was born in 1944, when Donald Watson and five other people founded The Vegan Society in the UK. In 1949, Leslie Cross proposed a principle to define it: to free animals from human exploitation.\n\n\"As far as possible and practicable\" matters: nobody is perfect. For example, The Vegan Society asks people not to stop taking medicine prescribed by their doctor.",
+      "question": {
+        "text": "Which sentence describes veganism best?",
+        "type": "single",
+        "detail": "Animals are the centre of veganism. Health and the environment can be extra reasons, but they do not define it.",
+        "answers": [
+          {
+            "text": "A diet to lose weight",
+            "isCorrect": false
+          },
+          {
+            "text": "An ethical position against the exploitation of animals",
+            "isCorrect": true
+          },
+          {
+            "text": "Eating less meat on weekdays",
+            "isCorrect": false
+          },
+          {
+            "text": "Buying only organic products",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.vegansociety.com/go-vegan/definition-veganism",
+      "sources": [
+        "https://www.vegansociety.com/go-vegan/definition-veganism",
+        "https://www.vegansociety.com/about-us/history"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Defines veganism as an ethical position, with the source definition.",
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/FreedomPig2.jpg/960px-FreedomPig2.jpg",
+          "license": "CC BY-SA 4.0, IsraeliEditor54",
+          "page": "https://commons.wikimedia.org/wiki/File:FreedomPig2.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "slug": "vegano-no-es-lo-mismo-que-a-base-de-plantas",
+    "images": [],
+    "es": {
+      "title": "Vegano no es lo mismo que \"a base de plantas\"",
+      "description": "\"A base de plantas\" habla de lo que comes. Una persona puede comer así por salud, precio o gusto, y aun así usar cuero, comprar cosméticos probados en animales o ir a una corrida de toros.\n\n\"Vegano\" habla de cómo nos relacionamos con los animales. Quien es vegano evita la carne, los lácteos, los huevos y la miel, y también el cuero, la lana, la seda, las pieles, los productos probados en animales y los lugares que usan animales como entretenimiento.\n\nToda persona vegana come sin productos animales. No toda persona que come a base de plantas es vegana.\n\nTampoco es lo mismo que ser vegetariano: una dieta vegetariana deja la carne, pero puede incluir leche y huevos.",
+      "question": {
+        "text": "Ana come solo plantas por salud y compra zapatos de cuero nuevos. ¿Su forma de vivir es vegana?",
+        "type": "yes-no",
+        "detail": "Su alimentación es a base de plantas. El veganismo también rechaza usar animales para vestirse. Decirlo con claridad ayuda, no juzga.",
+        "yesNoCorrectAnswer": "no"
+      }
+    },
+    "en": {
+      "title": "Vegan is not the same as \"plant-based\"",
+      "description": "\"Plant-based\" is about what you eat. A person can eat that way for health, price or taste, and still wear leather, buy cosmetics tested on animals or go to a bullfight.\n\n\"Vegan\" is about how we relate to animals. A vegan avoids meat, dairy, eggs and honey, and also leather, wool, silk, fur, products tested on animals and places that use animals as entertainment.\n\nEvery vegan eats without animal products. Not every person who eats plant-based is vegan.\n\nIt is not the same as being vegetarian either: a vegetarian diet leaves out meat, but it can include milk and eggs.",
+      "question": {
+        "text": "Ana eats only plants for her health and buys new leather shoes. Is her way of living vegan?",
+        "type": "yes-no",
+        "detail": "Her diet is plant-based. Veganism also rejects using animals for clothing. Saying so clearly helps; it does not judge.",
+        "yesNoCorrectAnswer": "no"
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.vegansociety.com/go-vegan/definition-veganism",
+      "sources": [
+        "https://www.vegansociety.com/go-vegan/definition-veganism",
+        "https://www.vegansociety.com/resources/general-faqs"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Explains the difference between the ethical position and the diet.",
+      "imageCredits": [],
+      "unverified": []
+    }
+  },
+  {
+    "slug": "ropa-y-cosmetica-sin-explotacion-animal",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lipstick_and_other_cosmetic_equipment.jpg/960px-Lipstick_and_other_cosmetic_equipment.jpg",
+        "description": "Brochas, labial y base de maquillaje sobre una tela, en blanco y negro"
+      }
+    ],
+    "es": {
+      "title": "Ropa y cosmética sin explotación animal",
+      "description": "El veganismo también está en el clóset y en el baño. El cuero, la lana, la seda, las plumas y las pieles vienen de animales. Hay calzado y ropa hechos sin ellos.\n\nEn cosmética, mira dos cosas distintas. \"No probado en animales\" (cruelty free) habla de las pruebas. \"Vegano\" habla también de los ingredientes: un labial puede no probarse en animales y aun así llevar carmín, un colorante hecho de insectos, o cera de abeja.\n\nLa Unión Europea prohíbe probar cosméticos en animales y vender los que se probaron así: el veto a la venta es completo desde el 11 de marzo de 2013.\n\nEn el Perú, el Proyecto de Ley 1062, presentado el 7 de diciembre de 2026, busca prohibir estas pruebas cuando exista un método alternativo. Todavía no es ley.\n\nLo que ya tienes: no hace falta botarlo todo hoy. Puedes cambiar cada cosa cuando toque reemplazarla.",
+      "question": {
+        "text": "Un labial dice \"cruelty free\". ¿Qué puedes afirmar?",
+        "type": "single",
+        "detail": "Cruelty free se refiere a las pruebas. Para saber si es vegano, revisa los ingredientes o busca un sello vegano.",
+        "answers": [
+          {
+            "text": "Es vegano",
+            "isCorrect": false
+          },
+          {
+            "text": "La marca dice que no se probó en animales, pero puede tener ingredientes animales",
+            "isCorrect": true
+          },
+          {
+            "text": "Es orgánico",
+            "isCorrect": false
+          },
+          {
+            "text": "Está hecho en el Perú",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "en": {
+      "title": "Clothes and cosmetics without animal exploitation",
+      "description": "Veganism is also in the wardrobe and in the bathroom. Leather, wool, silk, feathers and fur come from animals. There are shoes and clothes made without them.\n\nIn cosmetics, look at two different things. \"Not tested on animals\" (cruelty-free) is about testing. \"Vegan\" is also about ingredients: a lipstick may be untested on animals and still contain carmine, a colour made from insects, or beeswax.\n\nThe European Union bans testing cosmetics on animals and selling those tested that way: the sales ban has been complete since 11 March 2013.\n\nIn Peru, Bill 1062, filed on 7 December 2026, seeks to ban these tests where an alternative method exists. It is not law yet.\n\nWhat you already own: you do not have to throw it all away today. You can change each thing when it is time to replace it.",
+      "question": {
+        "text": "A lipstick says \"cruelty-free\". What can you say for sure?",
+        "type": "single",
+        "detail": "Cruelty-free refers to testing. To know if it is vegan, check the ingredients or look for a vegan label.",
+        "answers": [
+          {
+            "text": "It is vegan",
+            "isCorrect": false
+          },
+          {
+            "text": "The brand says it was not tested on animals, but it may have animal ingredients",
+            "isCorrect": true
+          },
+          {
+            "text": "It is organic",
+            "isCorrect": false
+          },
+          {
+            "text": "It is made in Peru",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/ban-animal-testing_en",
+      "sources": [
+        "https://single-market-economy.ec.europa.eu/sectors/cosmetics/ban-animal-testing_en",
+        "https://www.vegansociety.com/go-vegan/definition-veganism",
+        "https://vegconomist.com/politics-law/second-bill-ban-cosmetic-animal-testing-reaches-perus-congress-after-earlier-attempt-stalled/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Covers clothing and testing, two uses of animals beyond food.",
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lipstick_and_other_cosmetic_equipment.jpg/960px-Lipstick_and_other_cosmetic_equipment.jpg",
+          "license": "CC BY 2.0, Dino Giordano",
+          "page": "https://commons.wikimedia.org/wiki/File:Lipstick_and_other_cosmetic_equipment.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "slug": "animales-en-espectaculos-peru",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Bullring-lima.jpg",
+        "description": "Plaza de toros de Acho, en Lima, vacía"
+      }
+    ],
+    "availableCountries": [
+      "PE"
+    ],
+    "es": {
+      "title": "Animales en espectáculos: qué dice la ley en el Perú",
+      "description": "Usar animales para divertirse también es explotación. Por eso el veganismo rechaza las corridas de toros, las peleas de gallos y los shows con animales.\n\nEn el Perú rige la Ley 30407, de Protección y Bienestar Animal, publicada el 8 de enero de 2016. Pero su primera disposición final deja fuera a las corridas de toros, las peleas de toros, las peleas de gallos y otros espectáculos declarados culturales.\n\nEn octubre de 2026 se presentó el Proyecto de Ley 675 para quitar esa excepción. Según Voto Animalista, se retiró el 9 de noviembre de 2026. La excepción sigue vigente.\n\nEn Colombia, en cambio, la Corte Constitucional mantuvo la ley que prohíbe las corridas de toros desde el 22 de julio de 2027.\n\n¿Qué puedes hacer? No pagar entradas a estos espectáculos, informarte, y apoyar a los grupos que defienden a los animales.",
+      "question": {
+        "text": "¿La Ley 30407 protege hoy a los toros y gallos usados en corridas y peleas?",
+        "type": "yes-no",
+        "detail": "La primera disposición complementaria final de la ley exceptúa las corridas y las peleas de gallos.",
+        "yesNoCorrectAnswer": "no"
+      }
+    },
+    "en": {
+      "title": "Animals in shows: what the law says in Peru",
+      "description": "Using animals for fun is also exploitation. That is why veganism rejects bullfights, cockfights and animal shows.\n\nPeru has Law 30407 on Animal Protection and Welfare, published on 8 January 2016. But its first final provision leaves out bullfights, fights between bulls, cockfights and other shows declared cultural.\n\nIn October 2026, Bill 675 was filed to remove that exception. According to Voto Animalista, it was withdrawn on 9 November 2026. The exception still applies.\n\nIn Colombia, by contrast, the Constitutional Court upheld the law that bans bullfighting from 22 July 2027.\n\nWhat can you do? Do not pay for tickets to these shows, get informed, and support groups that defend animals.",
+      "question": {
+        "text": "Does Law 30407 protect the bulls and cocks used in bullfights and cockfights today?",
+        "type": "yes-no",
+        "detail": "The first final provision of the law exempts bullfights and cockfights.",
+        "yesNoCorrectAnswer": "no"
+      }
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "officialUrl": "https://faolex.fao.org/docs/pdf/per157968.pdf",
+      "sources": [
+        "https://faolex.fao.org/docs/pdf/per157968.pdf",
+        "https://www.votoanimalista.com/peru/",
+        "https://www.infobae.com/peru/2026/10/28/buscan-prohibir-las-corridas-de-toros-y-peleas-de-gallos-en-peru-la-propuesta-del-congreso/",
+        "https://www.infobae.com/colombia/2026/09/26/corte-constitucional-mantuvo-la-prohibicion-de-las-corridas-de-toros-en-colombia-ley-taurina-supero-nuevas-demandas/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Use of animals for entertainment, a core subject of veganism.",
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Bullring-lima.jpg",
+          "license": "CC BY-SA 3.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Bullring-lima.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "slug": "apps-para-vivir-el-veganismo",
+    "images": [],
+    "es": {
+      "title": "Apps que ayudan a vivir el veganismo",
+      "description": "Una app no te hace vegano, pero ahorra tiempo. Hay apps para encontrar lugares para comer, revisar ingredientes, saber si una marca prueba en animales, comprar calzado sin cuero, actuar por los animales y conocer a otras personas veganas.\n\nOjo con tres cosas. Primero, muchos mapas mezclan lugares veganos con lugares que solo tienen opciones veganas: usa el filtro. Segundo, una app de marcas sin pruebas en animales no revisa los ingredientes. Tercero, las bases de datos las llenan personas y pueden tener errores.\n\nAnte la duda, lee la etiqueta y pregunta en el local.",
+      "question": {
+        "text": "¿Qué conviene revisar aunque la app diga \"vegano\"? Marca todas las correctas.",
+        "type": "multiple",
+        "detail": "Las apps son una guía. Las recetas y los menús cambian.",
+        "answers": [
+          {
+            "text": "La lista de ingredientes del envase",
+            "isCorrect": true
+          },
+          {
+            "text": "Si la marca prueba en animales",
+            "isCorrect": true
+          },
+          {
+            "text": "Si el local es 100% vegano o solo tiene opciones",
+            "isCorrect": true
+          },
+          {
+            "text": "El color del envase",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "en": {
+      "title": "Apps that help you live as a vegan",
+      "description": "An app does not make you vegan, but it saves time. There are apps to find places to eat, check ingredients, see if a brand tests on animals, buy shoes without leather, take action for animals and meet other vegans.\n\nWatch out for three things. First, many maps mix vegan places with places that only have vegan options: use the filter. Second, an app for brands that do not test on animals does not check ingredients. Third, people fill in the databases, so they can have mistakes.\n\nWhen in doubt, read the label and ask at the place.",
+      "question": {
+        "text": "What should you check even if the app says \"vegan\"? Mark all that apply.",
+        "type": "multiple",
+        "detail": "Apps are a guide. Recipes and menus change.",
+        "answers": [
+          {
+            "text": "The ingredient list on the package",
+            "isCorrect": true
+          },
+          {
+            "text": "Whether the brand tests on animals",
+            "isCorrect": true
+          },
+          {
+            "text": "Whether the place is 100% vegan or only has options",
+            "isCorrect": true
+          },
+          {
+            "text": "The colour of the package",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.happycow.net/",
+      "sources": [
+        "https://www.happycow.net/",
+        "https://www.vegansociety.com/the-vegan-trademark",
+        "https://www.vegansociety.com/go-vegan/definition-veganism"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Tools for food, testing, clothing and activism, with their limits.",
+      "imageCredits": [],
+      "unverified": []
+    }
+  },
+  {
+    "slug": "eventos-y-activismo-por-los-animales",
+    "images": [],
+    "es": {
+      "title": "Eventos y activismo por los animales",
+      "description": "Conocer a otras personas ayuda a sostener el veganismo. Hay ferias y festivales, y también marchas, congresos y charlas que ponen a los animales en el centro.\n\nNo todos los eventos son iguales. Una feria puede tratar sobre todo de comida. Un congreso de derechos animales trata sobre leyes, rescate, ética y estrategia. Los dos pueden servirte: mira el programa antes de ir.\n\nFechas anuales útiles: 24 de abril, Día Mundial de los Animales de Laboratorio; 1 de noviembre, Día Mundial del Vegano.\n\nEn el Perú hay ferias veganas durante el año, sobre todo en Lima y Cusco. Suelen anunciarse con poca anticipación, así que revisa la fecha con quien organiza.",
+      "question": {
+        "text": "¿Qué se recuerda cada 24 de abril?",
+        "type": "single",
+        "detail": "La fecha existe desde 1979 y pide reemplazar las pruebas con métodos sin animales.",
+        "answers": [
+          {
+            "text": "El Día Mundial del Vegano",
+            "isCorrect": false
+          },
+          {
+            "text": "El Día Mundial de los Animales de Laboratorio",
+            "isCorrect": true
+          },
+          {
+            "text": "El Día de la Papa",
+            "isCorrect": false
+          },
+          {
+            "text": "El inicio de Veganuary",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "en": {
+      "title": "Events and activism for animals",
+      "description": "Meeting other people helps to sustain veganism. There are fairs and festivals, and also marches, congresses and talks that put animals at the centre.\n\nNot all events are the same. A fair may be mostly about food. An animal rights congress is about laws, rescue, ethics and strategy. Both can be useful: look at the programme before you go.\n\nUseful annual dates: 24 April, World Day for Laboratory Animals; 1 November, World Vegan Day.\n\nPeru has vegan fairs during the year, mostly in Lima and Cusco. They are often announced at short notice, so check the date with the organiser.",
+      "question": {
+        "text": "What is remembered every 24 April?",
+        "type": "single",
+        "detail": "The day has existed since 1979 and calls for tests to be replaced with methods without animals.",
+        "answers": [
+          {
+            "text": "World Vegan Day",
+            "isCorrect": false
+          },
+          {
+            "text": "World Day for Laboratory Animals",
+            "isCorrect": true
+          },
+          {
+            "text": "Potato Day",
+            "isCorrect": false
+          },
+          {
+            "text": "The start of Veganuary",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://worlddayforlaboratoryanimals.org/",
+      "sources": [
+        "https://worlddayforlaboratoryanimals.org/",
+        "https://en.wikipedia.org/wiki/World_Vegan_Day",
+        "https://vgn.me/events/iii-festival-vegano-andino-cusco-2026-75772",
+        "https://vgn.me/events/feria-vegana-edicion-halloween-78724"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Community and activism for animals, not only food fairs.",
+      "imageCredits": [],
+      "unverified": []
+    }
+  },
+  {
+    "slug": "documentales-y-peliculas-sobre-animales",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/G93beiYiE74/hqdefault.jpg",
+        "description": "Una orca sobre la plataforma de un parque marino, ante el público"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=G93beiYiE74",
+    "es": {
+      "title": "Documentales y películas para pensar en los animales",
+      "description": "El cine muestra lo que casi nunca vemos. Dominion, grabado en Australia, recorre el uso de animales para comida, ropa, entretenimiento e investigación. Blackfish cuenta la vida de una orca cautiva. El precio de un recuerdo amazónico, hecho en el Perú, trata del tráfico de fauna en Iquitos.\n\nTambién hay ficción: en Okja, una niña quiere salvar a su amiga de una empresa cárnica. La película no se presenta como vegana, pero abre la conversación.\n\nCuídate: varios documentales tienen imágenes muy duras de animales que sufren. Lee la advertencia, no los veas con niños y para cuando lo necesites. No hace falta ver violencia para ser vegano.",
+      "question": {
+        "text": "¿Qué usos de animales muestra Dominion? Marca todos los correctos.",
+        "type": "multiple",
+        "detail": "Por eso Dominion no trata solo de comida: muestra la explotación en varios ámbitos.",
+        "answers": [
+          {
+            "text": "Comida",
+            "isCorrect": true
+          },
+          {
+            "text": "Ropa",
+            "isCorrect": true
+          },
+          {
+            "text": "Entretenimiento",
+            "isCorrect": true
+          },
+          {
+            "text": "Investigación",
+            "isCorrect": true
+          },
+          {
+            "text": "Turismo con elefantes en Tailandia",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "en": {
+      "title": "Documentaries and films to think about animals",
+      "description": "Cinema shows what we almost never see. Dominion, filmed in Australia, covers the use of animals for food, clothing, entertainment and research. Blackfish tells the life of a captive orca. The Price of an Amazonian Souvenir, made in Peru, is about wildlife trafficking in Iquitos.\n\nThere is fiction too: in Okja, a girl wants to save her friend from a meat company. The film is not presented as vegan, but it opens the conversation.\n\nTake care: several documentaries have very hard images of suffering animals. Read the warning, do not watch them with children, and stop when you need to. You do not have to watch violence to be vegan.",
+      "question": {
+        "text": "Which uses of animals does Dominion show? Mark all that apply.",
+        "type": "multiple",
+        "detail": "That is why Dominion is not only about food: it shows exploitation in several areas.",
+        "answers": [
+          {
+            "text": "Food",
+            "isCorrect": true
+          },
+          {
+            "text": "Clothing",
+            "isCorrect": true
+          },
+          {
+            "text": "Entertainment",
+            "isCorrect": true
+          },
+          {
+            "text": "Research",
+            "isCorrect": true
+          },
+          {
+            "text": "Elephant tourism in Thailand",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.dominionmovement.com/watch",
+      "sources": [
+        "https://www.dominionmovement.com/watch",
+        "https://www.youtube.com/watch?v=6rOLmmx_RIE",
+        "https://www.netflix.com/pe/title/80091936"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Works about the use of animals, with content warnings.",
+      "videoChannel": "Magnolia Pictures & Magnet Releasing",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/G93beiYiE74/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=G93beiYiE74"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "slug": "series-y-dibujos-para-conversar",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/8KYoWDKYkzI/hqdefault.jpg",
+        "description": "El toro Ferdinand asoma la cabeza en el avance en español"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=8KYoWDKYkzI",
+    "es": {
+      "title": "Series y dibujos para conversar en familia",
+      "description": "Los dibujos ayudan a hablar de los animales con niñas y niños, sin imágenes reales. En Olé: el viaje de Ferdinand, un toro no quiere pelear en la plaza. En Pollitos en fuga: el origen de los nuggets, las gallinas rescatan a las suyas. Henrietta Finds a Nest cuenta el rescate de una gallina.\n\nEn Los Simpson, Lisa deja la carne después de conocer a un cordero. Atención: Lisa se vuelve vegetariana, no vegana. En ese episodio, Apu cuenta que él no come nada de origen animal.\n\nCasi ninguna de estas obras se presenta como vegana. Úsalas para preguntar: ¿qué quería el animal?, ¿quién decidió por él?",
+      "question": {
+        "text": "En \"Lisa la vegetariana\", ¿Lisa se vuelve vegana?",
+        "type": "yes-no",
+        "detail": "Lisa deja la carne, pero no los demás productos de origen animal. Además, el veganismo va más allá de la comida.",
+        "yesNoCorrectAnswer": "no"
+      }
+    },
+    "en": {
+      "title": "Series and cartoons for a family talk",
+      "description": "Cartoons help you talk about animals with children, without real images. In Ferdinand, a bull does not want to fight in the ring. In Chicken Run: Dawn of the Nugget, the hens rescue their own. Henrietta Finds a Nest tells the rescue of a hen.\n\nIn The Simpsons, Lisa stops eating meat after she meets a lamb. Note: Lisa becomes vegetarian, not vegan. In that episode, Apu says he eats nothing that comes from an animal.\n\nAlmost none of these works is presented as vegan. Use them to ask: what did the animal want? Who decided for them?",
+      "question": {
+        "text": "In \"Lisa the Vegetarian\", does Lisa become vegan?",
+        "type": "yes-no",
+        "detail": "Lisa gives up meat, but not other animal products. Also, veganism goes beyond food.",
+        "yesNoCorrectAnswer": "no"
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.youtube.com/watch?v=8KYoWDKYkzI",
+      "sources": [
+        "https://www.youtube.com/watch?v=8KYoWDKYkzI",
+        "https://www.netflix.com/pe/title/81223025",
+        "https://www.youtube.com/watch?v=hlWNSaInMKU",
+        "https://en.wikipedia.org/wiki/Lisa_the_Vegetarian"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Helps families question the use of animals; says which works are not vegan.",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/8KYoWDKYkzI/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=8KYoWDKYkzI"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "slug": "cocina-peruana-sin-explotacion-animal",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/FTiZ4FfEsc8/hqdefault.jpg",
+        "description": "Lomo saltado sin carne, hecho con champiñones, cebolla y tomate, en un plato oscuro"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=FTiZ4FfEsc8",
+    "es": {
+      "title": "Cocina peruana sin explotación animal",
+      "description": "Ser vegano no es dejar tu cocina. La causa, el lomo saltado, el chaufa o la papa a la huancaína se pueden preparar sin ningún producto de origen animal. La papa, el ají amarillo, el maíz morado y las menestras ya son la base.\n\nProductos que suelen esconder ingredientes animales: cubos de caldo, mayonesa, pan con leche o manteca, fideos al huevo, salsa de ostión, gelatina y el colorante carmín (E120), que viene de un insecto.\n\nLa miel tampoco es vegana. Cambia por miel de caña o chancaca.\n\nSi pides fuera de casa, pregunta por el caldo, la mantequilla y el huevo.",
+      "question": {
+        "text": "¿Cuáles de estos productos vienen de animales? Marca todos los correctos.",
+        "type": "multiple",
+        "detail": "La gelatina sale de huesos y piel; el carmín, de la cochinilla; la miel, de las abejas. La chancaca sale de la caña.",
+        "answers": [
+          {
+            "text": "Gelatina",
+            "isCorrect": true
+          },
+          {
+            "text": "Carmín (E120)",
+            "isCorrect": true
+          },
+          {
+            "text": "Miel de abeja",
+            "isCorrect": true
+          },
+          {
+            "text": "Chancaca",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "en": {
+      "title": "Peruvian cooking without animal exploitation",
+      "description": "Being vegan does not mean leaving your cooking behind. Causa, lomo saltado, chaufa and papa a la huancaína can be made with no animal product. Potato, yellow chilli, purple corn and pulses are already the base.\n\nProducts that often hide animal ingredients: stock cubes, mayonnaise, bread with milk or lard, egg noodles, oyster sauce, gelatine and the colour carmine (E120), which comes from an insect.\n\nHoney is not vegan either. Use cane syrup or chancaca (raw cane sugar) instead.\n\nWhen you eat out, ask about the stock, the butter and the egg.",
+      "question": {
+        "text": "Which of these products come from animals? Mark all that apply.",
+        "type": "multiple",
+        "detail": "Gelatine comes from bones and skin; carmine from the cochineal insect; honey from bees. Chancaca comes from sugar cane.",
+        "answers": [
+          {
+            "text": "Gelatine",
+            "isCorrect": true
+          },
+          {
+            "text": "Carmine (E120)",
+            "isCorrect": true
+          },
+          {
+            "text": "Honey",
+            "isCorrect": true
+          },
+          {
+            "text": "Chancaca (raw cane sugar)",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.vegansociety.com/go-vegan/definition-veganism",
+      "sources": [
+        "https://www.vegansociety.com/go-vegan/definition-veganism",
+        "https://theveganplanetkitchen.com/?p=136",
+        "https://en.wikipedia.org/wiki/Carmine"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Food as one practice of veganism, with hidden animal ingredients.",
+      "videoChannel": "The Food Explainer",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/FTiZ4FfEsc8/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=FTiZ4FfEsc8"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "slug": "nutricion-para-vivir-el-veganismo",
+    "images": [],
+    "es": {
+      "title": "Comer bien para vivir el veganismo",
+      "description": "La razón del veganismo son los animales. La nutrición es la herramienta para sostenerlo con buena salud.\n\nEl servicio de salud del Reino Unido (NHS) dice que, con buena planificación, una alimentación vegana puede darte los nutrientes que necesitas. También avisa: si no la planificas, te pueden faltar calcio, hierro, vitamina B12, yodo y selenio.\n\nLa vitamina B12 no se negocia: usa un suplemento o alimentos fortificados. La espirulina y las algas no son una fuente confiable.\n\nEmbarazo, lactancia, niñez o una enfermedad: planifica con una persona profesional. Esta sección informa y no reemplaza una consulta.",
+      "question": {
+        "text": "¿Cuál es una fuente confiable de vitamina B12 si eres vegano?",
+        "type": "single",
+        "detail": "Las plantas sin fortificar no aportan B12 de forma confiable.",
+        "answers": [
+          {
+            "text": "Espirulina",
+            "isCorrect": false
+          },
+          {
+            "text": "Un suplemento o alimentos fortificados con B12",
+            "isCorrect": true
+          },
+          {
+            "text": "Algas marinas",
+            "isCorrect": false
+          },
+          {
+            "text": "Quinua",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "en": {
+      "title": "Eating well to live as a vegan",
+      "description": "Animals are the reason for veganism. Nutrition is the tool to sustain it in good health.\n\nThe UK health service (NHS) says that, with good planning, a vegan diet can give you the nutrients you need. It also warns: without planning you could miss out on calcium, iron, vitamin B12, iodine and selenium.\n\nVitamin B12 is not negotiable: use a supplement or fortified foods. Spirulina and seaweed are not a reliable source.\n\nPregnancy, breastfeeding, childhood or an illness: plan with a professional. This section informs and does not replace a consultation.",
+      "question": {
+        "text": "Which is a reliable source of vitamin B12 if you are vegan?",
+        "type": "single",
+        "detail": "Unfortified plants do not provide B12 reliably.",
+        "answers": [
+          {
+            "text": "Spirulina",
+            "isCorrect": false
+          },
+          {
+            "text": "A supplement or foods fortified with B12",
+            "isCorrect": true
+          },
+          {
+            "text": "Seaweed",
+            "isCorrect": false
+          },
+          {
+            "text": "Quinoa",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+      "sources": [
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://www.vegansociety.com/resources/nutrition-and-health/nutrients/vitamin-b12"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Health as support for the ethical position, not as its reason.",
+      "imageCredits": [],
+      "unverified": []
+    }
+  },
+  {
+    "slug": "como-elegir-nutricionista",
+    "images": [],
+    "es": {
+      "title": "Cómo elegir nutricionista si eres vegano",
+      "description": "Busca a una persona con título y registro profesional. En el Perú, pide el número del Colegio de Nutricionistas del Perú (CNP) y verifica que esté habilitado.\n\nPregunta tres cosas: si atiende a personas veganas, cómo maneja la vitamina B12, y si respeta tu decisión ética. No tienes que justificar tu veganismo en la consulta.\n\nHay profesionales que son veganos y otros que solo trabajan con dietas a base de plantas. Ambos pueden ayudarte con la alimentación. La diferencia es saberlo.\n\nDesconfía de quien promete curas, vende sus propios suplementos como única salida o dice que la B12 no hace falta.",
+      "question": {
+        "text": "¿Qué es lo primero que debes verificar?",
+        "type": "single",
+        "detail": "Las redes ayudan a encontrar a alguien, pero no prueban su formación.",
+        "answers": [
+          {
+            "text": "Cuántos seguidores tiene",
+            "isCorrect": false
+          },
+          {
+            "text": "Su título y su número de colegiatura",
+            "isCorrect": true
+          },
+          {
+            "text": "Si vende suplementos",
+            "isCorrect": false
+          },
+          {
+            "text": "Si promete resultados rápidos",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "en": {
+      "title": "How to choose a nutritionist if you are vegan",
+      "description": "Look for a person with a degree and a professional registration. In Peru, ask for the number of the Colegio de Nutricionistas del Perú (CNP) and check that it is active.\n\nAsk three things: whether they see vegan people, how they handle vitamin B12, and whether they respect your ethical decision. You do not have to justify your veganism in the consultation.\n\nSome professionals are vegan and others only work with plant-based diets. Both can help you with food. What matters is that you know which.\n\nBe wary of anyone who promises cures, sells their own supplements as the only way, or says that you do not need B12.",
+      "question": {
+        "text": "What should you check first?",
+        "type": "single",
+        "detail": "Social media helps you find someone, but it does not prove their training.",
+        "answers": [
+          {
+            "text": "How many followers they have",
+            "isCorrect": false
+          },
+          {
+            "text": "Their degree and professional registration number",
+            "isCorrect": true
+          },
+          {
+            "text": "Whether they sell supplements",
+            "isCorrect": false
+          },
+          {
+            "text": "Whether they promise fast results",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://cnp.org.pe",
+      "sources": [
+        "https://cnp.org.pe",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Health support that respects the ethical decision; separates vegan from plant-based.",
+      "imageCredits": [],
+      "unverified": []
+    }
+  }
+]

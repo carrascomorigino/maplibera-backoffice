@@ -1,0 +1,3481 @@
+[
+  {
+    "category": "apps",
+    "slug": "happycow",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id435871950",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.hcceg.veg.compassionfree",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/b9/f6/bb/b9f6bb39-585f-ba6b-650f-af23fa7e675f/a08b0779-1230-4b67-b561-f6c95194366a_5.5_1.jpg/392x696bb.jpg",
+        "description": "Mapa de HappyCow en Milán con locales veganos, vegetarianos y con opciones veganas"
+      }
+    ],
+    "es": {
+      "title": "HappyCow: lugares con comida vegana",
+      "shortDescription": "Mapa mundial con reseñas para hallar restaurantes, cafés y tiendas veganas. También muestra locales vegetarianos o con opciones veganas, así que usa el filtro vegano. En Perú, la versión para iPhone es de pago."
+    },
+    "en": {
+      "title": "HappyCow: places with vegan food",
+      "shortDescription": "A worldwide map with reviews to find vegan restaurants, cafés and shops. It also lists vegetarian places and places with vegan options, so use the vegan filter. In Peru, the iPhone version is paid."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.happycow.net",
+      "sources": [
+        "https://apps.apple.com/pe/app/id435871950",
+        "https://play.google.com/store/apps/details?id=com.hcceg.veg.compassionfree&hl=es&gl=PE"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It helps people buy and eat without animal products, but many listed places also serve animal products.",
+      "worksInPeru": true,
+      "languages": [
+        "nl",
+        "en",
+        "fr",
+        "de",
+        "he",
+        "it",
+        "ja",
+        "pl",
+        "pt",
+        "zh",
+        "es"
+      ],
+      "price": "iOS: S/ 22.90 (Peru store). Android: free listing on Google Play.",
+      "lastUpdate": "2026-12-14",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/b9/f6/bb/b9f6bb39-585f-ba6b-650f-af23fa7e675f/a08b0779-1230-4b67-b561-f6c95194366a_5.5_1.jpg/392x696bb.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id435871950"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "Differences between the free Android version and the paid iOS version were not checked"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "vegan-map",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id6467774408",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.tob_apps.veganmap",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/c7/f9/eac7f9a1-ff29-0641-3de3-4d65cc0cd476/es-1.png/320x480bb.jpg",
+        "description": "Pantalla de Vegan Map con un mapa de restaurantes, cafés y tiendas cercanas"
+      }
+    ],
+    "es": {
+      "title": "Vegan Map: comida vegana cerca de ti",
+      "shortDescription": "Mapa gratuito y sin cuenta, con datos de OpenStreetMap. Muestra restaurantes, cafés y tiendas en muchos países. Incluye locales vegetarianos y con opciones veganas: filtra por 100 % vegano y confirma en el lugar."
+    },
+    "en": {
+      "title": "Vegan Map: vegan food near you",
+      "shortDescription": "A free map with no account needed, built on OpenStreetMap data. It shows restaurants, cafés and shops in many countries. It includes vegetarian places and places with vegan options: filter by 100% vegan and confirm on site."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.vegan-map.com/es/",
+      "sources": [
+        "https://apps.apple.com/pe/app/id6467774408",
+        "https://play.google.com/store/apps/details?id=com.tob_apps.veganmap&hl=es&gl=PE",
+        "https://www.vegan-map.com/es/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It makes it easier to avoid animal products when eating out; it also lists places that are not vegan.",
+      "worksInPeru": true,
+      "languages": [
+        "es",
+        "en"
+      ],
+      "price": "Free",
+      "lastUpdate": "2026-12-18",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/c7/f9/eac7f9a1-ff29-0641-3de3-4d65cc0cd476/es-1.png/320x480bb.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id6467774408"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "Coverage and accuracy of places in Peru were not checked",
+        "Languages: the developer page and store text are in Spanish, the iOS metadata lists only English"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "vgn-social",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id6749002074",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.app.vgn_social",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/ff/a7/a4ffa78d-97eb-b6b7-9b09-10e213edfe36/1_20250724_075406_0000.jpg/320x480bb.jpg",
+        "description": "Pantalla de VGN Social con personas cercanas y publicaciones de la comunidad vegana"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=ufYrFDtyO-k",
+    "es": {
+      "title": "VGN Social: comunidad vegana",
+      "shortDescription": "Red social para conocer personas veganas y encontrar eventos y lugares cerca. Su creador declara como meta la liberación animal y que nadie viva su veganismo en soledad. Gratis, con opciones de pago. Está en inglés; la actividad en tu ciudad puede ser baja."
+    },
+    "en": {
+      "title": "VGN Social: vegan community",
+      "shortDescription": "A social app to meet vegans and find events and places nearby. Its creator states animal liberation as the goal, and wants no one to live their veganism alone. Free, with paid options. It is in English, and activity in your city may be low."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://vgn.me",
+      "sources": [
+        "https://apps.apple.com/pe/app/id6749002074",
+        "https://play.google.com/store/apps/details?id=com.app.vgn_social&hl=es&gl=PE",
+        "https://vgn.me/about"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Built to connect vegans and support collective action for animals, according to its own About page.",
+      "worksInPeru": true,
+      "languages": [
+        "en"
+      ],
+      "price": "Free, with optional paid plans in the app; shows ads",
+      "lastUpdate": "2026-12-22",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/ff/a7/a4ffa78d-97eb-b6b7-9b09-10e213edfe36/1_20250724_075406_0000.jpg/320x480bb.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id6749002074"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "Number of users or events in Peru was not checked"
+      ],
+      "videoChannel": "VGN Social",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "todo-vegan",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id1448295051",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.sellovegano.app",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/03/70/e5037092-ec02-94d1-1a27-f430354de0dd/pr_source.png/392x696bb.png",
+        "description": "Pantalla de Todo Vegan con accesos a vegetarianismo, sello vegano, opción V y preguntas"
+      }
+    ],
+    "es": {
+      "title": "Todo Vegan: productos con sello V-Label",
+      "shortDescription": "App latinoamericana para buscar alimentos, cosméticos y otros productos con certificación V-Label. La tienda dice que sus productos no llevan ingredientes animales; confirma el sello vegano en el envase. No confirmamos cuántos productos hay de Perú."
+    },
+    "en": {
+      "title": "Todo Vegan: V-Label certified products",
+      "shortDescription": "A Latin American app to search food, cosmetics and other products certified by V-Label. The store page says its products have no animal ingredients; confirm the vegan label on the package. We did not confirm how many products are from Peru."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://apps.apple.com/pe/app/id1448295051",
+      "sources": [
+        "https://apps.apple.com/pe/app/id1448295051",
+        "https://play.google.com/store/apps/details?id=com.sellovegano.app&hl=es&gl=PE",
+        "https://vegconomist.com/retail-e-commerce/v-label-latam-launches-todo-vegan-app-help-latin-americans-find-certified-vegan-products/",
+        "https://elcomercio.pe/somos/v-label-el-sello-vegano-que-busca-impulsar-el-mercado-plant-based-en-peru-noticia/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It helps find products certified as free of animal ingredients; certification does not cover every vegan concern.",
+      "worksInPeru": true,
+      "languages": [
+        "es"
+      ],
+      "price": "Free",
+      "lastUpdate": "2026-07-16",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/03/70/e5037092-ec02-94d1-1a27-f430354de0dd/pr_source.png/392x696bb.png",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id1448295051"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "Number of products available for Peru"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "is-it-vegan",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id673006541",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/71/ae/d871aeb4-dbc2-63fc-3bda-a8852d2b22f7/pr_source.png/392x696bb.png",
+        "description": "Pantalla de Is It Vegan? con el resultado de un producto escaneado y su lista de ingredientes"
+      }
+    ],
+    "es": {
+      "title": "Is It Vegan?: escáner de ingredientes",
+      "shortDescription": "Escanea el código de barras o fotografía la etiqueta para revisar si los ingredientes son de origen animal. Su página no menciona las pruebas en animales. Gratis, con opciones de pago. Úsalo como guía y confirma siempre en el envase, en especial con ingredientes dudosos."
+    },
+    "en": {
+      "title": "Is It Vegan?: ingredient scanner",
+      "shortDescription": "Scan the barcode or photograph the label to check whether ingredients come from animals. Its page does not mention animal testing. Free, with paid options. Treat it as a guide and always confirm on the package, especially for doubtful ingredients."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://isitvegan.net/",
+      "sources": [
+        "https://apps.apple.com/pe/app/id673006541",
+        "https://isitvegan.net/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It helps avoid food with animal ingredients; its page does not mention testing or company policies.",
+      "worksInPeru": true,
+      "languages": [
+        "en"
+      ],
+      "price": "Free, with paid subscription options in the app",
+      "lastUpdate": "2025-08-11",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/71/ae/d871aeb4-dbc2-63fc-3bda-a8852d2b22f7/pr_source.png/392x696bb.png",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id673006541"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "Google Play has an app with the same name from a different seller name; we could not confirm it is the same developer, so it is not linked",
+        "Coverage of Peruvian products was not checked"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "open-food-facts",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id588797948",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=org.openfoodfacts.scanner",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/9d/6c/289d6caa-4eb0-bddb-1aee-90fe0ea689e4/8ae7a9d9-90ab-4331-bd37-ee617a2aabea_1_-_Good_for_you_and_the_planet_-_ES_-_810x1440.png/392x696bb.png",
+        "description": "Portada de Open Food Facts que invita a elegir productos buenos para ti y el planeta"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=W5pOjx6ycX4",
+    "es": {
+      "title": "Open Food Facts: base abierta de alimentos",
+      "shortDescription": "Proyecto sin fines de lucro que no es vegano en sí. Al escanear un alimento puedes ver sus ingredientes y si figura como vegano. Los datos los suben voluntarios y pueden faltar o tener errores, sobre todo en marcas locales."
+    },
+    "en": {
+      "title": "Open Food Facts: open food database",
+      "shortDescription": "A non-profit project that is not a vegan project itself. When you scan a food you can see its ingredients and whether it is marked as vegan. Volunteers add the data, so it may be missing or wrong, especially for local brands."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://world.openfoodfacts.org/discover",
+      "sources": [
+        "https://apps.apple.com/pe/app/id588797948",
+        "https://play.google.com/store/apps/details?id=org.openfoodfacts.scanner&hl=es&gl=PE",
+        "https://world.openfoodfacts.org/discover"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A general food database with a vegan indicator; it is a tool vegans can use, not a vegan organisation.",
+      "worksInPeru": true,
+      "languages": [
+        "es",
+        "en"
+      ],
+      "price": "Free",
+      "lastUpdate": "2026-08-27",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/9d/6c/289d6caa-4eb0-bddb-1aee-90fe0ea689e4/8ae7a9d9-90ab-4331-bd37-ee617a2aabea_1_-_Good_for_you_and_the_planet_-_ES_-_810x1440.png/392x696bb.png",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id588797948"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "Coverage of Peruvian products was not checked"
+      ],
+      "videoChannel": "Open Food Facts",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "bunny-free",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id853346357",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/e7/3a/a4e73a46-2fa1-1505-5208-8852deb9ea0f/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-07-13_at_21.07.35.png/320x480bb.jpg",
+        "description": "Buscador de Bunny Free para consultar empresas y marcas"
+      }
+    ],
+    "es": {
+      "title": "Bunny Free: marcas sin pruebas en animales",
+      "shortDescription": "App de PETA para buscar una empresa y saber si prueba en animales. Ojo: cruelty free no significa vegano, porque un producto puede no probarse en animales y aun así llevar ingredientes animales. Revisa también la etiqueta."
+    },
+    "en": {
+      "title": "Bunny Free: brands without animal testing",
+      "shortDescription": "A PETA app to search a company and see if it tests on animals. Note: cruelty-free does not mean vegan, since a product may be untested on animals and still contain animal ingredients. Check the label too."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://crueltyfree.peta.org/",
+      "sources": [
+        "https://apps.apple.com/pe/app/id853346357",
+        "https://crueltyfree.peta.org/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It addresses animal testing, one part of veganism; it does not check ingredients.",
+      "worksInPeru": true,
+      "languages": [
+        "en"
+      ],
+      "price": "Free",
+      "lastUpdate": "2026-12-16",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/e7/3a/a4e73a46-2fa1-1505-5208-8852deb9ea0f/Simulator_Screenshot_-_iPhone_15_Pro_Max_-_2025-07-13_at_21.07.35.png/320x480bb.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id853346357"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "Android app not linked: the Google Play app named Bunny Free is from another developer and shows as unavailable in Peru"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "cruelty-cutter",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id794639918",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.beagle.crueltycutter",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/9d/4e/c69d4eef-85f0-c414-3e66-1e50999326c4/c85f5d5e-8941-40e6-bec2-ad349c3ca35e_mainPage.png/392x696bb.png",
+        "description": "Pantalla de Cruelty Cutter con botón de escaneo y la foto de un perro rescatado"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=qTVhy8Aqwzg",
+    "es": {
+      "title": "Cruelty Cutter: escanea y reclama",
+      "shortDescription": "App de Beagle Freedom Project: escaneas el código de barras y sabes si la empresa prueba en animales, y puedes enviarle tu reclamo o felicitación. Según su propia ayuda, todavía no indica si un producto es vegano."
+    },
+    "en": {
+      "title": "Cruelty Cutter: scan and speak up",
+      "shortDescription": "An app from Beagle Freedom Project: scan a barcode to see whether the company tests on animals, and send it a complaint or praise. Its own help page says it does not yet tell you whether a product is vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://cruelty-cutter.org/app-faq/",
+      "sources": [
+        "https://apps.apple.com/pe/app/id794639918",
+        "https://play.google.com/store/apps/details?id=com.beagle.crueltycutter&hl=es&gl=PE",
+        "https://cruelty-cutter.org/app-faq/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It acts against animal testing and lets users pressure companies; it does not check for animal ingredients.",
+      "worksInPeru": true,
+      "languages": [
+        "en"
+      ],
+      "price": "Free",
+      "lastUpdate": "2026-02-02",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/9d/4e/c69d4eef-85f0-c414-3e66-1e50999326c4/c85f5d5e-8941-40e6-bec2-ad349c3ca35e_mainPage.png/392x696bb.png",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id794639918"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "Coverage of barcodes sold in Peru was not checked",
+        "The video may show an older version of the app"
+      ],
+      "videoChannel": "Beagle Freedom Project",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "peta-alerts",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id421236952",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/56/17/e7561720-e89a-d58b-b799-3955265deedf/AlertScreen.png/392x696bb.png",
+        "description": "Lista de alertas en la app de PETA con noticias sobre animales"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=y1QvB_y2hmA",
+    "es": {
+      "title": "PETA: activismo por los animales",
+      "shortDescription": "Recibe alertas sobre casos de crueldad y actúa desde el teléfono escribiendo a quienes deciden. También permite donar y compartir. Solo para iPhone, en español e inglés."
+    },
+    "en": {
+      "title": "PETA: action for animals",
+      "shortDescription": "Get alerts about cruelty cases and act from your phone by contacting decision makers. It also lets you donate and share. iPhone only, in Spanish and English."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://apps.apple.com/pe/app/id421236952",
+      "sources": [
+        "https://apps.apple.com/pe/app/id421236952",
+        "https://apps.apple.com/pe/app/id1277717828"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Direct action for animals; PETA's position is that animals are not ours to eat, wear, experiment on or use for entertainment.",
+      "worksInPeru": true,
+      "languages": [
+        "en",
+        "es"
+      ],
+      "price": "Free (donations optional)",
+      "lastUpdate": "2026-12-17",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/56/17/e7561720-e89a-d58b-b799-3955265deedf/AlertScreen.png/392x696bb.png",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id421236952"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "No official Android version found",
+        "The video is older and may show a previous design"
+      ],
+      "videoChannel": "PETA (People for the Ethical Treatment of Animals)",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "veguide",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id1440723859",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.vegansoc.veguide",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/ca/a5/23/caa5235c-2be4-8262-a9b0-d0c1603b82f7/pr_source.png/392x696bb.png",
+        "description": "Pantalla de inicio de VeGuide con un girasol"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=n1F45IGBN-A",
+    "es": {
+      "title": "VeGuide: empieza en el veganismo",
+      "shortDescription": "Guía gratuita de The Vegan Society con 30 días de videos cortos y apoyo para pasar a un estilo de vida vegano, más allá de la comida. Está en inglés."
+    },
+    "en": {
+      "title": "VeGuide: start living vegan",
+      "shortDescription": "A free guide from The Vegan Society with 30 days of short videos and support to move to a vegan lifestyle, beyond food. It is in English."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.vegansociety.com/go-vegan/veguide",
+      "sources": [
+        "https://apps.apple.com/pe/app/id1440723859",
+        "https://play.google.com/store/apps/details?id=com.vegansoc.veguide&hl=es&gl=PE",
+        "https://www.vegansociety.com/go-vegan/veguide"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Made by The Vegan Society to help people go and stay vegan as an ethical way of living.",
+      "worksInPeru": true,
+      "languages": [
+        "en"
+      ],
+      "price": "Free",
+      "lastUpdate": "2026-08-03",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/ca/a5/23/caa5235c-2be4-8262-a9b0-d0c1603b82f7/pr_source.png/392x696bb.png",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id1440723859"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested"
+      ],
+      "videoChannel": "VegfestUK",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "nae-vegan",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id6744175991",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=pt.naevegan.store",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/ec/bb/46ecbb67-8208-0112-88c3-7b03800da995/Nae_Vegan_01.png/320x480bb.jpg",
+        "description": "Portada de la app NAE con unas sandalias veganas"
+      }
+    ],
+    "es": {
+      "title": "NAE: calzado vegano",
+      "shortDescription": "Tienda de una marca portuguesa de zapatos y accesorios sin materiales animales, 100 % vegana desde 2008. La app es gratis y los productos se pagan. La marca dice enviar a todo el mundo; revisa costos, aduanas y tiempos antes de pedir a Perú."
+    },
+    "en": {
+      "title": "NAE: vegan footwear",
+      "shortDescription": "The shop of a Portuguese brand of shoes and accessories with no animal materials, 100% vegan since 2008. The app is free and products are paid. The brand says it ships worldwide; check costs, customs and times before ordering to Peru."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://nae-vegan.com/",
+      "sources": [
+        "https://apps.apple.com/pe/app/id6744175991",
+        "https://play.google.com/store/apps/details?id=pt.naevegan.store&hl=es&gl=PE",
+        "https://nae-vegan.com/en/pages/about-us",
+        "https://nae-vegan.com/en/policies/shipping-policy"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Clothing without leather or other animal materials, sold by a brand that states it is 100% vegan.",
+      "worksInPeru": true,
+      "languages": [
+        "ar",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "en",
+        "fr",
+        "de",
+        "el",
+        "it",
+        "ko",
+        "pl",
+        "pt",
+        "sl",
+        "es"
+      ],
+      "price": "Free app; products are paid",
+      "lastUpdate": "2026-10-21",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/ec/bb/46ecbb67-8208-0112-88c3-7b03800da995/Nae_Vegan_01.png/320x480bb.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id6744175991"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "Shipping cost and conditions for Peru were not checked"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "cronometer",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id1145935738",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cronometer.android.gold",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/48/ca/e848ca23-f2fb-1cdc-f70e-8becaa4bbfe2/CRONOMETER-GOLDAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "description": "Ícono de la app Cronometer"
+      }
+    ],
+    "es": {
+      "title": "Cronometer: control de B12 y nutrientes",
+      "shortDescription": "Registro general de nutrición, no es un proyecto vegano. Sirve para anotar lo que comes y tus suplementos, y ver nutrientes como B12, hierro o calcio. No reemplaza un análisis ni la orientación de un profesional. Tiene funciones de pago."
+    },
+    "en": {
+      "title": "Cronometer: track B12 and nutrients",
+      "shortDescription": "A general nutrition tracker, not a vegan project. Use it to log food and supplements and to view nutrients such as B12, iron or calcium. It does not replace blood tests or advice from a professional. It has paid features."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://cronometer.com",
+      "sources": [
+        "https://apps.apple.com/pe/app/id1145935738",
+        "https://play.google.com/store/apps/details?id=com.cronometer.android.gold&hl=es&gl=PE",
+        "https://cronometer.com",
+        "https://support.cronometer.com/hc/en-us/articles/360042110112-Nutrition-Scores"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Not a vegan app; it helps vegans look after their own health, which supports staying vegan.",
+      "worksInPeru": true,
+      "languages": [
+        "es",
+        "en",
+        "fr",
+        "de",
+        "it",
+        "pt"
+      ],
+      "price": "Free with optional paid subscription",
+      "lastUpdate": "2026-12-16",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/48/ca/e848ca23-f2fb-1cdc-f70e-8becaa4bbfe2/CRONOMETER-GOLDAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id1145935738"
+        }
+      ],
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-23; the app itself was not installed or tested",
+        "support.cronometer.com answers 403 to scripts; its B12 mention comes from a search result"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "el-precio-de-un-recuerdo-amazonico",
+    "externalUrl": "https://www.youtube.com/watch?v=6rOLmmx_RIE",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/6rOLmmx_RIE/hqdefault.jpg",
+        "description": "Escena del documental: una mujer y una niña en una casa de la Amazonía"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/6rOLmmx_RIE/hq1.jpg",
+        "description": "Autoridades muestran el cráneo de un reptil en una escena del documental"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=6rOLmmx_RIE",
+    "es": {
+      "title": "El precio de un recuerdo amazónico",
+      "shortDescription": "Corto peruano de la SPDA sobre el tráfico de fauna en Iquitos: captura, operativos y rescate de animales usados en fotos y recuerdos turísticos. Puede incluir imágenes duras. No se presenta como vegano."
+    },
+    "en": {
+      "title": "The Price of an Amazonian Souvenir",
+      "shortDescription": "Peruvian short by SPDA on wildlife trafficking in Iquitos: capture, raids and rescue of animals used for tourist photos and souvenirs. May contain hard images. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "officialUrl": "https://www.youtube.com/watch?v=6rOLmmx_RIE",
+      "sources": [
+        "https://www.youtube.com/watch?v=6rOLmmx_RIE",
+        "https://larazon.pe/documental-revela-cadena-de-crueldad-en-trafico-de-fauna-silvestre-en-iquitos/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It rejects the capture, sale and use of wild animals for photos and souvenirs, which is one form of animal exploitation.",
+      "year": 2026,
+      "ageNote": "May include images of captured or confiscated animals",
+      "whereToWatch": "YouTube (ONG SPDA)",
+      "videoChannel": "ONG SPDA",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/6rOLmmx_RIE/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=6rOLmmx_RIE"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/6rOLmmx_RIE/hq1.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=6rOLmmx_RIE"
+        }
+      ],
+      "unverified": [
+        "Read OK, later returned 403: https://larazon.pe/documental-revela-cadena-de-crueldad-en-trafico-de-fauna-silvestre-en-iquitos/"
+      ],
+      "countryOfOrigin": [
+        "PE"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "matadero-lo-que-la-industria-carnica-esconde",
+    "externalUrl": "https://www.youtube.com/watch?v=gY0vCambWRA",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/gY0vCambWRA/hqdefault.jpg",
+        "description": "Afiche de Matadero: cerdos amontonados bajo el título del documental"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=gY0vCambWRA",
+    "es": {
+      "title": "Matadero. Lo que la industria cárnica esconde",
+      "shortDescription": "Advertencia: imágenes muy explícitas de matanza. Aitor Garmendia (Tras los Muros) muestra lo que viven vacas, cerdos, pollos y caballos en mataderos de México, grabado entre 2015 y 2017."
+    },
+    "en": {
+      "title": "Slaughterhouse: What the Meat Industry Hides",
+      "shortDescription": "Warning: very graphic killing scenes. Aitor Garmendia (Tras los Muros) shows what cows, pigs, chickens and horses go through in Mexican slaughterhouses, filmed from 2015 to 2017."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.youtube.com/watch?v=gY0vCambWRA",
+      "sources": [
+        "https://www.youtube.com/watch?v=gY0vCambWRA",
+        "https://traslosmuros.com/mataderos-rastros-mexico-investigacion",
+        "https://es.wikipedia.org/wiki/Matadero_(documental)"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It documents the killing of animals for meat, the exploitation that veganism rejects.",
+      "year": 2017,
+      "ageNote": "graphic images of animals",
+      "whereToWatch": "YouTube (Tras los Muros)",
+      "videoChannel": "Tras los Muros",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/gY0vCambWRA/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=gY0vCambWRA"
+        }
+      ],
+      "unverified": [
+        "Year and country differ by source: YouTube upload 2017, Spanish Wikipedia 2018 Mexico, a search summary of FilmAffinity says Spain and Mexico"
+      ],
+      "countryOfOrigin": [
+        "MX"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "a-carne-e-fraca",
+    "externalUrl": "https://www.youtube.com/watch?v=euvdedl-qso",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/euvdedl-qso/hqdefault.jpg",
+        "description": "Portada de A Carne é Fraca: cabeza de una vaca sobre un tenedor"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=euvdedl-qso",
+    "es": {
+      "title": "A Carne é Fraca (La carne es débil)",
+      "shortDescription": "Documental brasileño del Instituto Nina Rosa sobre la cría y matanza de animales, y el impacto de comer carne. En portugués. Advertencia: imágenes muy duras de mataderos."
+    },
+    "en": {
+      "title": "A Carne é Fraca (Meat Is Weak)",
+      "shortDescription": "Brazilian documentary by Instituto Nina Rosa on the raising and killing of animals, and the impact of eating meat. In Portuguese. Warning: very graphic slaughterhouse images."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.youtube.com/watch?v=euvdedl-qso",
+      "sources": [
+        "https://www.youtube.com/watch?v=euvdedl-qso",
+        "https://pt.wikipedia.org/wiki/A_Carne_%C3%89_Fraca"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It questions the treatment of animals raised and killed for food; it also covers health and environment, which are secondary for veganism.",
+      "year": 2004,
+      "ageNote": "graphic images of animals",
+      "whereToWatch": "YouTube (Instituto Nina Rosa)",
+      "videoChannel": "Instituto Nina Rosa",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/euvdedl-qso/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=euvdedl-qso"
+        }
+      ],
+      "unverified": [
+        "Year: catalogues say 2004, pt.wikipedia says 2005"
+      ],
+      "countryOfOrigin": [
+        "BR"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "dominion",
+    "externalUrl": "https://www.dominionmovement.com/watch",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/LQRAfJyEsko/hqdefault.jpg",
+        "description": "Afiche de Dominion: un ternero echado sobre una rejilla"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=LQRAfJyEsko",
+    "es": {
+      "title": "Dominion",
+      "shortDescription": "Advertencia: imágenes muy explícitas. Con drones y cámaras ocultas en Australia, muestra cómo se explota a los animales para comida, ropa, entretenimiento e investigación. Gratis, con doblaje al español."
+    },
+    "en": {
+      "title": "Dominion",
+      "shortDescription": "Warning: very graphic images. Drones and hidden cameras in Australia show how animals are exploited for food, clothing, entertainment and research. Free to watch, with a Spanish dub."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.dominionmovement.com/watch",
+      "sources": [
+        "https://www.dominionmovement.com/watch",
+        "https://www.youtube.com/watch?v=LQRAfJyEsko",
+        "https://en.wikipedia.org/wiki/Dominion_(2018_film)",
+        "https://www.dominionmovement.com/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It examines the use of animals for food, clothing, entertainment and research, and asks if human dominion over them is justified.",
+      "year": 2018,
+      "ageNote": "graphic images of animals",
+      "whereToWatch": "Free on dominionmovement.com and YouTube",
+      "videoChannel": "Farm Transparency Project",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/LQRAfJyEsko/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=LQRAfJyEsko"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "AU"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "sentient",
+    "externalUrl": "https://www.madman.com.au/sentient/",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/0dmV6RGp-tE/hqdefault.jpg",
+        "description": "Afiche de Sentient: un mono pequeño envuelto en una tela"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=0dmV6RGp-tE",
+    "es": {
+      "title": "Sentient",
+      "shortDescription": "Documental de Tony Jones sobre la experimentación con animales. Sigue a Lisa Jones Engel, primatóloga que pasó a defenderlos. Advertencia: tema perturbador. No se presenta como vegano. En cines de Australia; sin fecha para el Perú."
+    },
+    "en": {
+      "title": "Sentient",
+      "shortDescription": "Tony Jones documentary on animal experiments. It follows Lisa Jones Engel, a primatologist turned animal welfare advocate. Warning: upsetting subject. It is not presented as vegan. In Australian cinemas; no date for Peru."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.madman.com.au/sentient/",
+      "sources": [
+        "https://www.madman.com.au/sentient/",
+        "https://www.youtube.com/watch?v=0dmV6RGp-tE",
+        "https://en.wikipedia.org/wiki/Sentient_(film)",
+        "https://www.youtube.com/watch?v=_yVbpBs4Ess"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It questions experiments on animals, one of the uses veganism rejects, although it presents both sides and is not presented as vegan.",
+      "year": 2026,
+      "ageNote": "May include disturbing images of animals",
+      "whereToWatch": "Cinemas in Australia (Madman), at check date",
+      "videoChannel": "Madman Films",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/0dmV6RGp-tE/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=0dmV6RGp-tE"
+        }
+      ],
+      "unverified": [
+        "Level of graphic content is not confirmed by a rating page"
+      ],
+      "countryOfOrigin": [
+        "AU"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "the-dying-trade",
+    "externalUrl": "https://www.youtube.com/watch?v=3qb-9Q0YhVA",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/3qb-9Q0YhVA/hqdefault.jpg",
+        "description": "Afiche de The Dying Trade: rostros de un hijo y su padre enfrentados"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=3qb-9Q0YhVA",
+    "es": {
+      "title": "The Dying Trade",
+      "shortDescription": "Jack Hancock-Fairs, activista vegano, enfrenta a su padre, trabajador de matadero. Trata el daño a los animales y a quienes los matan. En inglés. Advertencia: relatos crudos y posibles imágenes explícitas de animales."
+    },
+    "en": {
+      "title": "The Dying Trade",
+      "shortDescription": "Vegan activist Jack Hancock-Fairs confronts his father, a slaughterhouse worker. It covers the harm to the animals and to the people who kill them. In English. Warning: harsh accounts and possible graphic images of animals."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.youtube.com/watch?v=3qb-9Q0YhVA",
+      "sources": [
+        "https://www.youtube.com/watch?v=3qb-9Q0YhVA",
+        "https://plantbasednews.org/culture/film/new-film-human-cost-meat-industry/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A vegan activist confronts the slaughter of animals through his father's job, and also shows the harm to the workers.",
+      "year": 2026,
+      "ageNote": "May include graphic images of animals",
+      "whereToWatch": "Free on YouTube (Humane Hancock)",
+      "videoChannel": "Humane Hancock",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/3qb-9Q0YhVA/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=3qb-9Q0YhVA"
+        }
+      ],
+      "unverified": [
+        "Production country not confirmed",
+        "Graphic level of footage not confirmed"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "pignorant",
+    "externalUrl": "https://pignorantfilm.com/",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/VI9xxu17pM8/hqdefault.jpg",
+        "description": "Afiche de Pignorant: un hombre con linterna frontal y cara de sorpresa"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=VI9xxu17pM8",
+    "es": {
+      "title": "Pignorant",
+      "shortDescription": "El activista Joey Carbstrong investiga la industria porcina del Reino Unido, incluidas las cámaras de gas y granjas llamadas libres. En inglés. Advertencia: imágenes muy explícitas de sufrimiento y muerte de cerdos."
+    },
+    "en": {
+      "title": "Pignorant",
+      "shortDescription": "Activist Joey Carbstrong investigates the UK pig industry, including gas chambers and so-called free-range farms. In English. Warning: very graphic images of pigs suffering and dying."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://pignorantfilm.com/",
+      "sources": [
+        "https://pignorantfilm.com/",
+        "https://www.youtube.com/watch?v=VI9xxu17pM8",
+        "https://pignorantfilm.com/watch",
+        "https://veganfta.com/articles/2024/02/18/pignorant-the-new-documentary-exposing-the-gas-chambers-of-pig-slaughterhouses-in-the-uk/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "An animal rights activist exposes the raising and gassing of pigs and rejects so-called humane labels.",
+      "year": 2024,
+      "ageNote": "graphic images of animals",
+      "whereToWatch": "Free worldwide, see pignorantfilm.com/watch; also Amazon Prime (UK, US) and Tubi",
+      "videoChannel": "Joey Carbstrong",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/VI9xxu17pM8/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=VI9xxu17pM8"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "GB"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "blackfish",
+    "externalUrl": "http://www.magpictures.com/blackfish/",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/G93beiYiE74/hqdefault.jpg",
+        "description": "Una orca sobre la plataforma de un parque marino, ante el público"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=G93beiYiE74",
+    "es": {
+      "title": "Blackfish",
+      "shortDescription": "La historia de Tilikum, una orca cautiva de SeaWorld, muestra el costo de usar animales en espectáculos. Advertencia: escenas perturbadoras de cautiverio y ataques. No se presenta como vegano."
+    },
+    "en": {
+      "title": "Blackfish",
+      "shortDescription": "The story of Tilikum, a captive SeaWorld orca, shows the cost of using animals in shows. Warning: disturbing scenes of captivity and attacks. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "http://www.magpictures.com/blackfish/",
+      "sources": [
+        "http://www.magpictures.com/blackfish/",
+        "https://www.youtube.com/watch?v=G93beiYiE74",
+        "https://en.wikipedia.org/wiki/Blackfish_(film)"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It questions keeping orcas captive for shows, a use of animals for entertainment that veganism rejects.",
+      "year": 2013,
+      "ageNote": "Disturbing scenes of captivity and attacks",
+      "videoChannel": "Magnolia Pictures & Magnet Releasing",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/G93beiYiE74/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=G93beiYiE74"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "US"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "movie",
+    "slug": "carnage-swallowing-the-past",
+    "externalUrl": "https://www.bbc.co.uk/programmes/p04sh6zg",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/6dXG0_yr7HE/hqdefault.jpg",
+        "description": "Imagen de Carnage: rostro con manchas rojas junto al título"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=6dXG0_yr7HE",
+    "es": {
+      "title": "Carnage",
+      "shortDescription": "Falso documental de Simon Amstell: en 2067 el Reino Unido es vegano y mira con culpa su pasado carnívoro. Humor y archivo real. Advertencia: incluye imágenes explícitas de la industria cárnica y lechera. En inglés. No confirmamos dónde verla en el Perú."
+    },
+    "en": {
+      "title": "Carnage",
+      "shortDescription": "Mockumentary by Simon Amstell: in 2067 the UK is vegan and looks back with guilt on its meat-eating past. Comedy and real footage, in English. Warning: graphic images of the meat and dairy industry. We did not confirm where to watch it in Peru."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.bbc.co.uk/programmes/p04sh6zg",
+      "sources": [
+        "https://www.bbc.co.uk/programmes/p04sh6zg",
+        "https://www.youtube.com/watch?v=6dXG0_yr7HE",
+        "https://en.wikipedia.org/wiki/Carnage_(2017_film)",
+        "https://www.chortle.co.uk/review/2017/03/19/27110/simon_amstell%3A_carnage"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A comedy set in a vegan future that looks back on the use of animals for food as an injustice.",
+      "year": 2017,
+      "ageNote": "graphic images of animals",
+      "whereToWatch": "BBC iPlayer original; not available there at check date",
+      "videoChannel": "Simon Amstell",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/6dXG0_yr7HE/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=6dXG0_yr7HE"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "GB"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "movie",
+    "slug": "okja",
+    "externalUrl": "https://www.netflix.com/pe/title/80091936",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/bRsySStHw7M/hqdefault.jpg",
+        "description": "Okja, una criatura gigante, descansa en un bosque"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=bRsySStHw7M",
+    "es": {
+      "title": "Okja",
+      "shortDescription": "Una niña intenta salvar a su amiga, una supercerda modificada que una empresa cárnica quiere llevar al matadero. Advertencia: escenas duras de matadero (16+). Es ficción y no se presenta como vegana."
+    },
+    "en": {
+      "title": "Okja",
+      "shortDescription": "A girl tries to save her friend, a genetically modified super pig that a meat company wants to send to slaughter. Warning: harsh slaughterhouse scenes (16+). It is fiction and is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.netflix.com/pe/title/80091936",
+      "sources": [
+        "https://www.netflix.com/pe/title/80091936",
+        "https://www.youtube.com/watch?v=bRsySStHw7M",
+        "https://en.wikipedia.org/wiki/Okja"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It shows an animal treated as a product by a meat company; the film is not presented as vegan.",
+      "year": 2017,
+      "ageNote": "Slaughterhouse scenes; rated 16+ on Netflix Peru",
+      "whereToWatch": "Netflix (Peru page)",
+      "videoChannel": "Netflix Latinoamérica",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/bRsySStHw7M/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=bRsySStHw7M"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "KR",
+        "US"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "movie",
+    "slug": "babe-el-puerquito-valiente",
+    "externalUrl": "https://tv.apple.com/mx/movie/babe-el-puerquito-valiente/umc.cmc.2f9aiwdhwb610cgsyj2mfrzfi",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/PrUoBkoKXQA/hqdefault.jpg",
+        "description": "Animales de granja miran por una ventana, en el avance de Babe"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=PrUoBkoKXQA",
+    "es": {
+      "title": "Babe, el puerquito valiente",
+      "shortDescription": "Un cerdito evita ser la cena y aprende a pastorear ovejas. Ayuda a ver a los animales de granja como individuos, aunque muestra la granja como algo normal. No se presenta como vegana."
+    },
+    "en": {
+      "title": "Babe",
+      "shortDescription": "A piglet escapes being dinner and learns to herd sheep. It helps viewers see farm animals as individuals, although it shows farming as normal. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://tv.apple.com/mx/movie/babe-el-puerquito-valiente/umc.cmc.2f9aiwdhwb610cgsyj2mfrzfi",
+      "sources": [
+        "https://tv.apple.com/mx/movie/babe-el-puerquito-valiente/umc.cmc.2f9aiwdhwb610cgsyj2mfrzfi",
+        "https://www.youtube.com/watch?v=PrUoBkoKXQA",
+        "https://en.wikipedia.org/wiki/Babe_(film)"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It invites viewers to see farm animals as individuals, but it still shows farming as normal and is not presented as vegan.",
+      "year": 1995,
+      "videoChannel": "universalmoviesuk",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/PrUoBkoKXQA/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=PrUoBkoKXQA"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "AU",
+        "US",
+        "GB"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "movie",
+    "slug": "la-telarana-de-charlotte-2006",
+    "externalUrl": "https://tv.apple.com/co/movie/la-telarana-de-charlotte/umc.cmc.53eklh0aphvssib15c5h6a5i",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/YSC7NrzDt24/hqdefault.jpg",
+        "description": "El cerdito Wilbur en el avance de La telaraña de Charlotte"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=YSC7NrzDt24",
+    "es": {
+      "title": "La telaraña de Charlotte",
+      "shortDescription": "Una niña salva al cerdito Wilbur al nacer, y después la araña Charlotte lo ayuda a no terminar como comida. Sirve para conversar en familia sobre los animales de granja. No se presenta como vegana."
+    },
+    "en": {
+      "title": "Charlotte's Web",
+      "shortDescription": "A girl saves the piglet Wilbur at birth, and later the spider Charlotte helps him avoid ending up as food. A good start for family talk about farm animals. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://tv.apple.com/co/movie/la-telarana-de-charlotte/umc.cmc.53eklh0aphvssib15c5h6a5i",
+      "sources": [
+        "https://tv.apple.com/co/movie/la-telarana-de-charlotte/umc.cmc.53eklh0aphvssib15c5h6a5i",
+        "https://www.youtube.com/watch?v=YSC7NrzDt24",
+        "https://en.wikipedia.org/wiki/Charlotte%27s_Web_(2006_film)"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It defends the life of one pig against slaughter, without questioning animal use as a whole; it is not presented as vegan.",
+      "year": 2006,
+      "videoChannel": "Rotten Tomatoes Classic Trailers",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/YSC7NrzDt24/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=YSC7NrzDt24"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "US"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "series",
+    "slug": "chimp-crazy",
+    "externalUrl": "https://www.hbomax.com/show/026bb0da-933f-4111-9a30-234d5b0f392d",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/oiwMTjr5Jo8/hqdefault.jpg",
+        "description": "Afiche de Chimp Crazy: una mujer junto a un chimpancé"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=oiwMTjr5Jo8",
+    "es": {
+      "title": "Chimp Crazy",
+      "shortDescription": "Serie documental de 4 episodios sobre chimpancés tenidos como mascotas y la disputa por Tonka, con la intervención de PETA. Advertencia: escenas perturbadoras de cautiverio. No se presenta como vegana."
+    },
+    "en": {
+      "title": "Chimp Crazy",
+      "shortDescription": "A 4-episode documentary series on chimpanzees kept as pets and the fight over one of them, Tonka, with PETA involved. Warning: disturbing captivity scenes. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.hbomax.com/show/026bb0da-933f-4111-9a30-234d5b0f392d",
+      "sources": [
+        "https://www.hbomax.com/show/026bb0da-933f-4111-9a30-234d5b0f392d",
+        "https://www.youtube.com/watch?v=oiwMTjr5Jo8",
+        "https://en.wikipedia.org/wiki/Chimp_Crazy",
+        "https://www.youtube.com/watch?v=qqP1VUhCpi8"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It shows the harm of keeping and trading chimpanzees as pets; it is not presented as vegan.",
+      "year": 2024,
+      "ageNote": "Disturbing scenes of captive chimpanzees",
+      "whereToWatch": "HBO Max (availability varies by country)",
+      "videoChannel": "HBO Max Latinoamérica",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/oiwMTjr5Jo8/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=oiwMTjr5Jo8"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "US"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "series",
+    "slug": "bojack-horseman-chickens",
+    "externalUrl": "https://www.netflix.com/pe/title/70300800",
+    "images": [
+      {
+        "url": "https://occ-0-3596-185.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc2dHtYWkH2foSWsnD4qjdFIUm_JU5cLd87EYLBvzOsl2HAPv04ttNGely43am2j0b1-k-Bln3l4C8bDQCISQ9MBda-GSkF_m4QX.jpg?r=db0",
+        "description": "BoJack Horseman de espaldas frente a un horizonte de colores"
+      }
+    ],
+    "es": {
+      "title": "BoJack Horseman: Chickens (temporada 2, episodio 5)",
+      "shortDescription": "Todd y Diane cuidan a una gallina que escapó de un camión de comida rápida. La sátira muestra lo absurdo de las etiquetas de trato amable en la industria del pollo. Serie para adultos; no se presenta como vegana."
+    },
+    "en": {
+      "title": "BoJack Horseman: Chickens (season 2, episode 5)",
+      "shortDescription": "Todd and Diane care for a hen that escaped from a fast food truck. The satire shows how absurd kind-treatment claims are in the chicken industry. Adult series; it is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.netflix.com/pe/title/70300800",
+      "sources": [
+        "https://www.netflix.com/pe/title/70300800",
+        "https://en.wikipedia.org/wiki/BoJack_Horseman_season_2"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A satire that exposes the contradiction of caring for one chicken while killing others; the series is not presented as vegan.",
+      "year": 2015,
+      "ageNote": "Adult animated series",
+      "whereToWatch": "Netflix (Peru page), season 2 episode 5",
+      "imageCredits": [
+        {
+          "url": "https://occ-0-3596-185.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc2dHtYWkH2foSWsnD4qjdFIUm_JU5cLd87EYLBvzOsl2HAPv04ttNGely43am2j0b1-k-Bln3l4C8bDQCISQ9MBda-GSkF_m4QX.jpg?r=db0",
+          "license": "official, permission not confirmed",
+          "page": "https://www.netflix.com/pe/title/70300800"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "US"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "series",
+    "slug": "los-simpson-lisa-la-vegetariana",
+    "externalUrl": "https://www.disneyplus.com/es-mx/explore/articles/the-simpsons-collection-guide",
+    "images": [
+      {
+        "url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/b589a828-a253-4912-a25f-624206ac535f/compose?aspectRatio=1.78&format=webp&width=1200",
+        "description": "Arte oficial de Los Simpson con el rostro de Homero"
+      }
+    ],
+    "es": {
+      "title": "Los Simpson: Lisa la vegetariana (temporada 7, episodio 5)",
+      "shortDescription": "Tras encariñarse con un cordero, Lisa deja de comer carne y enfrenta burlas. Lisa se vuelve vegetariana, no vegana. Apu cuenta que él no come nada de origen animal. Buen punto de partida para conversar."
+    },
+    "en": {
+      "title": "The Simpsons: Lisa the Vegetarian (season 7, episode 5)",
+      "shortDescription": "After bonding with a lamb, Lisa stops eating meat and faces mockery. Lisa becomes vegetarian, not vegan. Apu says he eats nothing that comes from an animal. A good place to start a talk."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.disneyplus.com/es-mx/explore/articles/the-simpsons-collection-guide",
+      "sources": [
+        "https://www.disneyplus.com/es-mx/explore/articles/the-simpsons-collection-guide",
+        "https://en.wikipedia.org/wiki/Lisa_the_Vegetarian"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Lisa becomes vegetarian, not vegan, out of empathy for a lamb; in the episode the vegan character is Apu.",
+      "year": 1995,
+      "whereToWatch": "Disney+ (series page)",
+      "imageCredits": [
+        {
+          "url": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/b589a828-a253-4912-a25f-624206ac535f/compose?aspectRatio=1.78&format=webp&width=1200",
+          "license": "official, permission not confirmed",
+          "page": "https://www.disneyplus.com/es-es/browse/entity-cac75c8f-a9e2-4d95-ac73-1cf1cc7b9568"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "US"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "cartoon",
+    "slug": "henrietta-finds-a-nest",
+    "externalUrl": "https://www.youtube.com/watch?v=hlWNSaInMKU",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/hlWNSaInMKU/hqdefault.jpg",
+        "description": "La gallina animada Henrietta rodeada de premios de festivales"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=hlWNSaInMKU",
+    "es": {
+      "title": "Henrietta Finds a Nest",
+      "shortDescription": "Corto animado de Mercy For Animals basado en el rescate real de una gallina de una granja industrial y su nueva vida en familia. Unos 7 minutos."
+    },
+    "en": {
+      "title": "Henrietta Finds a Nest",
+      "shortDescription": "Animated short by Mercy For Animals based on the real rescue of a hen from a factory farm and her new life with a family. About 7 minutes."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.youtube.com/watch?v=hlWNSaInMKU",
+      "sources": [
+        "https://www.youtube.com/watch?v=hlWNSaInMKU",
+        "https://en.wikipedia.org/wiki/Mercy_For_Animals"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Made by an animal protection organization, it tells the rescue of a hen from a factory farm and presents her as someone, not a product.",
+      "year": 2025,
+      "whereToWatch": "Free on YouTube (Mercy For Animals)",
+      "videoChannel": "mercyforanimals",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/hlWNSaInMKU/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=hlWNSaInMKU"
+        }
+      ],
+      "unverified": [
+        "Production country taken from the organization, not from a film page"
+      ],
+      "countryOfOrigin": [
+        "US"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "cartoon",
+    "slug": "save-ralph",
+    "externalUrl": "https://www.humaneworld.org/en/blog/hsis-save-ralph-lovable-spokesbunny",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/G393z8s8nFY/hqdefault.jpg",
+        "description": "El conejo animado Ralph saluda sentado en el sofá de su casa"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=G393z8s8nFY",
+    "es": {
+      "title": "Save Ralph",
+      "shortDescription": "Corto en stop motion de Humane Society International: el conejo Ralph cuenta su día como sujeto de pruebas de cosméticos. Advertencia: muestra heridas; no es para niños pequeños. No se presenta como vegano."
+    },
+    "en": {
+      "title": "Save Ralph",
+      "shortDescription": "Stop motion short by Humane Society International: Ralph the rabbit describes his day as a cosmetics test subject. Warning: it shows injuries; not for young children. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.humaneworld.org/en/blog/hsis-save-ralph-lovable-spokesbunny",
+      "sources": [
+        "https://www.humaneworld.org/en/blog/hsis-save-ralph-lovable-spokesbunny",
+        "https://www.youtube.com/watch?v=G393z8s8nFY",
+        "https://en.wikipedia.org/wiki/Save_Ralph"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It rejects cosmetics testing on animals, one of the uses veganism opposes; the campaign is not presented as vegan.",
+      "year": 2021,
+      "ageNote": "Shows injuries from laboratory testing (animated)",
+      "whereToWatch": "Free on YouTube",
+      "videoChannel": "Humane World for Animals",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/G393z8s8nFY/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=G393z8s8nFY"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "AU",
+        "GB",
+        "US"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "cartoon",
+    "slug": "man-steve-cutts",
+    "externalUrl": "https://www.youtube.com/watch?v=WfGMYdalClU",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/WfGMYdalClU/hqdefault.jpg",
+        "description": "Un hombre dibujado camina junto a una serpiente, ante montañas nevadas"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=WfGMYdalClU",
+    "es": {
+      "title": "MAN",
+      "shortDescription": "Corto de Steve Cutts, sin diálogos y de unos 3 minutos: el ser humano mata animales para vestirse, contamina y arrasa la naturaleza. Advertencia: violencia animada contra animales; no es para niños pequeños. No se presenta como vegano."
+    },
+    "en": {
+      "title": "MAN",
+      "shortDescription": "Short by Steve Cutts, about 3 minutes with no dialogue: a human kills animals for clothing, pollutes and wipes out nature. Warning: cartoon violence against animals; not for young children. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.youtube.com/watch?v=WfGMYdalClU",
+      "sources": [
+        "https://www.youtube.com/watch?v=WfGMYdalClU",
+        "https://en.wikipedia.org/wiki/Steve_Cutts",
+        "https://medium.com/@rheap545/the-corruption-of-man-d747bbdb93ee"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It satirizes humans killing and using animals, such as for boots and fur; it is not presented as vegan.",
+      "year": 2012,
+      "ageNote": "Cartoon violence against animals",
+      "whereToWatch": "Free on YouTube (Steve Cutts)",
+      "videoChannel": "Steve Cutts",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/WfGMYdalClU/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=WfGMYdalClU"
+        }
+      ],
+      "unverified": [
+        "403 to script, confirmed by search result: https://medium.com/@rheap545/the-corruption-of-man-d747bbdb93ee"
+      ],
+      "countryOfOrigin": [
+        "GB"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "cartoon",
+    "slug": "ole-el-viaje-de-ferdinand",
+    "externalUrl": "https://www.disneyplus.com/es-mx/browse/entity-c2460089-09ad-42ba-87f5-67a7b93d2046",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/8KYoWDKYkzI/hqdefault.jpg",
+        "description": "El toro Ferdinand asoma la cabeza en el avance en español"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=8KYoWDKYkzI",
+    "es": {
+      "title": "Olé: el viaje de Ferdinand",
+      "shortDescription": "Ferdinand, un toro pacífico, no quiere pelear en la plaza y lucha por volver a casa. Sirve para hablar con niños sobre las corridas y el matadero. No se presenta como vegana."
+    },
+    "en": {
+      "title": "Ferdinand",
+      "shortDescription": "Ferdinand, a gentle bull, refuses to fight in the ring and struggles to get back home. A way to talk with children about bullfighting and slaughter. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.disneyplus.com/es-mx/browse/entity-c2460089-09ad-42ba-87f5-67a7b93d2046",
+      "sources": [
+        "https://www.disneyplus.com/es-mx/browse/entity-c2460089-09ad-42ba-87f5-67a7b93d2046",
+        "https://www.youtube.com/watch?v=8KYoWDKYkzI",
+        "https://en.wikipedia.org/wiki/Ferdinand_(film)"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A bull who refuses to fight lets families question bullfighting; the film is not presented as vegan.",
+      "year": 2017,
+      "whereToWatch": "Disney+ (Mexico page)",
+      "videoChannel": "20th Century Studios LA",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/8KYoWDKYkzI/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=8KYoWDKYkzI"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "US"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "cartoon",
+    "slug": "pollitos-en-fuga-el-origen-de-los-nuggets",
+    "externalUrl": "https://www.netflix.com/pe/title/81223025",
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/_-Kz67kea8Q/hqdefault.jpg",
+        "description": "Dos gallinas animadas en el avance oficial de Netflix"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=_-Kz67kea8Q",
+    "es": {
+      "title": "Pollitos en fuga: el origen de los nuggets",
+      "shortDescription": "Ginger y su grupo regresan para rescatar a su hija y a otras gallinas de una planta que las convierte en nuggets. Aventura familiar (7+) del lado de las aves. No se presenta como vegana."
+    },
+    "en": {
+      "title": "Chicken Run: Dawn of the Nugget",
+      "shortDescription": "Ginger and her flock return to rescue their daughter and other chickens from a plant that turns them into nuggets. Family adventure (7+) on the side of the birds. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.netflix.com/pe/title/81223025",
+      "sources": [
+        "https://www.netflix.com/pe/title/81223025",
+        "https://www.youtube.com/watch?v=_-Kz67kea8Q",
+        "https://en.wikipedia.org/wiki/Chicken_Run:_Dawn_of_the_Nugget"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "It takes the side of chickens against a poultry processing plant; the makers do not present it as vegan.",
+      "year": 2023,
+      "ageNote": "Rated 7+ on Netflix Peru",
+      "whereToWatch": "Netflix (Peru page)",
+      "videoChannel": "Netflix",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/_-Kz67kea8Q/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=_-Kz67kea8Q"
+        }
+      ],
+      "unverified": [],
+      "countryOfOrigin": [
+        "GB"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "causa-limena-vegana-garbanzos",
+    "preparationMinutes": 90,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/rhhM2phJLkw/hqdefault.jpg",
+        "description": "Causa en capas sin ingredientes animales, de papa amarilla con relleno y brotes, servida en un plato rojo"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=rhhM2phJLkw",
+    "es": {
+      "title": "Causa limeña vegana de garbanzos",
+      "shortDescription": "Causa sin atún, pollo, huevo ni mayonesa con huevo: capas de papa con ají amarillo y un relleno cremoso de garbanzos.",
+      "ingredients": [
+        "700 g de papa amarilla",
+        "1 1/2 cucharaditas de sal",
+        "1 a 2 cucharadas de pasta de ají amarillo",
+        "2 cucharadas de aceite de oliva",
+        "2 cucharadas de jugo de limón",
+        "1 lata de garbanzos (425 g) sin sal, escurridos",
+        "4 cucharadas de mayonesa vegana (sin huevo; revisa la etiqueta)",
+        "4 cucharadas de cebolla roja picada fina",
+        "4 cucharadas de apio picado fino",
+        "12 aceitunas negras sin pepa y perejil picado"
+      ],
+      "steps": [
+        "Cubre las papas con agua fría y hiérvelas unos 25 minutos, hasta que estén suaves.",
+        "Déjalas entibiar, pélalas y prénsalas en un bol.",
+        "Mezcla con 1 cucharadita de sal, ají amarillo, aceite y limón hasta tener un puré firme y suave.",
+        "Aplasta los garbanzos y mézclalos con la mayonesa vegana, la cebolla, el apio y el resto de la sal.",
+        "Arma capas de puré y relleno en un molde, o forma bolitas de puré con el relleno al centro.",
+        "Refrigera al menos 30 minutos. Decora con aceitunas y perejil y sirve fría. Guarda las sobras en la refrigeradora."
+      ]
+    },
+    "en": {
+      "title": "Vegan causa with chickpeas",
+      "shortDescription": "Causa with no tuna, chicken, egg or egg mayonnaise: layers of potato with yellow chili and a creamy chickpea filling.",
+      "ingredients": [
+        "700 g yellow potatoes",
+        "1 1/2 teaspoons salt",
+        "1 to 2 tablespoons aji amarillo (yellow chili) paste",
+        "2 tablespoons olive oil",
+        "2 tablespoons lime juice",
+        "1 can chickpeas (425 g), unsalted, drained",
+        "4 tablespoons vegan mayonnaise (egg-free; check the label)",
+        "4 tablespoons finely chopped red onion",
+        "4 tablespoons finely chopped celery",
+        "12 pitted black olives and chopped parsley"
+      ],
+      "steps": [
+        "Cover the potatoes with cold water and boil for about 25 minutes, until soft.",
+        "Let them cool a little, peel and rice them into a bowl.",
+        "Mix in 1 teaspoon salt, the chili paste, oil and lime juice until you have a smooth, firm mash.",
+        "Mash the chickpeas and mix with the vegan mayonnaise, onion, celery and the rest of the salt.",
+        "Layer mash and filling in a mould, or shape balls of mash with the filling in the middle.",
+        "Chill for at least 30 minutes. Top with olives and parsley and serve cold. Keep leftovers in the fridge."
+      ]
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "servings": 6,
+      "officialUrl": "https://tastecooking.com/recipes/vegan-causa-limena/",
+      "sources": [
+        "https://tastecooking.com/recipes/vegan-causa-limena/",
+        "https://www.youtube.com/watch?v=rhhM2phJLkw"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Reemplaza el pollo, el atún, el huevo y la mayonesa con huevo por garbanzos y mayonesa sin huevo, así nadie es explotado para este plato.",
+      "videoChannel": "Rupert Larrabure",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/rhhM2phJLkw/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=rhhM2phJLkw"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "lomo-saltado-vegano-champinones",
+    "preparationMinutes": 30,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/FTiZ4FfEsc8/hqdefault.jpg",
+        "description": "Lomo saltado sin carne, hecho con champiñones, cebolla y tomate, en un plato oscuro"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=FTiZ4FfEsc8",
+    "es": {
+      "title": "Lomo saltado vegano con champiñones",
+      "shortDescription": "Lomo saltado sin carne de res: champiñones salteados a fuego fuerte con cebolla, tomate y ají amarillo, con papas fritas y arroz.",
+      "ingredients": [
+        "300 g de champiñones portobello en tiras",
+        "1 cebolla roja grande en gajos",
+        "1 pimiento en tiras",
+        "3 tomates en gajos",
+        "2 dientes de ajo picados",
+        "1 cucharada de aceite vegetal",
+        "3 cucharadas de sillao (salsa de soya, sin ingredientes animales)",
+        "1 cucharada de vinagre",
+        "2 cucharaditas de pasta de ají amarillo",
+        "1/2 cucharadita de orégano, sal y pimienta",
+        "Papas fritas en aceite vegetal, arroz cocido y culantro"
+      ],
+      "steps": [
+        "Mezcla el sillao, el vinagre y el ají amarillo en un tazón.",
+        "Calienta bien el wok, agrega el aceite y saltea los champiñones unos 3 minutos, hasta dorar.",
+        "Agrega cebolla y pimiento y saltea 1 minuto. Suma el ajo por 30 segundos.",
+        "Vierte la salsa y cocina unos 3 minutos, hasta que casi se evapore el líquido.",
+        "Agrega tomate, orégano y pimienta, saltea 1 minuto y rectifica la sal.",
+        "Sirve con papas fritas, arroz y culantro. Si compras papas congeladas, revisa que no lleven grasa animal."
+      ]
+    },
+    "en": {
+      "title": "Vegan lomo saltado with mushrooms",
+      "shortDescription": "Lomo saltado with no beef: mushrooms stir-fried over high heat with onion, tomato and yellow chili, served with fries and rice.",
+      "ingredients": [
+        "300 g portobello mushrooms in strips",
+        "1 large red onion in wedges",
+        "1 bell pepper in strips",
+        "3 tomatoes in wedges",
+        "2 garlic cloves, chopped",
+        "1 tablespoon vegetable oil",
+        "3 tablespoons soy sauce (with no animal ingredients)",
+        "1 tablespoon vinegar",
+        "2 teaspoons aji amarillo paste",
+        "1/2 teaspoon oregano, salt and pepper",
+        "Fries cooked in vegetable oil, cooked rice and coriander"
+      ],
+      "steps": [
+        "Mix the soy sauce, vinegar and chili paste in a small bowl.",
+        "Get the wok very hot, add the oil and stir-fry the mushrooms for about 3 minutes, until browned.",
+        "Add onion and pepper and stir-fry for 1 minute. Add the garlic for 30 seconds.",
+        "Pour in the sauce and cook for about 3 minutes, until the liquid is nearly gone.",
+        "Add tomato, oregano and pepper, stir-fry for 1 minute and check the salt.",
+        "Serve with fries, rice and coriander. If you buy frozen fries, check that they contain no animal fat."
+      ]
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "servings": 2,
+      "officialUrl": "https://theveganplanetkitchen.com/?p=136",
+      "sources": [
+        "https://theveganplanetkitchen.com/?p=136",
+        "https://theveganplanetkitchen.com/wprm_print/132",
+        "https://www.youtube.com/watch?v=FTiZ4FfEsc8"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Usa champiñones en lugar de carne de res, así el plato no depende de criar ni matar animales.",
+      "videoChannel": "The Food Explainer",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/FTiZ4FfEsc8/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=FTiZ4FfEsc8"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "ceviche-champinones-vegano",
+    "preparationMinutes": 25,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/xRHnee882Ww/hqdefault.jpg",
+        "description": "Ceviche de champiñones con cebolla morada y ají en un bol de vidrio"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=xRHnee882Ww",
+    "es": {
+      "title": "Ceviche de champiñones",
+      "shortDescription": "Ceviche sin pescado ni mariscos: champiñones en leche de tigre de limón, apio, jengibre y ají.",
+      "ingredients": [
+        "500 g de champiñones en trozos",
+        "Jugo de 8 limones",
+        "1 cebolla roja en pluma",
+        "1 pimiento rojo en cubos",
+        "3 dientes de ajo",
+        "1 rama de apio",
+        "1 trocito de jengibre",
+        "1 ají limo o ají amarillo",
+        "1 atado de culantro picado",
+        "Sal y pimienta",
+        "Lechuga, choclo y camote sancochados para acompañar"
+      ],
+      "steps": [
+        "Lava los champiñones, escáldalos 1 minuto en agua hirviendo, enfríalos y sécalos. El limón no los cocina.",
+        "Licúa apio, jengibre, ajo, ají, un trozo de cebolla, sal, pimienta y jugo de limón: es la leche de tigre.",
+        "En un bol junta champiñones, pimiento, cebolla y culantro.",
+        "Baña con la leche de tigre y deja reposar 5 a 10 minutos en la refrigeradora.",
+        "Sirve frío sobre lechuga, con choclo y camote. Cómelo el mismo día."
+      ]
+    },
+    "en": {
+      "title": "Mushroom ceviche",
+      "shortDescription": "Ceviche with no fish or seafood: mushrooms in a tiger milk of lime, celery, ginger and chili.",
+      "ingredients": [
+        "500 g mushrooms, chopped",
+        "Juice of 8 limes",
+        "1 red onion, thinly sliced",
+        "1 red bell pepper, diced",
+        "3 garlic cloves",
+        "1 celery stalk",
+        "1 small piece of ginger",
+        "1 aji limo or aji amarillo chili",
+        "1 bunch coriander, chopped",
+        "Salt and pepper",
+        "Lettuce, cooked Peruvian corn and sweet potato, to serve"
+      ],
+      "steps": [
+        "Wash the mushrooms, blanch 1 minute in boiling water, cool and dry them. Lime juice does not cook them.",
+        "Blend celery, ginger, garlic, chili, a piece of onion, salt, pepper and lime juice: this is the tiger milk.",
+        "In a bowl combine mushrooms, bell pepper, onion and coriander.",
+        "Pour over the tiger milk and rest 5 to 10 minutes in the fridge.",
+        "Serve cold on lettuce with corn and sweet potato. Eat it the same day."
+      ]
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "servings": 6,
+      "officialUrl": "https://www.happycow.net/recipes/mushroom-ceviche-peruvian-style",
+      "sources": [
+        "https://www.happycow.net/recipes/mushroom-ceviche-peruvian-style",
+        "https://www.youtube.com/watch?v=xRHnee882Ww"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Cambia el pescado por champiñones, así ningún pez es capturado ni criado para este ceviche.",
+      "videoChannel": "Achiote",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/xRHnee882Ww/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=xRHnee882Ww"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "aji-de-champinones-vegano",
+    "preparationMinutes": 45,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/yVhx-KxKu74/hqdefault.jpg",
+        "description": "Ají de champiñones, crema amarilla sin ingredientes animales, con arroz blanco"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=yVhx-KxKu74",
+    "es": {
+      "title": "Ají de gallina sin gallina (con champiñones)",
+      "shortDescription": "Ají de gallina sin gallina, leche, queso ni huevo: champiñones en crema de ají amarillo, pan remojado y leche de soya.",
+      "ingredients": [
+        "300 g de champiñones en tiras",
+        "1 cebolla picada",
+        "4 dientes de ajo picados",
+        "3 cucharadas de pasta de ají amarillo",
+        "100 g de pan sin leche, huevo ni manteca animal",
+        "250 ml de leche de soya sin azúcar",
+        "250 ml de caldo de verduras (revisa que no tenga grasa o extracto animal)",
+        "30 g de pecanas",
+        "4 papas sancochadas",
+        "250 g de arroz crudo",
+        "Aceite, sal, pimienta y aceitunas"
+      ],
+      "steps": [
+        "Pon a cocer el arroz con agua y sal. Mientras tanto, remoja el pan en la leche de soya.",
+        "Sofríe cebolla, ajo y ají amarillo en aceite unos 4 minutos.",
+        "Licúa el pan remojado con las pecanas y agrégalo a la olla. Cocina 3 minutos.",
+        "Vierte el caldo y deja hervir suave 5 minutos.",
+        "Dora aparte los champiñones, súmalos a la crema, sazona y cocina 5 minutos.",
+        "Sirve con papa en rodajas, arroz y aceitunas. Guarda las sobras en la refrigeradora."
+      ]
+    },
+    "en": {
+      "title": "Aji de gallina without the hen (mushroom)",
+      "shortDescription": "Aji de gallina with no hen, milk, cheese or egg: mushrooms in a sauce of yellow chili, soaked bread and soy milk.",
+      "ingredients": [
+        "300 g mushrooms in strips",
+        "1 onion, chopped",
+        "4 garlic cloves, chopped",
+        "3 tablespoons aji amarillo paste",
+        "100 g bread with no milk, egg or animal fat",
+        "250 ml unsweetened soy milk",
+        "250 ml vegetable stock (check for animal fat or extract)",
+        "30 g pecans",
+        "4 boiled potatoes",
+        "250 g uncooked rice",
+        "Oil, salt, pepper and olives"
+      ],
+      "steps": [
+        "Cook the rice in salted water. Meanwhile, soak the bread in the soy milk.",
+        "Fry the onion, garlic and chili paste in oil for about 4 minutes.",
+        "Blend the soaked bread with the pecans and add to the pot. Cook for 3 minutes.",
+        "Pour in the stock and simmer for 5 minutes.",
+        "Brown the mushrooms separately, add to the sauce, season and cook for 5 minutes.",
+        "Serve with sliced potato, rice and olives. Keep leftovers in the fridge."
+      ]
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "servings": 4,
+      "officialUrl": "https://www.youtube.com/watch?v=yVhx-KxKu74",
+      "sources": [
+        "https://unchainedtv.com/2020/07/30/creamy-vegan-mushroom-sauce-easy-plant-based-recipe/",
+        "https://unchainedtv.com/wprm_print/36855",
+        "https://www.youtube.com/watch?v=E5ZpNNJGoRQ",
+        "https://www.youtube.com/watch?v=yVhx-KxKu74"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Reemplaza la gallina, la leche, el queso y el huevo del plato clásico por champiñones y leche vegetal, sin usar animales.",
+      "videoChannel": "El Ayni - Veggie Cuisine",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/yVhx-KxKu74/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=yVhx-KxKu74"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "papa-a-la-huancaina-vegana",
+    "preparationMinutes": 40,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/x2r8zNW1Sy0/hqdefault.jpg",
+        "description": "Collage de papa a la huancaína sin lácteos, con crema amarilla y aceitunas"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=pHcSa_GShFw",
+    "es": {
+      "title": "Papa a la huancaína vegana",
+      "shortDescription": "Huancaína sin queso fresco, leche ni huevo: crema de ají amarillo, tofu y castañas de cajú sobre papa sancochada.",
+      "ingredients": [
+        "800 g de papa amarilla o blanca",
+        "2 ajíes amarillos frescos sin pepas, más un trocito con pepas",
+        "115 g de tofu",
+        "35 g de castañas de cajú tostadas",
+        "1 1/2 cucharadas de levadura nutricional",
+        "1/4 cucharadita de cúrcuma",
+        "3 cucharadas de aceite vegetal",
+        "1 diente de ajo",
+        "1/2 cucharadita de sal",
+        "180 ml de agua fría",
+        "Lechuga y aceitunas"
+      ],
+      "steps": [
+        "Sancocha las papas hasta que estén suaves, pélalas y déjalas enfriar.",
+        "Saltea el ají en 1 1/2 cucharadas de aceite 2 minutos, con medio diente de ajo 2 minutos más.",
+        "Agrega tofu, cúrcuma y sal, saltea 2 minutos y deja enfriar.",
+        "Licúa con las castañas, la levadura, el resto del ajo y agua poco a poco, unos 2 minutos.",
+        "Integra con un tenedor el resto del aceite.",
+        "Sirve sobre lechuga y papa, con aceitunas. Refrigera la salsa y úsala pronto."
+      ]
+    },
+    "en": {
+      "title": "Vegan papa a la huancaina",
+      "shortDescription": "Huancaina with no fresh cheese, milk or egg: a sauce of yellow chili, tofu and cashews over boiled potatoes.",
+      "ingredients": [
+        "800 g yellow or white potatoes",
+        "2 fresh aji amarillo chilies, seeded, plus a small piece with seeds",
+        "115 g tofu",
+        "35 g roasted cashews",
+        "1 1/2 tablespoons nutritional yeast",
+        "1/4 teaspoon turmeric",
+        "3 tablespoons vegetable oil",
+        "1 garlic clove",
+        "1/2 teaspoon salt",
+        "180 ml cold water",
+        "Lettuce and olives"
+      ],
+      "steps": [
+        "Boil the potatoes until soft, peel them and let them cool.",
+        "Fry the chili in 1 1/2 tablespoons oil for 2 minutes, then with half the garlic for 2 more.",
+        "Add tofu, turmeric and salt, fry for 2 minutes and let cool.",
+        "Blend with the cashews, yeast and remaining garlic, adding water slowly, for about 2 minutes.",
+        "Whisk in the rest of the oil with a fork.",
+        "Serve over lettuce and potato with olives. Refrigerate the sauce and use it soon."
+      ]
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "servings": 4,
+      "officialUrl": "https://www.youtube.com/watch?v=pHcSa_GShFw",
+      "sources": [
+        "https://www.youtube.com/watch?v=pHcSa_GShFw",
+        "https://www.youtube.com/watch?v=x2r8zNW1Sy0"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "La salsa se hace con tofu y castañas de cajú en vez de queso y leche, que vienen de la explotación de vacas.",
+      "videoChannel": "Julia's Vegan Kitchen",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/x2r8zNW1Sy0/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=x2r8zNW1Sy0"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "arroz-chaufa-vegano-tofu",
+    "preparationMinutes": 30,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/bqVKeWtjjiE/hqdefault.jpg",
+        "description": "Arroz chaufa sin ingredientes animales, con verduras y setas, en un plato azul"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=bqVKeWtjjiE",
+    "es": {
+      "title": "Arroz chaufa vegano con tofu y setas",
+      "shortDescription": "Chaufa sin pollo, cerdo, huevo ni salsa de ostión: arroz salteado con tofu, setas, jengibre y sillao.",
+      "ingredients": [
+        "400 g de arroz cocido y frío",
+        "200 g de tofu firme",
+        "200 g de setas o champiñones",
+        "1 pimiento rojo en cubos",
+        "1 cebolla en trozos",
+        "50 g de cebolla china",
+        "2 dientes de ajo y 2 cucharaditas de jengibre rallado",
+        "2 cucharadas de sillao (no uses salsa de ostión)",
+        "2 cucharaditas de pasta de ají amarillo",
+        "1/2 taza de arvejas",
+        "2 cucharadas de aceite vegetal y 2 cucharaditas de aceite de ajonjolí",
+        "Pimienta y ajonjolí"
+      ],
+      "steps": [
+        "Refrigera el arroz antes de 1 hora de cocido y úsalo dentro de 24 horas. Nunca lo dejes toda la noche afuera.",
+        "Mezcla 1 cucharada de sillao, ají, ajo, jengibre y aceite de ajonjolí.",
+        "Desmenuza el tofu y dóralo en un poco de aceite. Resérvalo.",
+        "Saltea setas y cebolla 2 minutos, suma pimiento 1 minuto y la mezcla de sillao 3 minutos. Reserva.",
+        "Saltea la parte blanca de la cebolla china y el arroz unos 5 minutos, hasta que humee de caliente.",
+        "Agrega arvejas, sillao, tofu y verduras, mezcla y sirve con la parte verde y ajonjolí."
+      ]
+    },
+    "en": {
+      "title": "Vegan chaufa fried rice with tofu",
+      "shortDescription": "Chaufa with no chicken, pork, egg or oyster sauce: fried rice with tofu, mushrooms, ginger and soy sauce.",
+      "ingredients": [
+        "400 g cold cooked rice",
+        "200 g firm tofu",
+        "200 g shiitake or button mushrooms",
+        "1 red bell pepper, diced",
+        "1 onion, cut in pieces",
+        "50 g spring onion",
+        "2 garlic cloves and 2 teaspoons grated ginger",
+        "2 tablespoons soy sauce (do not use oyster sauce)",
+        "2 teaspoons aji amarillo paste",
+        "1/2 cup green peas",
+        "2 tablespoons vegetable oil and 2 teaspoons sesame oil",
+        "Black pepper and sesame seeds"
+      ],
+      "steps": [
+        "Refrigerate rice within 1 hour of cooking and use it within 24 hours. Never leave it out overnight.",
+        "Mix 1 tablespoon soy sauce with the chili, garlic, ginger and sesame oil.",
+        "Crumble the tofu and brown it in a little oil. Set aside.",
+        "Stir-fry mushrooms and onion 2 minutes, add pepper 1 minute, then the soy mix 3 minutes. Set aside.",
+        "Stir-fry the white part of the spring onion with the rice for about 5 minutes, until steaming hot.",
+        "Add peas, soy sauce, tofu and vegetables, mix and serve with the green tops and sesame seeds."
+      ]
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "servings": 2,
+      "officialUrl": "https://theveganplanetkitchen.com/?p=51",
+      "sources": [
+        "https://theveganplanetkitchen.com/?p=51",
+        "https://www.nhs.uk/live-well/eat-well/food-types/starchy-foods-and-carbohydrates/",
+        "https://www.youtube.com/watch?v=bqVKeWtjjiE"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Cambia el pollo, el cerdo, el huevo y la salsa de ostión por tofu y setas, sin productos de animales.",
+      "videoChannel": "Vegan Lecter",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/bqVKeWtjjiE/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=bqVKeWtjjiE"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "mazamorra-morada",
+    "preparationMinutes": 90,
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Mazamorramoradaconcanela.jpg/960px-Mazamorramoradaconcanela.jpg",
+        "description": "Bol de mazamorra morada con canela molida encima"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=eE3ti8yZrt4",
+    "es": {
+      "title": "Mazamorra morada",
+      "shortDescription": "Postre de maíz morado sin leche, crema ni gelatina: espeso con fécula, con piña, manzana y frutas secas.",
+      "ingredients": [
+        "450 g de maíz morado seco",
+        "2.5 litros de agua",
+        "1/2 piña mediana",
+        "4 manzanas",
+        "200 g de azúcar o al gusto",
+        "80 g de fécula de papa o harina de camote",
+        "80 g de duraznos o damascos secos",
+        "80 g de ciruelas pasas",
+        "6 ramas de canela y 6 clavos de olor",
+        "Jugo de 1/2 limón",
+        "Canela molida"
+      ],
+      "steps": [
+        "Lava la fruta, pela la piña y las manzanas, guarda las cáscaras y pica la pulpa.",
+        "Hierve 25 a 30 minutos el maíz (con algunos granos sueltos), las cáscaras, media canela y medio clavo.",
+        "Cuela el líquido. Separa 1 taza y déjala enfriar.",
+        "Devuelve el resto a la olla con las frutas, el azúcar y el resto de especias. Hierve hasta ablandar.",
+        "Disuelve la fécula en la taza fría y viértela sin dejar de remover. Cocina hasta que espese bien.",
+        "Añade el limón, sirve y espolvorea canela. Enfría y refrigera lo que sobre."
+      ]
+    },
+    "en": {
+      "title": "Mazamorra morada (purple corn pudding)",
+      "shortDescription": "Purple corn dessert with no milk, cream or gelatin: thickened with starch, with pineapple, apple and dried fruit.",
+      "ingredients": [
+        "450 g dried purple corn",
+        "2.5 litres water",
+        "1/2 medium pineapple",
+        "4 apples",
+        "200 g sugar, or to taste",
+        "80 g potato starch or sweet potato flour",
+        "80 g dried peaches or apricots",
+        "80 g prunes",
+        "6 cinnamon sticks and 6 cloves",
+        "Juice of 1/2 lime",
+        "Ground cinnamon"
+      ],
+      "steps": [
+        "Wash the fruit, peel the pineapple and apples, keep the peels and chop the flesh.",
+        "Boil the corn (with some kernels taken off), peels, half the cinnamon and cloves for 25 to 30 minutes.",
+        "Strain the liquid. Set 1 cup aside to cool.",
+        "Return the rest to the pot with the fruit, sugar and remaining spices. Boil until the fruit is soft.",
+        "Dissolve the starch in the cool cup and pour it in while stirring. Cook until thick.",
+        "Add the lime juice, serve and dust with cinnamon. Cool and refrigerate leftovers."
+      ]
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "servings": 8,
+      "officialUrl": "https://www.youtube.com/watch?v=eE3ti8yZrt4",
+      "sources": [
+        "https://www.youtube.com/watch?v=eE3ti8yZrt4",
+        "https://www.eatperu.com/mazamorra-morada-purple-corn-pudding/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Este postre tradicional se puede hacer solo con maíz, frutas y féculas, sin ningún ingrediente de origen animal.",
+      "videoChannel": "Julia's Vegan Kitchen",
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Mazamorramoradaconcanela.jpg/960px-Mazamorramoradaconcanela.jpg",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Mazamorramoradaconcanela.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "wellington-champinones-castanas-navidad",
+    "preparationMinutes": 120,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/BcyRWaME9eQ/hqdefault.jpg",
+        "description": "Wellington de champiñones sin ingredientes animales, horneado y cortado sobre una tabla"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=BcyRWaME9eQ",
+    "es": {
+      "title": "Wellington de champiñones y castañas (Navidad)",
+      "shortDescription": "Plato navideño sin pavo, carne, mantequilla ni huevo: champiñones, castañas europeas y frejoles envueltos en masa casera.",
+      "ingredients": [
+        "200 g de champiñones",
+        "100 g de setas shiitake",
+        "300 g de castañas europeas (marrones) asadas y peladas, no castaña amazónica",
+        "125 g de frejol castilla cocido",
+        "1 cebolla roja y 2 dientes de ajo",
+        "1 cucharadita de salvia seca",
+        "1 cucharada de aceite de oliva, sal y pimienta",
+        "175 g de harina de espelta (o de trigo)",
+        "75 g de margarina vegana (revisa que no tenga suero de leche)",
+        "3 a 4 cucharadas de agua",
+        "2 cucharadas de leche vegetal"
+      ],
+      "steps": [
+        "Sofríe la cebolla en aceite, suma el ajo, los champiñones y el shiitake bien picados, y cocina hasta que evapore el líquido. Enfría.",
+        "Procesa el frejol y las castañas en migas. Mézclalos con los hongos fríos, la salvia, sal y pimienta.",
+        "Para la masa, frota la margarina con la harina y añade agua poco a poco. Refrigera 20 minutos.",
+        "Estira la masa, pon el relleno en forma de rollo al centro y envuelve con la unión hacia abajo.",
+        "Pincela con leche vegetal y haz cortes pequeños arriba.",
+        "Hornea a 180 °C por 35 a 40 minutos, hasta dorar. No dejes las sobras más de 2 horas fuera de la refri."
+      ]
+    },
+    "en": {
+      "title": "Mushroom and chestnut Wellington (Christmas)",
+      "shortDescription": "Christmas main with no turkey, meat, butter or egg: mushrooms, chestnuts and beans wrapped in homemade pastry.",
+      "ingredients": [
+        "200 g mushrooms",
+        "100 g shiitake mushrooms",
+        "300 g roasted, peeled sweet chestnuts (not Brazil nuts)",
+        "125 g cooked black-eyed beans",
+        "1 red onion and 2 garlic cloves",
+        "1 teaspoon dried sage",
+        "1 tablespoon olive oil, salt and pepper",
+        "175 g spelt flour (or wheat flour)",
+        "75 g vegan margarine (check that it has no whey)",
+        "3 to 4 tablespoons water",
+        "2 tablespoons plant milk"
+      ],
+      "steps": [
+        "Fry the onion in oil, add the garlic and the finely chopped mushrooms and shiitake, and cook until the liquid is gone. Let cool.",
+        "Process beans and chestnuts to crumbs. Mix with the cool mushrooms, sage, salt and pepper.",
+        "For the pastry, rub the margarine into the flour and add water little by little. Chill 20 minutes.",
+        "Roll out the pastry, shape the filling into a log in the middle and wrap it, seam underneath.",
+        "Brush with plant milk and cut small slits on top.",
+        "Bake at 180 °C for 35 to 40 minutes, until golden. Do not leave leftovers out of the fridge over 2 hours."
+      ]
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "servings": 6,
+      "officialUrl": "https://veganuary.com/recipes/mushroom-and-chestnut-wellington/",
+      "sources": [
+        "https://veganuary.com/recipes/mushroom-and-chestnut-wellington/",
+        "https://veganpunks.com/vegan-mushroom-wellington/",
+        "https://www.youtube.com/watch?v=BcyRWaME9eQ"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Ofrece un plato central de Navidad sin pavo, res ni cerdo, para celebrar sin matar animales.",
+      "videoChannel": "Vegan Punks",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/BcyRWaME9eQ/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=BcyRWaME9eQ"
+        }
+      ],
+      "unverified": [
+        "veganuary.com responde 403 a la consulta directa; el contenido se leyó con la herramienta de lectura web y una búsqueda confirma la página"
+      ],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "panettone-vegano-navidad",
+    "preparationMinutes": 180,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/w6NBkTbmLws/hqdefault.jpg",
+        "description": "Panetón sin huevo ni lácteos, según la miniatura del video de Oswald's Vegan Kitchen"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=w6NBkTbmLws",
+    "es": {
+      "title": "Panetón vegano casero",
+      "shortDescription": "Panetón sin huevo, mantequilla ni leche de vaca, con pasas, fruta confitada y ralladura de limón.",
+      "ingredients": [
+        "250 g de harina de trigo",
+        "100 g de azúcar",
+        "120 ml de leche vegetal tibia (soya, avena o almendra)",
+        "60 ml de aceite vegetal",
+        "9 g de levadura seca",
+        "40 g de pasas",
+        "40 g de fruta confitada (revisa que no tenga colorante carmín, de insecto)",
+        "30 g de nueces picadas (opcional)",
+        "1 cucharadita de vainilla",
+        "Ralladura de 1 limón",
+        "Una pizca de sal"
+      ],
+      "steps": [
+        "Mezcla la levadura con la leche tibia (no caliente) y 1 cucharada de azúcar. Espera 10 minutos.",
+        "Aparte, mezcla la harina, el resto del azúcar y la sal.",
+        "Agrega aceite, vainilla y ralladura a la levadura y suma los secos hasta formar una masa.",
+        "Incorpora pasas, fruta y nueces. Amasa 5 a 7 minutos, hasta que quede elástica.",
+        "Tapa y deja leudar 1 a 2 horas en un lugar tibio, hasta que doble su tamaño.",
+        "Pon en un molde engrasado y hornea a 180 °C por 35 a 40 minutos. Enfría antes de desmoldar."
+      ]
+    },
+    "en": {
+      "title": "Homemade vegan panettone",
+      "shortDescription": "Panettone with no egg, butter or cow's milk, with raisins, candied fruit and lemon zest.",
+      "ingredients": [
+        "250 g wheat flour",
+        "100 g sugar",
+        "120 ml warm plant milk (soy, oat or almond)",
+        "60 ml vegetable oil",
+        "9 g dried yeast",
+        "40 g raisins",
+        "40 g candied fruit (check that it has no carmine, an insect dye)",
+        "30 g chopped nuts (optional)",
+        "1 teaspoon vanilla",
+        "Zest of 1 lemon",
+        "A pinch of salt"
+      ],
+      "steps": [
+        "Mix the yeast with the warm (not hot) milk and 1 tablespoon sugar. Wait 10 minutes.",
+        "Separately, mix the flour, the rest of the sugar and the salt.",
+        "Add oil, vanilla and zest to the yeast, then the dry ingredients, until you have a dough.",
+        "Work in the raisins, fruit and nuts. Knead for 5 to 7 minutes, until stretchy.",
+        "Cover and let rise 1 to 2 hours in a warm place, until doubled.",
+        "Put into a greased mould and bake at 180 °C for 35 to 40 minutes. Cool before unmoulding."
+      ]
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "servings": 8,
+      "officialUrl": "https://www.youtube.com/watch?v=w6NBkTbmLws",
+      "sources": [
+        "https://www.youtube.com/watch?v=w6NBkTbmLws",
+        "https://supperinthesuburbs.com/2025/12/14/vegan-panettone/",
+        "https://andina.pe/agencia/noticia-rey-de-navidad-peru-paneton-se-reinventa-formulas-maiz-morado-o-quinua-1104527.aspx"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Permite compartir el panetón de Navidad sin huevo, mantequilla ni leche, que dependen de explotar gallinas y vacas.",
+      "videoChannel": "Oswald's Vegan Kitchen",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/w6NBkTbmLws/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=w6NBkTbmLws"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "chana-masala-vegana",
+    "preparationMinutes": 30,
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chana_masala_%285727362126%29.jpg/960px-Chana_masala_%285727362126%29.jpg",
+        "description": "Sartén con chana masala, garbanzos en salsa especiada, junto a arroz blanco"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=16QquJmCORw",
+    "es": {
+      "title": "Chana masala (India)",
+      "shortDescription": "Curry de garbanzos sin ghee, yogur ni crema de leche: tomate, especias y leche de coco.",
+      "ingredients": [
+        "250 g de garbanzos cocidos",
+        "1 cebolla en cubos",
+        "3 dientes de ajo y un trozo pequeño de jengibre",
+        "360 ml de puré de tomate",
+        "3 cucharadas de aceite",
+        "1 cucharadita de semillas de culantro, 2 vainas de cardamomo y 2 hojas de laurel",
+        "2 cucharaditas de paprika y 1/2 de ají en polvo",
+        "1/2 cucharadita de canela y 1/4 de cúrcuma",
+        "2 cucharaditas de garam masala",
+        "80 ml de leche de coco",
+        "Sal y culantro fresco"
+      ],
+      "steps": [
+        "Pica fino el ajo y el jengibre.",
+        "Calienta el aceite y tuesta 1 minuto el culantro, el cardamomo y el laurel.",
+        "Agrega cebolla y sal y sofríe 3 a 4 minutos. Suma ajo y jengibre 1 minuto.",
+        "A fuego bajo incorpora ají, paprika, canela y cúrcuma, y luego el tomate y el garam masala.",
+        "Añade los garbanzos y la leche de coco y cocina 4 a 5 minutos.",
+        "Retira el laurel y el cardamomo y sirve con culantro y arroz."
+      ]
+    },
+    "en": {
+      "title": "Chana masala (India)",
+      "shortDescription": "Chickpea curry with no ghee, yoghurt or dairy cream: tomato, spices and coconut milk.",
+      "ingredients": [
+        "250 g cooked chickpeas",
+        "1 onion, diced",
+        "3 garlic cloves and a small piece of ginger",
+        "360 ml tomato purée",
+        "3 tablespoons oil",
+        "1 teaspoon coriander seeds, 2 cardamom pods and 2 bay leaves",
+        "2 teaspoons paprika and 1/2 teaspoon chili powder",
+        "1/2 teaspoon cinnamon and 1/4 teaspoon turmeric",
+        "2 teaspoons garam masala",
+        "80 ml coconut milk",
+        "Salt and fresh coriander"
+      ],
+      "steps": [
+        "Finely chop the garlic and ginger.",
+        "Heat the oil and toast the coriander seeds, cardamom and bay leaves for 1 minute.",
+        "Add onion and salt and fry 3 to 4 minutes. Add garlic and ginger for 1 minute.",
+        "On low heat stir in chili, paprika, cinnamon and turmeric, then the tomato and garam masala.",
+        "Add the chickpeas and coconut milk and cook for 4 to 5 minutes.",
+        "Remove bay leaves and cardamom and serve with coriander and rice."
+      ]
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "servings": 2,
+      "officialUrl": "https://www.youtube.com/watch?v=16QquJmCORw",
+      "sources": [
+        "https://www.youtube.com/watch?v=16QquJmCORw",
+        "https://www.indianhealthyrecipes.com/chana-masala/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Curry de garbanzos sin ghee, yogur ni crema de leche, ingredientes que dependen de la explotación de animales.",
+      "videoChannel": "Yeung Man Cooking",
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chana_masala_%285727362126%29.jpg/960px-Chana_masala_%285727362126%29.jpg",
+          "license": "CC BY 2.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "falafel-casero",
+    "preparationMinutes": 540,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/aQD0ndQGpG0/hqdefault.jpg",
+        "description": "Falafel dorado con salsa de ajonjolí y hierbas en un plato blanco"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=aQD0ndQGpG0",
+    "es": {
+      "title": "Falafel (Medio Oriente)",
+      "shortDescription": "Falafel sin carne ni huevo, hecho con garbanzos remojados, hierbas y especias. El tiempo incluye el remojo.",
+      "ingredients": [
+        "200 g de garbanzos secos (no de lata)",
+        "80 g de cebolla picada",
+        "1 taza de perejil y 1 taza de culantro",
+        "1 ají verde pequeño",
+        "3 dientes de ajo",
+        "1 cucharadita de comino y 1 de sal",
+        "1/2 cucharadita de cardamomo y 1/4 de pimienta",
+        "2 cucharadas de harina de garbanzo",
+        "1/2 cucharadita de bicarbonato",
+        "Aceite para freír",
+        "Salsa de tahini para servir"
+      ],
+      "steps": [
+        "Remoja los garbanzos 8 a 12 horas en bastante agua. Escúrrelos y enjuaga.",
+        "Procesa garbanzos, cebolla, hierbas, ají, ajo y especias hasta que parezca arena gruesa.",
+        "Mezcla con la harina y el bicarbonato y refrigera 30 a 60 minutos.",
+        "Forma unas 18 bolitas.",
+        "Fríe a 175 °C por tandas, 3 a 5 minutos, hasta dorar. Abre uno: el centro debe estar cocido. Cuidado con el aceite.",
+        "Escurre en papel y sirve caliente con tahini."
+      ]
+    },
+    "en": {
+      "title": "Falafel (Middle East)",
+      "shortDescription": "Falafel with no meat or egg, made from soaked chickpeas, herbs and spices. The time includes soaking.",
+      "ingredients": [
+        "200 g dried chickpeas (not canned)",
+        "80 g chopped onion",
+        "1 cup parsley and 1 cup coriander",
+        "1 small green chili",
+        "3 garlic cloves",
+        "1 teaspoon cumin and 1 teaspoon salt",
+        "1/2 teaspoon cardamom and 1/4 teaspoon black pepper",
+        "2 tablespoons chickpea flour",
+        "1/2 teaspoon baking soda",
+        "Oil for frying",
+        "Tahini sauce, to serve"
+      ],
+      "steps": [
+        "Soak the chickpeas for 8 to 12 hours in plenty of water. Drain and rinse.",
+        "Pulse chickpeas, onion, herbs, chili, garlic and spices until it looks like coarse sand.",
+        "Mix in the flour and baking soda and chill for 30 to 60 minutes.",
+        "Shape about 18 balls.",
+        "Fry in batches at 175 °C for 3 to 5 minutes, until golden. Open one: the centre must be cooked. Take care with hot oil.",
+        "Drain on paper and serve hot with tahini."
+      ]
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "servings": 4,
+      "officialUrl": "https://downshiftology.com/recipes/falafel/",
+      "sources": [
+        "https://downshiftology.com/recipes/falafel/",
+        "https://www.youtube.com/watch?v=aQD0ndQGpG0"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Bocado de garbanzos que reemplaza a las albóndigas de carne y no necesita huevo para unirse.",
+      "videoChannel": "Downshiftology",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/aQD0ndQGpG0/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=aQD0ndQGpG0"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "recipes",
+    "slug": "pad-thai-vegano",
+    "preparationMinutes": 50,
+    "images": [
+      {
+        "url": "https://i.ytimg.com/vi/1CNavd3G_Qs/hqdefault.jpg",
+        "description": "Pad thai sin ingredientes animales, con tofu, brócoli y limón"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=1CNavd3G_Qs",
+    "es": {
+      "title": "Pad thai vegano (Tailandia)",
+      "shortDescription": "Pad thai sin salsa de pescado, camarones ni huevo: fideos de arroz con tofu, verduras y salsa de tamarindo.",
+      "ingredients": [
+        "225 g de tofu extra firme",
+        "150 g de fideos de arroz (sin huevo)",
+        "1 taza de brócoli",
+        "1/2 taza de zanahoria",
+        "1 chalota",
+        "1/2 taza de cebollín chino",
+        "2 cucharadas de azúcar de caña",
+        "2 cucharadas de pasta de tamarindo",
+        "2 cucharadas de jugo de limón",
+        "3 cucharadas de salsa de soya",
+        "240 ml de agua",
+        "1 puñado de frijol chino germinado",
+        "2 cucharadas de maní, aceite y limón para servir"
+      ],
+      "steps": [
+        "Seca el tofu, córtalo en tiras y hornéalo 25 minutos a 190 °C.",
+        "Remoja los fideos 15 minutos en agua a temperatura ambiente.",
+        "Saltea la chalota 2 minutos, suma brócoli y zanahoria 2 minutos y el tofu 1 minuto. Reserva.",
+        "Disuelve en la sartén azúcar, tamarindo, limón, soya y agua.",
+        "Agrega cebollín, verduras y fideos y cocina 3 a 5 minutos.",
+        "Suma los germinados y cocínalos 1 a 2 minutos. Sirve con maní y limón."
+      ]
+    },
+    "en": {
+      "title": "Vegan pad thai (Thailand)",
+      "shortDescription": "Pad thai with no fish sauce, shrimp or egg: rice noodles with tofu, vegetables and tamarind sauce.",
+      "ingredients": [
+        "225 g extra-firm tofu",
+        "150 g rice noodles (egg-free)",
+        "1 cup broccoli",
+        "1/2 cup carrot",
+        "1 shallot",
+        "1/2 cup Chinese chives",
+        "2 tablespoons cane sugar",
+        "2 tablespoons tamarind paste",
+        "2 tablespoons lime juice",
+        "3 tablespoons soy sauce",
+        "240 ml water",
+        "1 handful bean sprouts",
+        "2 tablespoons peanuts, oil and lime to serve"
+      ],
+      "steps": [
+        "Dry the tofu, cut into strips and bake for 25 minutes at 190 °C.",
+        "Soak the noodles for 15 minutes in room-temperature water.",
+        "Fry the shallot 2 minutes, add broccoli and carrot 2 minutes and tofu 1 minute. Set aside.",
+        "Dissolve the sugar, tamarind, lime, soy sauce and water in the pan.",
+        "Add chives, vegetables and noodles and cook for 3 to 5 minutes.",
+        "Add the sprouts and cook them 1 to 2 minutes. Serve with peanuts and lime."
+      ]
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "servings": 2,
+      "officialUrl": "https://www.youtube.com/watch?v=1CNavd3G_Qs",
+      "sources": [
+        "https://www.youtube.com/watch?v=1CNavd3G_Qs"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Deja fuera la salsa de pescado, los camarones y el huevo del pad thai, para no usar animales.",
+      "videoChannel": "Yeung Man Cooking",
+      "imageCredits": [
+        {
+          "url": "https://i.ytimg.com/vi/1CNavd3G_Qs/hqdefault.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.youtube.com/watch?v=1CNavd3G_Qs"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "nutrition",
+    "slug": "alimentacion-vegana-es-adecuada",
+    "sourceLinks": [
+      "https://pubmed.ncbi.nlm.nih.gov/39923894/",
+      "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+      "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+      "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/update-of-the-dge-position-on-vegan-diet/"
+    ],
+    "pdfUrls": [],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Vegetable_stall_at_Feria_Dominicial_in_Juliaca%2C_Puno%2C_Per%C3%BA.jpg/960px-Vegetable_stall_at_Feria_Dominicial_in_Juliaca%2C_Puno%2C_Per%C3%BA.jpg",
+        "description": "Puesto de verduras en una feria de Juliaca, Puno"
+      }
+    ],
+    "es": {
+      "title": "¿Una alimentación vegana cubre lo que necesitas?",
+      "shortDescription": "Para adultos sin embarazo ni lactancia, la Academy (EE. UU., 2025) dice que puede ser adecuada si se planifica bien. Necesitas B12; cuida también el selenio. El veganismo nace de la ética hacia los animales, no de la salud. Consulta a un nutricionista."
+    },
+    "en": {
+      "title": "Can a vegan diet give you what you need?",
+      "shortDescription": "For adults who are not pregnant or breastfeeding, the US Academy (2025) says it can be adequate if well planned. You need B12; watch selenium too. Veganism comes from ethics towards animals, not from health. See a dietitian."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://pubmed.ncbi.nlm.nih.gov/39923894/",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/39923894/",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+        "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/update-of-the-dge-position-on-vegan-diet/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Ayuda a vivir de acuerdo con la ética vegana cuidando la nutrición; la salud no es la razón del veganismo.",
+      "claims": [
+        {
+          "claim": "Academy of Nutrition and Dietetics: appropriately planned vegan patterns can be nutritionally adequate; nonpregnant, nonlactating adults; approved January 2025; an erratum (2025) was not read",
+          "value": "no number (position statement)",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/39923894/"
+        },
+        {
+          "claim": "NHS: a varied, balanced vegan diet with fortified foods and supplements can give the nutrients you need; UK general population",
+          "value": "no number (position statement)",
+          "source": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+        },
+        {
+          "claim": "DGE 2024: can be health-promoting with B12 and planning in the general population; no clear recommendation for or against in vulnerable groups; Germany",
+          "value": "no number (position statement)",
+          "source": "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/update-of-the-dge-position-on-vegan-diet/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Vegetable_stall_at_Feria_Dominicial_in_Juliaca%2C_Puno%2C_Per%C3%BA.jpg/960px-Vegetable_stall_at_Feria_Dominicial_in_Juliaca%2C_Puno%2C_Per%C3%BA.jpg",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Vegetable_stall_at_Feria_Dominicial_in_Juliaca,_Puno,_Per%C3%BA.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "nutrition",
+    "slug": "vitamina-b12-vegana",
+    "sourceLinks": [
+      "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/",
+      "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+      "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+    ],
+    "pdfUrls": [
+      "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/B_vitamin_supplement_tablets.jpg/960px-B_vitamin_supplement_tablets.jpg",
+        "description": "Frasco abierto con tabletas de complejo B"
+      }
+    ],
+    "es": {
+      "title": "Vitamina B12: suplemento o alimento fortificado, siempre",
+      "shortDescription": "Los alimentos vegetales no son una fuente fiable de B12. La BDA indica suplemento de al menos 10 µg al día o 2000 µg por semana, o alimentos fortificados dos veces al día que sumen 3 µg (adultos). Revisa la etiqueta y habla con un profesional."
+    },
+    "en": {
+      "title": "Vitamin B12: a supplement or fortified food, always",
+      "shortDescription": "Plant foods are not a reliable source of B12. The British Dietetic Association gives: a supplement of at least 10 µg daily or 2000 µg weekly, or fortified foods twice a day adding up to 3 µg (adults). Check labels and ask a professional."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+      "sources": [
+        "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/",
+        "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Permite no usar alimentos de origen animal sin arriesgar una deficiencia de B12.",
+      "claims": [
+        {
+          "claim": "Only reliable vegan sources are fortified foods and supplements; vegans",
+          "value": "no number (qualitative statement)",
+          "source": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html"
+        },
+        {
+          "claim": "Daily supplement dose, vegan adults (BDA, citing The Vegan Society)",
+          "value": "at least 10 µg/day",
+          "source": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html"
+        },
+        {
+          "claim": "Weekly supplement dose, vegan adults (alternative to daily)",
+          "value": "at least 2000 µg/week",
+          "source": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html"
+        },
+        {
+          "claim": "Intake from fortified foods eaten at least twice a day, vegan adults",
+          "value": "3 µg/day",
+          "source": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html"
+        },
+        {
+          "claim": "Reference intake, NHS, adults 19 to 64, UK",
+          "value": "1.5 µg/day",
+          "source": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/"
+        },
+        {
+          "claim": "Adequate Intake, EFSA, adults, EU",
+          "value": "4 µg/day",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        },
+        {
+          "claim": "Adequate Intake, EFSA, pregnancy, EU",
+          "value": "4.5 µg/day",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/B_vitamin_supplement_tablets.jpg/960px-B_vitamin_supplement_tablets.jpg",
+          "license": "CC BY-SA 3.0",
+          "page": "https://commons.wikimedia.org/wiki/File:B_vitamin_supplement_tablets.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "nutrition",
+    "slug": "hierro-en-alimentacion-vegana",
+    "sourceLinks": [
+      "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/",
+      "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+    ],
+    "pdfUrls": [
+      "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+      "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Liat_Portal_for_Foodie_Disorder_-_Cooked_Lentils_with_Caramelized_Onions.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Cooked_Lentils_with_Caramelized_Onions.jpg",
+        "description": "Bol de lentejas cocidas con cebolla caramelizada"
+      }
+    ],
+    "es": {
+      "title": "Hierro: legumbres, granos andinos y vitamina C",
+      "shortDescription": "El hierro vegetal se absorbe menos que el de la carne. Come legumbres, frutos secos y hojas verdes junto con vitamina C, y evita té o café con las comidas. La referencia cambia según el país y el sexo. No tomes suplementos de hierro sin consultar."
+    },
+    "en": {
+      "title": "Iron: pulses, Andean grains and vitamin C",
+      "shortDescription": "Iron from plants is absorbed less well than iron from meat. Eat pulses, nuts and green leaves with vitamin C foods, and avoid tea or coffee with meals. Reference values differ by country and sex. Do not take iron supplements without advice."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/",
+      "sources": [
+        "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+        "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Ayuda a cubrir el hierro sin carne ni otros productos de animales.",
+      "claims": [
+        {
+          "claim": "Reference intake, NHS, men 19+ and women 50+, UK",
+          "value": "8.7 mg/day",
+          "source": "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/"
+        },
+        {
+          "claim": "Reference intake, NHS, women 19 to 49, UK",
+          "value": "14.8 mg/day",
+          "source": "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/"
+        },
+        {
+          "claim": "Population Reference Intake, EFSA, men and postmenopausal women, EU",
+          "value": "11 mg/day",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        },
+        {
+          "claim": "Population Reference Intake, EFSA, premenopausal women, EU",
+          "value": "16 mg/day",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        },
+        {
+          "claim": "Iron in raw kiwicha grain, Peru food table (A1)",
+          "value": "7.32 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Iron in raw quinoa, Peru food table (A54)",
+          "value": "7.50 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Iron in cooked quinoa, Peru food table (A53)",
+          "value": "1.60 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Liat_Portal_for_Foodie_Disorder_-_Cooked_Lentils_with_Caramelized_Onions.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Cooked_Lentils_with_Caramelized_Onions.jpg",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Cooked_Lentils_with_Caramelized_Onions.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "nutrition",
+    "slug": "calcio-sin-lacteos",
+    "sourceLinks": [
+      "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+      "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+    ],
+    "pdfUrls": [
+      "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+      "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Japanese_SilkyTofu_%28Kinugoshi_Tofu%29.JPG/960px-Japanese_SilkyTofu_%28Kinugoshi_Tofu%29.JPG",
+        "description": "Bloque de tofu suave en un plato azul"
+      }
+    ],
+    "es": {
+      "title": "Calcio sin lácteos",
+      "shortDescription": "Fuentes: bebidas vegetales fortificadas, tofu cuajado con calcio, ajonjolí, legumbres, brócoli, col y frutas secas. La espinaca tiene calcio que el cuerpo no aprovecha bien. Lee la etiqueta: no toda bebida ni todo tofu lleva calcio."
+    },
+    "en": {
+      "title": "Calcium without dairy",
+      "shortDescription": "Sources: fortified plant drinks, calcium-set tofu, sesame, pulses, broccoli, cabbage and dried fruit. The calcium in spinach is not well used by the body. Read the label: not every plant drink or tofu has calcium."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+      "sources": [
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+        "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Muestra cómo obtener calcio sin leche de vaca, cuya producción explota animales.",
+      "claims": [
+        {
+          "claim": "Reference intake, NHS, adults 19+, UK",
+          "value": "700 mg/day",
+          "source": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+        },
+        {
+          "claim": "Population Reference Intake, EFSA, adults 18 to 24, EU",
+          "value": "1000 mg/day",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        },
+        {
+          "claim": "Population Reference Intake, EFSA, adults 25+, EU",
+          "value": "950 mg/day",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        },
+        {
+          "claim": "Calcium in raw kiwicha grain, Peru food table (A1)",
+          "value": "236 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Japanese_SilkyTofu_%28Kinugoshi_Tofu%29.JPG/960px-Japanese_SilkyTofu_%28Kinugoshi_Tofu%29.JPG",
+          "license": "CC BY-SA 3.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_(Kinugoshi_Tofu).JPG"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "nutrition",
+    "slug": "yodo-y-sal-yodada",
+    "sourceLinks": [
+      "https://www.bda.uk.com/resource/iodine.html",
+      "https://www.nhs.uk/conditions/vitamins-and-minerals/iodine/",
+      "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+    ],
+    "pdfUrls": [
+      "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+      "https://repositorio.ins.gob.pe/bitstreams/786c093e-8e98-4c29-b3ba-fc42a53ff395/download"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Salt_shaker_on_white_background.jpg/960px-Salt_shaker_on_white_background.jpg",
+        "description": "Salero con sal blanca; para el yodo, la etiqueta de tu sal debe decir yodada"
+      }
+    ],
+    "es": {
+      "title": "Yodo: sal yodada y cuidado con las algas",
+      "shortDescription": "Sin lácteos ni pescado puede faltarte yodo. Si usas sal, que sea yodada, pero no comas más ni dependas de ella: busca alimentos fortificados o un suplemento (máximo 150 µg al día). En embarazo y lactancia se necesitan 200 µg. No uses kelp. Con problemas de tiroides, consulta."
+    },
+    "en": {
+      "title": "Iodine: iodised salt and care with seaweed",
+      "shortDescription": "Without dairy or fish you may lack iodine. If you use salt, choose iodised, but do not eat more or rely on it: use fortified foods or a supplement (150 µg a day at most). Pregnancy and breastfeeding need 200 µg. Do not use kelp. With thyroid problems, ask a doctor."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.bda.uk.com/resource/iodine.html",
+      "sources": [
+        "https://www.bda.uk.com/resource/iodine.html",
+        "https://www.nhs.uk/conditions/vitamins-and-minerals/iodine/",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+        "https://repositorio.ins.gob.pe/bitstreams/786c093e-8e98-4c29-b3ba-fc42a53ff395/download"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Cubre un nutriente que muchas personas obtienen de lácteos y pescado, sin usar animales.",
+      "claims": [
+        {
+          "claim": "Reference intake, NHS, adults, UK",
+          "value": "140 µg/day",
+          "source": "https://www.nhs.uk/conditions/vitamins-and-minerals/iodine/"
+        },
+        {
+          "claim": "Adequate Intake, EFSA, adults, EU",
+          "value": "150 µg/day",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        },
+        {
+          "claim": "Rough upper guide, adults (BDA)",
+          "value": "600 µg/day",
+          "source": "https://www.bda.uk.com/resource/iodine.html"
+        },
+        {
+          "claim": "Brown seaweed or kelp, general and pregnant population (BDA); kelp supplements should not be used",
+          "value": "no more than 1 time per week",
+          "source": "https://www.bda.uk.com/resource/iodine.html"
+        },
+        {
+          "claim": "Iodine requirement for household salt, Peru (INS bulletin 2012)",
+          "value": "30 to 40 mg/kg",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/786c093e-8e98-4c29-b3ba-fc42a53ff395/download"
+        },
+        {
+          "claim": "Controlled salt tonnage not meeting the required iodine level, Peru, 2010",
+          "value": "41.3%",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/786c093e-8e98-4c29-b3ba-fc42a53ff395/download"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Salt_shaker_on_white_background.jpg/960px-Salt_shaker_on_white_background.jpg",
+          "license": "CC BY 2.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Salt_shaker_on_white_background.jpg"
+        }
+      ],
+      "unverified": [
+        "La norma peruana y los datos de sal son de un boletin INS de 2012; no se encontro un dato mas reciente"
+      ]
+    }
+  },
+  {
+    "category": "nutrition",
+    "slug": "omega-3-vegano",
+    "sourceLinks": [
+      "https://www.bda.uk.com/resource/omega-3.html",
+      "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+      "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8542186/"
+    ],
+    "pdfUrls": [
+      "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flax_seeds_%281%29.jpg/960px-Flax_seeds_%281%29.jpg",
+        "description": "Semillas de linaza vistas de cerca"
+      }
+    ],
+    "es": {
+      "title": "Omega-3: ALA de semillas, EPA y DHA de microalgas",
+      "shortDescription": "La linaza molida, la chía, la nuez y el aceite de sacha inchi dan ALA. El cuerpo convierte solo una pequeña parte en EPA y DHA. Hay suplementos de microalgas sin pescado. El sacha inchi no aporta EPA ni DHA directos. Consulta antes de suplementar."
+    },
+    "en": {
+      "title": "Omega-3: ALA from seeds, EPA and DHA from microalgae",
+      "shortDescription": "Ground flaxseed, chia, walnuts and sacha inchi oil give ALA. The body turns only a small part into EPA and DHA. Fish-free microalgae supplements exist. Sacha inchi gives no direct EPA or DHA. Ask a professional before supplementing."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.bda.uk.com/resource/omega-3.html",
+      "sources": [
+        "https://www.bda.uk.com/resource/omega-3.html",
+        "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8542186/",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Permite obtener omega-3 sin pescar peces ni usar aceite de pescado.",
+      "claims": [
+        {
+          "claim": "ALA converts to EPA and DHA slowly and in small amounts; algae-only supplements suit vegans (BDA)",
+          "value": "no number (qualitative statement)",
+          "source": "https://www.bda.uk.com/resource/omega-3.html"
+        },
+        {
+          "claim": "Adequate Intake of ALA, EFSA, adults, EU",
+          "value": "0.5% of energy",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        },
+        {
+          "claim": "Adequate Intake of EPA plus DHA, EFSA, adults, EU",
+          "value": "250 mg/day",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        },
+        {
+          "claim": "Lipid content of sacha inchi seed",
+          "value": "35 to 60%",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8542186/"
+        },
+        {
+          "claim": "ALA share of sacha inchi fatty acids",
+          "value": "47 to 51%",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8542186/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flax_seeds_%281%29.jpg/960px-Flax_seeds_%281%29.jpg",
+          "license": "CC0",
+          "page": "https://commons.wikimedia.org/wiki/File:Flax_seeds_(1).jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "nutrition",
+    "slug": "vitamina-d-vegana",
+    "sourceLinks": [
+      "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/",
+      "https://www.bda.uk.com/resource/vitamin-d.html",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561050/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10094203/",
+      "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+    ],
+    "pdfUrls": [
+      "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Sun_rising_over_a_blanket_of_clouds%2C_Nandi_Hills%2C_Karnataka_%28edit%29.jpg/960px-Sun_rising_over_a_blanket_of_clouds%2C_Nandi_Hills%2C_Karnataka_%28edit%29.jpg",
+        "description": "Sol saliendo sobre un mar de nubes"
+      }
+    ],
+    "es": {
+      "title": "Vitamina D: revisa de dónde viene",
+      "shortDescription": "Se forma en la piel con el sol y está en algunos alimentos fortificados y suplementos. Mucha vitamina D3 sale de la lanolina de la lana de oveja: elige D2 o D3 de liquen que diga apta para veganos. Nunca más de 100 µg al día (adultos); menos en niños."
+    },
+    "en": {
+      "title": "Vitamin D: check where it comes from",
+      "shortDescription": "Your skin makes it in sunlight, and it is in some fortified foods and supplements. Much vitamin D3 comes from lanolin in sheep wool: choose D2, or lichen D3 labelled vegan. Never over 100 µg a day (adults); less for children."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/",
+      "sources": [
+        "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/",
+        "https://www.bda.uk.com/resource/vitamin-d.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561050/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10094203/",
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Evita la vitamina D3 obtenida de la lana de ovejas, un producto de la explotación animal.",
+      "claims": [
+        {
+          "claim": "Vitamin D3 manufacture involves lanolin from sheep wool",
+          "value": "no number (qualitative statement)",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561050/"
+        },
+        {
+          "claim": "Vitamin D3 can also come from a botanical source, the lichen Cladonia rangiferina",
+          "value": "no number (qualitative statement)",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10094203/"
+        },
+        {
+          "claim": "Vitamin D2 is a plant-based alternative suitable for vegans (BDA)",
+          "value": "no number (qualitative statement)",
+          "source": "https://www.bda.uk.com/resource/vitamin-d.html"
+        },
+        {
+          "claim": "Reference intake, NHS, adults and children over 1, UK",
+          "value": "10 µg/day",
+          "source": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+        },
+        {
+          "claim": "Upper limit, NHS, adults and ages 11 to 17, UK",
+          "value": "100 µg/day",
+          "source": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+        },
+        {
+          "claim": "Adequate Intake, EFSA, adults, assuming minimal skin synthesis, EU",
+          "value": "15 µg/day",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Sun_rising_over_a_blanket_of_clouds%2C_Nandi_Hills%2C_Karnataka_%28edit%29.jpg/960px-Sun_rising_over_a_blanket_of_clouds%2C_Nandi_Hills%2C_Karnataka_%28edit%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Sun_rising_over_a_blanket_of_clouds,_Nandi_Hills,_Karnataka_(edit).jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "nutrition",
+    "slug": "proteina-vegana",
+    "sourceLinks": [
+      "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+      "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html"
+    ],
+    "pdfUrls": [
+      "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+      "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mixture_of_beans_%28small_red%2C_cannellini%2C_pinto%2C_roman%2C_red_kidney%2C_black%29%2C_peas_%28blackeye%2C_yellow_split%29%2C_and_pardina_lentils_13.jpg/960px-Mixture_of_beans_%28small_red%2C_cannellini%2C_pinto%2C_roman%2C_red_kidney%2C_black%29%2C_peas_%28blackeye%2C_yellow_split%29%2C_and_pardina_lentils_13.jpg",
+        "description": "Mezcla de frejoles, arvejas y lentejas secas"
+      }
+    ],
+    "es": {
+      "title": "Proteína sin animales",
+      "shortDescription": "Legumbres (lentejas, frejoles, garbanzos, tarwi desamargado, soya), cereales, frutos secos y semillas aportan proteína. La referencia europea para adultos es 0.83 g por kilo de peso al día. Si haces deporte intenso o tienes una enfermedad, consulta."
+    },
+    "en": {
+      "title": "Protein without animals",
+      "shortDescription": "Pulses (lentils, beans, chickpeas, debittered tarwi, soya), grains, nuts and seeds give protein. The European reference for adults is 0.83 g per kg of body weight a day. If you train hard or have an illness, ask a professional."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+      "sources": [
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+        "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+        "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Explica que la proteína no exige carne, huevo ni leche.",
+      "claims": [
+        {
+          "claim": "Population Reference Intake of protein, healthy adults, EU",
+          "value": "0.83 g per kg body weight per day",
+          "source": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+        },
+        {
+          "claim": "Protein in cooked tarwi with skin, Peru food table (T37)",
+          "value": "11.6 g per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mixture_of_beans_%28small_red%2C_cannellini%2C_pinto%2C_roman%2C_red_kidney%2C_black%29%2C_peas_%28blackeye%2C_yellow_split%29%2C_and_pardina_lentils_13.jpg/960px-Mixture_of_beans_%28small_red%2C_cannellini%2C_pinto%2C_roman%2C_red_kidney%2C_black%29%2C_peas_%28blackeye%2C_yellow_split%29%2C_and_pardina_lentils_13.jpg",
+          "license": "CC0",
+          "page": "https://commons.wikimedia.org/wiki/File:Mixture_of_beans_(small_red,_cannellini,_pinto,_roman,_red_kidney,_black),_peas_(blackeye,_yellow_split),_and_pardina_lentils_13.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "nutrition",
+    "slug": "embarazo-lactancia-y-ninez-veganos",
+    "sourceLinks": [
+      "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+      "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/update-of-the-dge-position-on-vegan-diet/",
+      "https://pubmed.ncbi.nlm.nih.gov/39923894/",
+      "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+      "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/"
+    ],
+    "pdfUrls": [],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Prenatal_vitamin_tablets.jpg/960px-Prenatal_vitamin_tablets.jpg",
+        "description": "Frasco abierto de vitaminas prenatales; revisa que sean aptas para veganos"
+      }
+    ],
+    "es": {
+      "title": "Embarazo, lactancia y niñez: busca un profesional",
+      "shortDescription": "La B12 de suplemento o alimento fortificado es esencial. Antes del año: leche materna o fórmula infantil; las bebidas vegetales no la reemplazan. La BDA dice que, bien planificada, sirve en toda etapa; la DGE no la recomienda ni la desaconseja. Ve a un nutricionista y al médico."
+    },
+    "en": {
+      "title": "Pregnancy, breastfeeding and childhood: see a professional",
+      "shortDescription": "B12 from a supplement or fortified food is essential. Under 1 year: breast milk or infant formula; plant drinks do not replace it. The BDA says a well-planned diet works at every stage; the German DGE neither recommends it nor advises against it. See a dietitian and a doctor."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/update-of-the-dge-position-on-vegan-diet/",
+      "sources": [
+        "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/",
+        "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/update-of-the-dge-position-on-vegan-diet/",
+        "https://pubmed.ncbi.nlm.nih.gov/39923894/",
+        "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html",
+        "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Permite decidir con apoyo profesional cómo vivir el veganismo en etapas sensibles.",
+      "claims": [
+        {
+          "claim": "NHS: vegans who are pregnant or breastfeeding need enough vitamins and minerals; children need a wide variety of foods; UK",
+          "value": "no number (qualitative statement)",
+          "source": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+        },
+        {
+          "claim": "Age under which the NHS Eatwell Guide is not suitable, UK",
+          "value": "2 years",
+          "source": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+        },
+        {
+          "claim": "DGE: no clear recommendation for or against; counselling strongly recommended; vulnerable groups, Germany",
+          "value": "no number (position statement)",
+          "source": "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/update-of-the-dge-position-on-vegan-diet/"
+        },
+        {
+          "claim": "Academy 2025 position covers only nonpregnant, nonlactating adults",
+          "value": "no number (position statement)",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/39923894/"
+        },
+        {
+          "claim": "Vitamin B12 has no reliable plant source; use fortified foods or supplements; vegans (BDA)",
+          "value": "no number (qualitative statement)",
+          "source": "https://www.bda.uk.com/resource/vegetarian-vegan-plant-based-diet.html"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Prenatal_vitamin_tablets.jpg/960px-Prenatal_vitamin_tablets.jpg",
+          "license": "CC BY-SA 3.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Prenatal_vitamin_tablets.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "nutrition",
+    "slug": "alimentos-peruanos-tarwi-quinua-kiwicha-sacha-inchi",
+    "sourceLinks": [
+      "https://www.alanrevista.org/download/article/3396",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8542186/"
+    ],
+    "pdfUrls": [
+      "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+    ],
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Calca_Peru-_Quinoa_seller_at_mercado.jpg/960px-Calca_Peru-_Quinoa_seller_at_mercado.jpg",
+        "description": "Vendedora de quinua en un mercado de Calca, Cusco"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Lupinus_mutabilis_seeds.jpg",
+        "description": "Tres semillas de tarwi o chocho"
+      }
+    ],
+    "es": {
+      "title": "Tarwi, quinua, kiwicha y sacha inchi",
+      "shortDescription": "Por 100 g (tablas del INS 2023): proteína en tarwi cocido 11.6 g; quinua cocida 2.8 g y cruda 13.6 g; kiwicha cruda 12.8 g; sacha inchi tostado 25.6 g. El tarwi debe estar desamargado: sin ese paso sus alcaloides son tóxicos."
+    },
+    "en": {
+      "title": "Tarwi, quinoa, kiwicha and sacha inchi",
+      "shortDescription": "Per 100 g (Peru INS tables 2023): protein in cooked tarwi 11.6 g; quinoa cooked 2.8 g and raw 13.6 g; raw kiwicha 12.8 g; toasted sacha inchi 25.6 g. Tarwi must be debittered first: without that step its alkaloids are toxic."
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "officialUrl": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download",
+      "sources": [
+        "https://www.alanrevista.org/download/article/3396",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8542186/",
+        "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Destaca alimentos peruanos que ayudan a comer sin productos de animales.",
+      "claims": [
+        {
+          "claim": "Energy, cooked tarwi with skin (T37), Peru food table",
+          "value": "140 kcal per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Protein, cooked tarwi with skin (T37), Peru food table",
+          "value": "11.6 g per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Calcium, cooked tarwi with skin (T37), Peru food table",
+          "value": "30 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Iron, cooked tarwi with skin (T37), Peru food table",
+          "value": "1.40 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Protein, tarwi flour (T38), Peru food table",
+          "value": "49.6 g per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Protein, raw quinoa (A54), Peru food table",
+          "value": "13.6 g per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Protein, cooked quinoa (A53), Peru food table",
+          "value": "2.8 g per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Calcium, raw quinoa (A54), Peru food table",
+          "value": "56 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Iron, raw quinoa (A54), Peru food table",
+          "value": "7.50 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Protein, raw kiwicha (A1), Peru food table",
+          "value": "12.8 g per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Calcium, raw kiwicha (A1), Peru food table",
+          "value": "236 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Iron, raw kiwicha (A1), Peru food table",
+          "value": "7.32 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Protein, toasted sacha inchi (D38), Peru food table",
+          "value": "25.6 g per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Fat, toasted sacha inchi (D38), Peru food table",
+          "value": "54.4 g per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Calcium, toasted sacha inchi (D38), Peru food table",
+          "value": "267 mg per 100 g",
+          "source": "https://repositorio.ins.gob.pe/bitstreams/6cc030c5-daf4-4f19-9357-6910343796d9/download"
+        },
+        {
+          "claim": "Tarwi seed must be debittered to remove toxic alkaloids (study, 1980)",
+          "value": "no number (qualitative statement)",
+          "source": "https://www.alanrevista.org/download/article/3396"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Calca_Peru-_Quinoa_seller_at_mercado.jpg/960px-Calca_Peru-_Quinoa_seller_at_mercado.jpg",
+          "license": "CC BY 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Calca_Peru-_Quinoa_seller_at_mercado.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Lupinus_mutabilis_seeds.jpg",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File:Lupinus_mutabilis_seeds.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  }
+]

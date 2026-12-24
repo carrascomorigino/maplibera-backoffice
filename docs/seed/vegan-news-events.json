@@ -1,6 +1,796 @@
 [
   {
     "category": "event",
+    "slug": "veganuary-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-01-01",
+    "images": [
+      {
+        "url": "https://assets.vegconom.de/media/wp-content/uploads/sites/3/2026/11/30165245/VEGANUARY_POSTER_RGB_4K_AW-1024x587.jpg",
+        "description": "Anuncio de la campaña No biggie de Veganuary 2027"
+      }
+    ],
+    "sourceLinks": [
+      "https://vegconomist.com/studies-numbers/veganuary-launches-no-biggie-campaign-showing-vegan-food-everyday-settings/",
+      "https://www.vegansociety.com/news/events",
+      "https://veganuary.com/"
+    ],
+    "es": {
+      "title": "Veganuary 2027",
+      "subtitle": "Campaña mundial en línea, del 1 al 31 de enero de 2027",
+      "description": "Veganuary invita a probar la comida vegana durante enero. La campaña de 2027 se llama \"No biggie\" y muestra que elegir opciones veganas cabe en la vida diaria. La organización anuncia una app con apoyo diario y cientos de recetas. El reto trata sobre lo que comes: el veganismo va más allá del plato y rechaza también usar animales en ropa, cosméticos, pruebas o espectáculos."
+    },
+    "en": {
+      "title": "Veganuary 2027",
+      "subtitle": "Worldwide online campaign, 1 to 31 January 2027",
+      "description": "Veganuary invites people to try vegan food during January. The 2027 campaign is called \"No biggie\" and shows that picking vegan options fits into daily life. The group announces an app with daily support and hundreds of recipes. The challenge is about what you eat: veganism goes beyond the plate and also rejects using animals for clothing, cosmetics, testing or shows."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://veganuary.com/",
+      "sources": [
+        "https://vegconomist.com/studies-numbers/veganuary-launches-no-biggie-campaign-showing-vegan-food-everyday-settings/",
+        "https://www.vegansociety.com/news/events",
+        "https://veganuary.com/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A diet challenge that the charity promotes for animals and the planet; it is a first step toward veganism, not the whole ethical position.",
+      "imageCredits": [
+        {
+          "url": "https://assets.vegconom.de/media/wp-content/uploads/sites/3/2026/11/30165245/VEGANUARY_POSTER_RGB_4K_AW-1024x587.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://vegconomist.com/studies-numbers/veganuary-launches-no-biggie-campaign-showing-vegan-food-everyday-settings/"
+        }
+      ],
+      "unverified": [
+        "https://veganuary.com/ answers 403 to scripts"
+      ],
+      "eventEndDate": "2027-01-31",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "event",
+    "slug": "ri-vegfest-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-02-06",
+    "images": [
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/60c96c6c72610c3386c94f64/734aa4cd-61d5-46c2-9b99-3ecba0b16b20/2027+RI+VegFest+8X10+V2.png?format=1000w",
+        "description": "Cartel de RI VegFest 2027"
+      }
+    ],
+    "sourceLinks": [
+      "https://www.rivegfest.com/2027"
+    ],
+    "es": {
+      "title": "RI VegFest 2027",
+      "subtitle": "Providence, Estados Unidos, 6 y 7 de febrero de 2027",
+      "description": "La séptima edición de RI VegFest será en WaterFire Arts Center, 475 Valley St., Providence, de 12:00 a 17:00. La entrada VIP empieza a las 11:00. Se anuncian más de 85 puestos de restaurantes, artesanos, artistas y tiendas. Se necesita entrada desde los 4 años."
+    },
+    "en": {
+      "title": "RI VegFest 2027",
+      "subtitle": "Providence, United States, 6 and 7 February 2027",
+      "description": "The 7th RI VegFest takes place at WaterFire Arts Center, 475 Valley St., Providence, from noon to 5 pm. VIP entry starts at 11 am. Organisers announce more than 85 restaurants, makers, artists and retailers. Everyone aged 4 or older needs a ticket."
+    },
+    "availableCountries": [
+      "US"
+    ],
+    "meta": {
+      "scope": "world",
+      "countries": [
+        "US"
+      ],
+      "officialUrl": "https://www.rivegfest.com/2027",
+      "sources": [
+        "https://www.rivegfest.com/2027"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A vegan food and shopping festival that helps people find products free of animal use; its focus is lifestyle more than animal rights.",
+      "imageCredits": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/60c96c6c72610c3386c94f64/734aa4cd-61d5-46c2-9b99-3ecba0b16b20/2027+RI+VegFest+8X10+V2.png?format=1000w",
+          "license": "official, permission not confirmed",
+          "page": "https://www.rivegfest.com/2027"
+        }
+      ],
+      "unverified": [],
+      "eventEndDate": "2027-02-07",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "event",
+    "slug": "veggieworld-frankfurt-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-03-13",
+    "images": [
+      {
+        "url": "https://www.veggieworld.eco/wp-content/uploads/2024/02/VeggieWorld_Logo_MitClaim_DarkGreen_Sand_CMYK.png",
+        "description": "Logo de la feria VeggieWorld"
+      }
+    ],
+    "sourceLinks": [
+      "https://www.veggieworld.eco/frankfurt/",
+      "https://www.veggieworld.eco/"
+    ],
+    "es": {
+      "title": "VeggieWorld Frankfurt 2027",
+      "subtitle": "Fráncfort, Alemania, 13 y 14 de marzo de 2027",
+      "description": "VeggieWorld es una feria de estilo de vida vegano. Se realizará en la Jahrhunderthalle, Pfaffenwiese 301, Fráncfort, de 10:00 a 18:00. Reúne expositores de comida, productos sin ingredientes animales y otras propuestas, con programa de actividades."
+    },
+    "en": {
+      "title": "VeggieWorld Frankfurt 2027",
+      "subtitle": "Frankfurt, Germany, 13 and 14 March 2027",
+      "description": "VeggieWorld is a trade fair for the vegan lifestyle. It takes place at the Jahrhunderthalle, Pfaffenwiese 301, Frankfurt, from 10 am to 6 pm. Exhibitors show food, products without animal ingredients and other ideas, with a programme of activities."
+    },
+    "availableCountries": [
+      "DE"
+    ],
+    "meta": {
+      "scope": "world",
+      "countries": [
+        "DE"
+      ],
+      "officialUrl": "https://www.veggieworld.eco/frankfurt/",
+      "sources": [
+        "https://www.veggieworld.eco/frankfurt/",
+        "https://www.veggieworld.eco/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A commercial vegan lifestyle fair; it offers alternatives to animal products and hosts animal protection groups.",
+      "imageCredits": [
+        {
+          "url": "https://www.veggieworld.eco/wp-content/uploads/2024/02/VeggieWorld_Logo_MitClaim_DarkGreen_Sand_CMYK.png",
+          "license": "official, permission not confirmed",
+          "page": "https://www.veggieworld.eco/frankfurt/"
+        }
+      ],
+      "unverified": [],
+      "eventEndDate": "2027-03-14",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "event",
+    "slug": "vegan-animal-rights-conference-manchester-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-04-09",
+    "images": [
+      {
+        "url": "https://static.wixstatic.com/media/d5375d_bdd92242a9834ac4a224a7efb997bb9f~mv2.jpg",
+        "description": "Ponente en una edición anterior de la conferencia VARC"
+      }
+    ],
+    "sourceLinks": [
+      "https://www.varconference.com/2027-conference",
+      "https://www.varconference.com/tickets"
+    ],
+    "es": {
+      "title": "Conferencia Vegana y de Derechos Animales (VARC) 2027",
+      "subtitle": "Manchester, Reino Unido, del 9 al 11 de abril de 2027",
+      "description": "VARC reúne a activistas y organizaciones por los animales en el Manchester Deansgate Hotel. El viernes hay actividades para quienes impulsan el movimiento y una bienvenida. Sábado y domingo hay charlas, talleres y paneles sobre temas como defensa legal, organización de base y liderazgo. Las entradas están a la venta."
+    },
+    "en": {
+      "title": "Vegan and Animal Rights Conference (VARC) 2027",
+      "subtitle": "Manchester, UK, 9 to 11 April 2027",
+      "description": "VARC brings together animal advocates and organisations at the Manchester Deansgate Hotel. Friday has movement building sessions and a welcome evening. Saturday and Sunday offer talks, workshops and panels on topics such as legal advocacy, grassroots organising and leadership. Tickets are on sale."
+    },
+    "availableCountries": [
+      "GB"
+    ],
+    "meta": {
+      "scope": "world",
+      "countries": [
+        "GB"
+      ],
+      "officialUrl": "https://www.varconference.com/",
+      "sources": [
+        "https://www.varconference.com/2027-conference",
+        "https://www.varconference.com/tickets"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Directly about veganism and animal rights as an ethical movement.",
+      "imageCredits": [
+        {
+          "url": "https://static.wixstatic.com/media/d5375d_bdd92242a9834ac4a224a7efb997bb9f~mv2.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.varconference.com/2027-conference"
+        }
+      ],
+      "unverified": [
+        "Some listings and the site's banner image still name the Mercure Piccadilly; the conference pages name the Manchester Deansgate Hotel"
+      ],
+      "eventEndDate": "2027-04-11",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "event",
+    "slug": "ava-summit-mexico-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-04-15",
+    "images": [
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/689c4a95663a802c2c6ee63b/751e7da0-bfd1-4dc2-a6c9-fee97998b79c/Latin+America+Summit.png?format=1000w",
+        "description": "Arte de AVA Summit México con la Catedral de Ciudad de México"
+      }
+    ],
+    "sourceLinks": [
+      "https://www.avainternational.org/mexico27",
+      "https://www.avainternational.org/"
+    ],
+    "es": {
+      "title": "AVA Summit México 2027",
+      "subtitle": "Ciudad de México, México, del 15 al 18 de abril de 2027",
+      "description": "AVA Summit reúne a quienes trabajan por cambios para los animales de granja en América Latina y otras regiones. Su visión es sacar a los animales del sistema alimentario y de otros usos humanos. Habrá sesiones sobre estrategia, políticas, innovación y cultura, con desayuno y almuerzo. Hay inscripción en español con tarifas para personas de América Latina y el Caribe."
+    },
+    "en": {
+      "title": "AVA Summit Mexico 2027",
+      "subtitle": "Mexico City, Mexico, 15 to 18 April 2027",
+      "description": "AVA Summit brings together people working for change for farmed animals in Latin America and beyond. Its vision is to remove animals from the food system and other human uses. Sessions cover strategy, policy, innovation and culture, with breakfast and lunch. There is a Spanish registration page with ticket tiers for people based in Latin America and the Caribbean."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [
+        "MX"
+      ],
+      "officialUrl": "https://www.avainternational.org/mexico27",
+      "sources": [
+        "https://www.avainternational.org/mexico27",
+        "https://www.avainternational.org/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "An advocacy summit whose stated vision is to end the use of animals; it also covers food technology and welfare strategies.",
+      "imageCredits": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/689c4a95663a802c2c6ee63b/751e7da0-bfd1-4dc2-a6c9-fee97998b79c/Latin+America+Summit.png?format=1000w",
+          "license": "official, permission not confirmed",
+          "page": "https://www.avainternational.org/mexico27"
+        }
+      ],
+      "unverified": [],
+      "eventEndDate": "2027-04-18",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "event",
+    "slug": "dia-mundial-animales-de-laboratorio-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-04-24",
+    "images": [
+      {
+        "url": "https://worlddayforlaboratoryanimals.org/wp-content/uploads/2018/04/goldie_macaque_cage03.jpg?w=1024",
+        "description": "Mono encerrado en una jaula de laboratorio"
+      }
+    ],
+    "sourceLinks": [
+      "https://worlddayforlaboratoryanimals.org/"
+    ],
+    "es": {
+      "title": "Día Mundial de los Animales de Laboratorio 2027",
+      "subtitle": "Fecha anual en todo el mundo: sábado 24 de abril de 2027",
+      "description": "Cada 24 de abril, desde 1979, se recuerda a los animales usados en experimentos. La fecha pide terminar con ese sufrimiento y reemplazar las pruebas con métodos científicos sin animales. Puedes informarte, difundir el tema y elegir cosméticos no probados en animales."
+    },
+    "en": {
+      "title": "World Day for Laboratory Animals 2027",
+      "subtitle": "Annual day worldwide: Saturday 24 April 2027",
+      "description": "Every 24 April since 1979, people remember the animals used in experiments. The day calls for an end to that suffering and for replacing tests with scientific methods that use no animals. You can learn about it, spread the word and choose cosmetics not tested on animals."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://worlddayforlaboratoryanimals.org/",
+      "sources": [
+        "https://worlddayforlaboratoryanimals.org/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Opposes animal testing, one of the uses of animals that veganism rejects.",
+      "imageCredits": [
+        {
+          "url": "https://worlddayforlaboratoryanimals.org/wp-content/uploads/2018/04/goldie_macaque_cage03.jpg?w=1024",
+          "license": "official, permission not confirmed",
+          "page": "https://worlddayforlaboratoryanimals.org/"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "event",
+    "slug": "vegfest-free-birmingham-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-05-01",
+    "images": [
+      {
+        "url": "https://www.vegfest.co.uk/wp-content/uploads/sites/5/2026/08/Vegfest-Free-27-Poster-1024x723.png",
+        "description": "Cartel de Vegfest Free Birmingham 2027"
+      }
+    ],
+    "sourceLinks": [
+      "https://www.vegfest.co.uk/vegfest-free-birmingham-27/visitors-information/",
+      "https://www.vegfest.co.uk/about-2/our-events/"
+    ],
+    "es": {
+      "title": "Vegfest Free Birmingham 2027",
+      "subtitle": "Birmingham, Reino Unido, 1 de mayo de 2027",
+      "description": "El festival vegano gratuito de VegfestUK será el sábado 1 de mayo, de 10:00 a 18:00, en Edgbaston Cricket Ground, Edgbaston Rd, B5 7QU. La entrada no cuesta, pero debes reservarla antes. Hay estacionamiento limitado y no se permiten perros."
+    },
+    "en": {
+      "title": "Vegfest Free Birmingham 2027",
+      "subtitle": "Birmingham, UK, 1 May 2027",
+      "description": "VegfestUK's free vegan festival is on Saturday 1 May, 10 am to 6 pm, at Edgbaston Cricket Ground, Edgbaston Rd, B5 7QU. Entry is free but you must book a ticket in advance. Parking is limited and dogs are not allowed."
+    },
+    "availableCountries": [
+      "GB"
+    ],
+    "meta": {
+      "scope": "world",
+      "countries": [
+        "GB"
+      ],
+      "officialUrl": "https://www.vegfest.co.uk/vegfest-free-birmingham-27/",
+      "sources": [
+        "https://www.vegfest.co.uk/vegfest-free-birmingham-27/visitors-information/",
+        "https://www.vegfest.co.uk/about-2/our-events/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A vegan festival by an organiser that includes animal rights talks at its events.",
+      "imageCredits": [
+        {
+          "url": "https://www.vegfest.co.uk/wp-content/uploads/sites/5/2026/08/Vegfest-Free-27-Poster-1024x723.png",
+          "license": "official, permission not confirmed",
+          "page": "https://www.vegfest.co.uk/vegfest-free-birmingham-27/"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "event",
+    "slug": "congreso-derechos-animales-leipzig-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-05-22",
+    "images": [
+      {
+        "url": "https://tierrechtskongress.org/images/hero/header.jpg",
+        "description": "Ilustración de animales del Congreso de Derechos Animales de Leipzig"
+      }
+    ],
+    "sourceLinks": [
+      "https://tierrechtskongress.org/en/"
+    ],
+    "es": {
+      "title": "Congreso de Derechos Animales de Leipzig 2027",
+      "subtitle": "Leipzig, Alemania, 22 y 23 de mayo de 2027",
+      "description": "Voluntarios de grupos veganos y por los derechos animales organizan este congreso en el centro Ostwache, de 10:00 a 19:00. Es gratuito. Habrá unas 10 charlas sobre ética animal, derecho, rescate, abandono de la ganadería y educación antiespecista, además de paneles e intercambio."
+    },
+    "en": {
+      "title": "Leipzig Animal Rights Congress 2027",
+      "subtitle": "Leipzig, Germany, 22 and 23 May 2027",
+      "description": "Volunteers from vegan and animal rights groups run this congress at the Ostwache centre, 10 am to 7 pm. It is free. About 10 talks cover animal ethics, law, rescue, leaving animal farming and anti-speciesist education, plus panels and informal exchange."
+    },
+    "availableCountries": [
+      "DE"
+    ],
+    "meta": {
+      "scope": "world",
+      "countries": [
+        "DE"
+      ],
+      "officialUrl": "https://tierrechtskongress.org/en/",
+      "sources": [
+        "https://tierrechtskongress.org/en/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Fully about animal liberation and ethics, the core of veganism.",
+      "imageCredits": [
+        {
+          "url": "https://tierrechtskongress.org/images/hero/header.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://tierrechtskongress.org/en/"
+        }
+      ],
+      "unverified": [],
+      "eventEndDate": "2027-05-23",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "event",
+    "slug": "vegan-camp-out-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-08-13",
+    "images": [
+      {
+        "url": "https://static.wixstatic.com/media/63c3e9_699147aa50a64d8a833068791360c8b7~mv2.jpg/v1/fill/w_1200,h_1200,al_c/63c3e9_699147aa50a64d8a833068791360c8b7~mv2.jpg",
+        "description": "Logo de Vegan Camp Out"
+      }
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=gmCSe3w_K5I",
+    "sourceLinks": [
+      "https://ticketpulse.co.uk/vco27",
+      "https://plantbasednews.org/culture/events/vegan-camp-out-lineup-kate-nash/",
+      "https://www.vegancampout.co.uk/post/changes-and-improvements-for-vco27"
+    ],
+    "es": {
+      "title": "Vegan Camp Out 2027",
+      "subtitle": "Walesby Forest, Reino Unido, del 13 al 16 de agosto de 2027",
+      "description": "Vegan Camp Out es un festival vegano con campamento, en Walesby Forest, Nottinghamshire. El primer anuncio incluye a Chris Packham, Kate Nash y Sara Pascoe, junto con charlas, música y actividades. Se anunciarán más participantes. Las entradas para 2027 ya se venden."
+    },
+    "en": {
+      "title": "Vegan Camp Out 2027",
+      "subtitle": "Walesby Forest, UK, 13 to 16 August 2027",
+      "description": "Vegan Camp Out is a vegan camping festival at Walesby Forest, Nottinghamshire. The first announcement includes Chris Packham, Kate Nash and Sara Pascoe, with talks, music and activities. More names will follow. Tickets for 2027 are on sale."
+    },
+    "availableCountries": [
+      "GB"
+    ],
+    "meta": {
+      "scope": "world",
+      "countries": [
+        "GB"
+      ],
+      "officialUrl": "https://ticketpulse.co.uk/vco27",
+      "sources": [
+        "https://ticketpulse.co.uk/vco27",
+        "https://plantbasednews.org/culture/events/vegan-camp-out-lineup-kate-nash/",
+        "https://www.vegancampout.co.uk/post/changes-and-improvements-for-vco27"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A vegan community festival whose programme includes animal rights speakers.",
+      "imageCredits": [
+        {
+          "url": "https://static.wixstatic.com/media/63c3e9_699147aa50a64d8a833068791360c8b7~mv2.jpg/v1/fill/w_1200,h_1200,al_c/63c3e9_699147aa50a64d8a833068791360c8b7~mv2.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.vegancampout.co.uk/"
+        }
+      ],
+      "unverified": [
+        "The video shows the 2023 edition at another site"
+      ],
+      "eventEndDate": "2027-08-16",
+      "videoChannel": "Vegan Camp Out",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "event",
+    "slug": "vegan-fest-terrassa-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-09-18",
+    "images": [
+      {
+        "url": "https://veganfest.cat/wp-content/uploads/2026/01/VEGAN-FEST-2025-52.jpg",
+        "description": "Público en mesas al aire libre en Vegan Fest de Terrassa"
+      }
+    ],
+    "sourceLinks": [
+      "https://veganfest.cat/en/"
+    ],
+    "es": {
+      "title": "Vegan Fest Terrassa 2027",
+      "subtitle": "Terrassa, España, 18 y 19 de septiembre de 2027",
+      "description": "La octava edición de Vegan Fest será al aire libre en el Parc Vallparadís. Sábado de 10:00 a 23:00 y domingo de 10:00 a 20:00. La entrada es gratuita. Anuncia comida, cocina en vivo, música, santuarios y refugios, actividades infantiles y un mercado. Se declara un espacio libre de explotación y especismo."
+    },
+    "en": {
+      "title": "Vegan Fest Terrassa 2027",
+      "subtitle": "Terrassa, Spain, 18 and 19 September 2027",
+      "description": "The 8th Vegan Fest is an open-air event at Parc Vallparadís. Saturday 10 am to 11 pm, Sunday 10 am to 8 pm. Entry is free. It announces food, live cooking, music, sanctuaries and shelters, kids' activities and a market. It declares itself free from exploitation and speciesism."
+    },
+    "availableCountries": [
+      "ES"
+    ],
+    "meta": {
+      "scope": "world",
+      "countries": [
+        "ES"
+      ],
+      "officialUrl": "https://veganfest.cat/en/",
+      "sources": [
+        "https://veganfest.cat/en/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "A vegan festival that states it rejects exploitation and speciesism.",
+      "imageCredits": [
+        {
+          "url": "https://veganfest.cat/wp-content/uploads/2026/01/VEGAN-FEST-2025-52.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://veganfest.cat/en/"
+        }
+      ],
+      "unverified": [],
+      "eventEndDate": "2027-09-19",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "event",
+    "slug": "dia-mundial-del-vegano-2027",
+    "publishedAt": "2026-12-23",
+    "eventDate": "2027-11-01",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/World_Vegan_Day_Logo.png",
+        "description": "Logo del Día Mundial del Vegano"
+      }
+    ],
+    "sourceLinks": [
+      "https://en.wikipedia.org/wiki/World_Vegan_Day",
+      "https://www.vegansociety.com/about-us/history"
+    ],
+    "es": {
+      "title": "Día Mundial del Vegano 2027",
+      "subtitle": "Fecha anual en todo el mundo: lunes 1 de noviembre de 2027",
+      "description": "Cada 1 de noviembre se celebra el veganismo. Es una postura ética que rechaza la explotación y la crueldad contra los animales, en la comida, la ropa, las pruebas, el entretenimiento y más, en la medida de lo posible y practicable. Louise Wallis, de The Vegan Society, creó la fecha en 1994. Puedes visitar un santuario, compartir una comida vegana o informarte."
+    },
+    "en": {
+      "title": "World Vegan Day 2027",
+      "subtitle": "Annual day worldwide: Monday 1 November 2027",
+      "description": "Every 1 November people celebrate veganism. It is an ethical position that rejects the exploitation of, and cruelty to, animals, for food, clothing, testing, entertainment and more, as far as possible and practicable. Louise Wallis of The Vegan Society started the day in 1994. You can visit a sanctuary, share a vegan meal or learn about the topic."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.vegansociety.com/",
+      "sources": [
+        "https://en.wikipedia.org/wiki/World_Vegan_Day",
+        "https://www.vegansociety.com/about-us/history"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "The annual day of veganism itself.",
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/World_Vegan_Day_Logo.png",
+          "license": "CC BY-SA 4.0 (author: vegan-day.org)",
+          "page": "https://commons.wikimedia.org/wiki/File:World_Vegan_Day_Logo.png"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "news",
+    "slug": "comision-europea-pide-fin-voluntario-granjas-peleteras-2033",
+    "publishedAt": "2026-12-09",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/MinkFarmCage2.jpg/1280px-MinkFarmCage2.jpg",
+        "description": "Fila de jaulas en una granja de visones"
+      }
+    ],
+    "sourceLinks": [
+      "https://food.ec.europa.eu/animals/animal-welfare/eci/eci-fur-free-europe_en",
+      "https://eur-lex.europa.eu/eli/C/2026/6640/oj/eng",
+      "https://www.eurogroupforanimals.org/news/european-commission-asks-member-states-end-fur-farming"
+    ],
+    "es": {
+      "title": "UE: piden cerrar las granjas peleteras para 2033, sin prohibirlas aún",
+      "subtitle": "La Comisión Europea responde a 1.5 millones de firmas",
+      "description": "El 9 de diciembre de 2026, la Comisión Europea pidió al sector peletero dejar la cría de animales por su piel, de forma voluntaria, a más tardar a fines de 2033. Respondió así a la iniciativa ciudadana Fur Free Europe, con más de 1.5 millones de firmas. No hay prohibición por ahora. En 2033 revisará los resultados y, si se cumplen, propondrá prohibir la producción, venta e importación de piel de granja. Eurogroup for Animals apoyó el objetivo, pero lamentó que sea voluntario."
+    },
+    "en": {
+      "title": "EU asks fur farms to close by 2033, with no ban for now",
+      "subtitle": "The European Commission answers 1.5 million signatures",
+      "description": "On 9 December 2026, the European Commission asked the fur sector to voluntarily phase out farming animals for fur by the end of 2033 at the latest. This answers the Fur Free Europe citizens' initiative, signed by more than 1.5 million people. There is no ban for now. In 2033 it will review results and, if they are met, propose a ban on producing, selling and importing farmed fur. Eurogroup for Animals welcomed the goal but regretted that it is voluntary."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://food.ec.europa.eu/animals/animal-welfare/eci/eci-fur-free-europe_en",
+      "sources": [
+        "https://food.ec.europa.eu/animals/animal-welfare/eci/eci-fur-free-europe_en",
+        "https://eur-lex.europa.eu/eli/C/2026/6640/oj/eng",
+        "https://www.eurogroupforanimals.org/news/european-commission-asks-member-states-end-fur-farming"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Fur is a use of animals for clothing that veganism rejects.",
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/MinkFarmCage2.jpg/1280px-MinkFarmCage2.jpg",
+          "license": "CC BY-SA 3.0",
+          "page": "https://commons.wikimedia.org/wiki/File:MinkFarmCage2.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "news",
+    "slug": "peru-proyecto-prohibir-pruebas-cosmeticas-en-animales-2026",
+    "publishedAt": "2026-12-07",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Laboratory_rat.jpg/1280px-Laboratory_rat.jpg",
+        "description": "Rata de laboratorio sostenida por manos con guantes"
+      }
+    ],
+    "sourceLinks": [
+      "https://vegconomist.com/politics-law/second-bill-ban-cosmetic-animal-testing-reaches-perus-congress-after-earlier-attempt-stalled/",
+      "https://img.lpderecho.pe/wp-content/uploads/2026/12/PL-01062-2026-2031-CD-LP-Derecho.pdf",
+      "https://www.infobae.com/peru/2026/12/13/diputada-nathaly-molina-asume-presidencia-de-voces-parlamentarias-animalistas-con-proyecto-contra-pruebas-cosmeticas/"
+    ],
+    "es": {
+      "title": "Perú: nuevo proyecto busca limitar las pruebas cosméticas en animales",
+      "subtitle": "La Cámara de Diputados recibió el Proyecto de Ley 1062",
+      "description": "El 7 de diciembre de 2026, la diputada Nathaly Molina Soto presentó el Proyecto de Ley 1062/2026-2031-CD. Plantea prohibir el uso de animales vivos en pruebas de cosméticos. También prohibiría fabricar, importar y vender cosméticos probados en animales con fines solo cosméticos, cuando existan métodos alternativos reconocidos o validados por la autoridad. Lo apoyan Te Protejo y ARBA. Todavía es un proyecto, no una ley. Según una encuesta de Ipsos y Te Protejo de 2025, el 71% de los encuestados en Perú rechaza estas pruebas."
+    },
+    "en": {
+      "title": "Peru: new bill seeks to limit cosmetic testing on animals",
+      "subtitle": "The Chamber of Deputies received Bill 1062",
+      "description": "On 7 December 2026, Deputy Nathaly Molina Soto filed Bill 1062/2026-2031-CD. It would ban the use of live animals in cosmetics testing. It would also ban making, importing and selling cosmetics tested on animals for purely cosmetic purposes, where alternative methods recognised or validated by the authority exist. Te Protejo and ARBA support it. It is still a bill, not a law. In a 2025 Ipsos and Te Protejo survey, 71% of respondents in Peru rejected this testing."
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "officialUrl": "https://vegconomist.com/politics-law/second-bill-ban-cosmetic-animal-testing-reaches-perus-congress-after-earlier-attempt-stalled/",
+      "sources": [
+        "https://vegconomist.com/politics-law/second-bill-ban-cosmetic-animal-testing-reaches-perus-congress-after-earlier-attempt-stalled/",
+        "https://img.lpderecho.pe/wp-content/uploads/2026/12/PL-01062-2026-2031-CD-LP-Derecho.pdf",
+        "https://www.infobae.com/peru/2026/12/13/diputada-nathaly-molina-asume-presidencia-de-voces-parlamentarias-animalistas-con-proyecto-contra-pruebas-cosmeticas/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Animal testing for cosmetics is a use of animals that veganism rejects.",
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Laboratory_rat.jpg/1280px-Laboratory_rat.jpg",
+          "license": "CC BY 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Laboratory_rat.jpg"
+        }
+      ],
+      "unverified": [
+        "Bill status after filing not checked on the Congress portal"
+      ]
+    }
+  },
+  {
+    "category": "news",
+    "slug": "peru-retiran-proyecto-contra-corridas-y-peleas-de-gallos-2026",
+    "publishedAt": "2026-11-09",
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Bullring-lima.jpg",
+        "description": "Plaza de toros de Acho, en Lima, vacía"
+      }
+    ],
+    "sourceLinks": [
+      "https://www.votoanimalista.com/peru/",
+      "https://www.infobae.com/peru/2026/10/28/buscan-prohibir-las-corridas-de-toros-y-peleas-de-gallos-en-peru-la-propuesta-del-congreso/"
+    ],
+    "es": {
+      "title": "Perú: el proyecto contra corridas y peleas de gallos fue retirado, según Voto Animalista",
+      "subtitle": "El PL 675 se presentó el 26 de octubre de 2026 en la Cámara de Diputados",
+      "description": "El 26 de octubre de 2026, la diputada Azucena Isla Rojas presentó el Proyecto de Ley 675/2026-CD. Buscaba incluir las corridas de toros y las peleas de gallos en la prohibición de la Ley 30407 de Protección y Bienestar Animal, que hoy las exceptúa. Según el seguimiento de Voto Animalista Perú, varias firmas se retiraron el 4 de noviembre y el proyecto se retiró el 9 de noviembre. La excepción sigue vigente."
+    },
+    "en": {
+      "title": "Peru: bill against bullfights and cockfights was withdrawn, says Voto Animalista",
+      "subtitle": "Bill 675 was filed on 26 October 2026 in the Chamber of Deputies",
+      "description": "On 26 October 2026, Deputy Azucena Isla Rojas filed Bill 675/2026-CD. It aimed to bring bullfighting and cockfighting under the ban in Law 30407 on Animal Protection and Welfare, which currently exempts them. According to the Voto Animalista Perú tracker, several signatures were withdrawn on 4 November and the bill was withdrawn on 9 November. The exemption remains in force."
+    },
+    "meta": {
+      "scope": "PE",
+      "countries": [
+        "PE"
+      ],
+      "officialUrl": "https://www.votoanimalista.com/peru/",
+      "sources": [
+        "https://www.votoanimalista.com/peru/",
+        "https://www.infobae.com/peru/2026/10/28/buscan-prohibir-las-corridas-de-toros-y-peleas-de-gallos-en-peru-la-propuesta-del-congreso/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Bullfighting and cockfighting use animals for entertainment, which veganism rejects.",
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Bullring-lima.jpg",
+          "license": "CC BY-SA 3.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Bullring-lima.jpg"
+        }
+      ],
+      "unverified": [
+        "Withdrawal read only on the campaign tracker Voto Animalista, not on the Congress portal"
+      ]
+    }
+  },
+  {
+    "category": "news",
+    "slug": "colombia-corte-ratifica-prohibicion-corridas-de-toros-2026",
+    "publishedAt": "2026-09-26",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/PlazaTorosSantaMaria.jpg/1280px-PlazaTorosSantaMaria.jpg",
+        "description": "Fachada de la plaza de toros La Santamaría, en Bogotá"
+      }
+    ],
+    "sourceLinks": [
+      "https://www.infobae.com/colombia/2026/09/26/corte-constitucional-mantuvo-la-prohibicion-de-las-corridas-de-toros-en-colombia-ley-taurina-supero-nuevas-demandas/"
+    ],
+    "es": {
+      "title": "Colombia: la Corte mantiene la prohibición de las corridas de toros",
+      "subtitle": "La ley se aplicará desde el 22 de julio de 2027",
+      "description": "La Corte Constitucional de Colombia resolvió nuevas demandas contra la Ley 2385 de 2024 y la mantuvo, en la Sentencia C-312 de 2026. Desde el 22 de julio de 2027 quedan prohibidas en todo el país las corridas de toros, el rejoneo, las novilladas, las becerradas y las tientas. Hasta entonces rige un periodo de transición con condiciones. La ley también incluye reconversión laboral para quienes dependen de estas actividades."
+    },
+    "en": {
+      "title": "Colombia: court upholds the ban on bullfighting",
+      "subtitle": "The law applies from 22 July 2027",
+      "description": "Colombia's Constitutional Court ruled on new challenges to Law 2385 of 2024 and upheld it, in ruling C-312 of 2026. From 22 July 2027, bullfights, mounted bullfighting, novice bullfights, calf fights and bull testing are banned across the country. A transition period with conditions applies until then. The law also provides job retraining for people who depend on these activities."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [
+        "CO"
+      ],
+      "officialUrl": "https://www.infobae.com/colombia/2026/09/26/corte-constitucional-mantuvo-la-prohibicion-de-las-corridas-de-toros-en-colombia-ley-taurina-supero-nuevas-demandas/",
+      "sources": [
+        "https://www.infobae.com/colombia/2026/09/26/corte-constitucional-mantuvo-la-prohibicion-de-las-corridas-de-toros-en-colombia-ley-taurina-supero-nuevas-demandas/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Ends a form of animal use for entertainment, which veganism rejects.",
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/PlazaTorosSantaMaria.jpg/1280px-PlazaTorosSantaMaria.jpg",
+          "license": "CC BY-SA 3.0",
+          "page": "https://commons.wikimedia.org/wiki/File:PlazaTorosSantaMaria.jpg"
+        }
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "category": "news",
+    "slug": "bulgaria-prohibe-granjas-peleteras-2026",
+    "publishedAt": "2026-11-13",
+    "images": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/CageMinkFarm1.jpg/1280px-CageMinkFarm1.jpg",
+        "description": "Jaula de alambre en una granja de visones"
+      }
+    ],
+    "sourceLinks": [
+      "https://www.eurogroupforanimals.org/news/another-fur-victory-bulgaria-bans-fur-farming",
+      "https://caai.bg/en/bulgaria-bans-fur-farming/"
+    ],
+    "es": {
+      "title": "Bulgaria aprueba prohibir las granjas peleteras",
+      "subtitle": "El Parlamento votó 173 a favor y ninguno en contra",
+      "description": "El 13 de noviembre de 2026, la Asamblea Nacional de Bulgaria aprobó prohibir tener, criar y matar animales por su piel. La prohibición abarca visones, zorros, chinchillas y perros mapache. La última granja de visones del país cerró a inicios de 2025; la norma busca que la actividad no regrese. La organización búlgara CAAI impulsó el cambio durante más de diez años. Al 13 de noviembre, faltaban el decreto presidencial de promulgación y la publicación en el diario oficial."
+    },
+    "en": {
+      "title": "Bulgaria votes to ban fur farming",
+      "subtitle": "Parliament voted 173 in favour and none against",
+      "description": "On 13 November 2026, Bulgaria's National Assembly passed a ban on keeping, breeding and killing animals for their fur. It covers mink, foxes, chinchillas and raccoon dogs. The country's last mink farm closed in early 2025; the law aims to stop the activity from coming back. The Bulgarian group CAAI campaigned for the change for more than ten years. As of 13 November, the presidential decree and publication in the official gazette were still pending."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [
+        "BG"
+      ],
+      "officialUrl": "https://www.eurogroupforanimals.org/news/another-fur-victory-bulgaria-bans-fur-farming",
+      "sources": [
+        "https://www.eurogroupforanimals.org/news/another-fur-victory-bulgaria-bans-fur-farming",
+        "https://caai.bg/en/bulgaria-bans-fur-farming/"
+      ],
+      "checkedAt": "2026-12-23",
+      "veganFit": "Fur farming kills animals for clothing, which veganism rejects.",
+      "imageCredits": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/CageMinkFarm1.jpg/1280px-CageMinkFarm1.jpg",
+          "license": "CC BY 3.0",
+          "page": "https://commons.wikimedia.org/wiki/File:CageMinkFarm1.jpg"
+        }
+      ],
+      "unverified": [
+        "Publication in the Bulgarian State Gazette not checked"
+      ]
+    }
+  },
+  {
+    "category": "event",
     "slug": "dia-mundial-del-vegano-2026",
     "publishedAt": "2026-10-15",
     "eventDate": "2026-11-01",
@@ -12,17 +802,17 @@
     ],
     "sourceLinks": [
       "https://en.wikipedia.org/wiki/World_Vegan_Day",
-      "https://www.awarenessdays.com/awareness-days-calendar/world-vegan-day/"
+      "https://www.vegansociety.com/about-us/history"
     ],
     "es": {
       "title": "Día Mundial del Vegano 2026",
       "subtitle": "El 1 de noviembre se celebra el veganismo en todo el mundo",
-      "description": "El Día Mundial del Vegano se celebra cada 1 de noviembre. Louise Wallis, entonces presidenta de The Vegan Society del Reino Unido, lo creó en 1994 para marcar los 50 años de la sociedad y del término \"vegan\". La fecha destaca los beneficios del veganismo para los animales, las personas y el planeta. Se celebra con puestos, comidas compartidas y otras actividades."
+      "description": "El Día Mundial del Vegano se celebra cada 1 de noviembre. Louise Wallis, entonces presidenta de The Vegan Society del Reino Unido, lo creó en 1994 para marcar los 50 años de la sociedad y del término \"vegan\". La fecha celebra el veganismo: una postura ética que rechaza la explotación y la crueldad hacia los animales, en la medida de lo posible y practicable. La edición 2026 ya pasó."
     },
     "en": {
       "title": "World Vegan Day 2026",
       "subtitle": "On 1 November the world celebrates veganism",
-      "description": "World Vegan Day takes place every 1 November. Louise Wallis, then chair of The Vegan Society in the UK, created it in 1994 to mark the society's 50th anniversary and the coining of the word \"vegan\". The day highlights the benefits of veganism for animals, people and the planet. People celebrate with stalls, shared meals and other activities."
+      "description": "World Vegan Day takes place every 1 November. Louise Wallis, then chair of The Vegan Society in the UK, created it in 1994 to mark the society's 50th anniversary and the coining of the word \"vegan\". The day celebrates veganism: an ethical position that rejects the exploitation of and cruelty to animals, as far as possible and practicable. The 2026 edition is over."
     }
   },
   {
@@ -42,12 +832,12 @@
     "es": {
       "title": "VegfestUK Brighton 2026",
       "subtitle": "Festival vegano en Brighton, Reino Unido, el 7 de noviembre",
-      "description": "VegfestUK Brighton es un festival vegano de un día, de 11:00 a 18:00, en el Hilton Metropole de Brighton. Según el sitio de VegfestUK, tiene unos 120 puestos, 3 zonas de charlas, un escenario y 50 oradores y artistas. Algunas listas dan otra fecha: confirma la fecha en la página oficial de entradas."
+      "description": "VegfestUK Brighton fue un festival vegano de un día, el 7 de noviembre de 2026, de 11:00 a 18:00, en el Hilton Metropole de Brighton. La edición 2026 ya terminó."
     },
     "en": {
       "title": "VegfestUK Brighton 2026",
       "subtitle": "Vegan festival in Brighton, UK, on 7 November",
-      "description": "VegfestUK Brighton is a one-day vegan festival, 11:00 to 18:00, at the Hilton Metropole in Brighton. VegfestUK lists about 120 stalls, 3 talk areas, a stage and 50 speakers and performers. Some listings give a different date, so confirm it on the official ticket page."
+      "description": "VegfestUK Brighton was a one-day vegan festival on 7 November 2026, 11:00 to 18:00, at the Hilton Metropole in Brighton. The 2026 edition is over."
     },
     "availableCountries": [
       "GB"
@@ -70,12 +860,12 @@
     "es": {
       "title": "London Vegan Fayre 2026",
       "subtitle": "Feria vegana de Londres, el 5 de diciembre",
-      "description": "El London Vegan Fayre es una de las ferias veganas más conocidas del Reino Unido. La edición 2026 está anunciada para el 5 de diciembre, de 10:00 a 18:00, y las entradas ya están a la venta según VegfestUK."
+      "description": "El London Vegan Fayre es una feria vegana del Reino Unido. La edición 2026 se anunció para el 5 de diciembre, de 10:00 a 18:00, y ya terminó."
     },
     "en": {
       "title": "London Vegan Fayre 2026",
       "subtitle": "London vegan fair on 5 December",
-      "description": "The London Vegan Fayre is one of the best-known vegan fairs in the UK. VegfestUK announces the 2026 edition for 5 December, 10:00 to 18:00, and tickets are on sale."
+      "description": "The London Vegan Fayre is a vegan fair in the UK. The 2026 edition was announced for 5 December, 10:00 to 18:00, and is over."
     },
     "availableCountries": [
       "GB"
@@ -150,18 +940,17 @@
       }
     ],
     "sourceLinks": [
-      "https://www.citizenticket.com/events/vegfestuk/bristol-vegan-fayre-2026/",
       "https://www.vegfest.co.uk/about-2/our-events/"
     ],
     "es": {
       "title": "Bristol Vegan Fayre 2026",
       "subtitle": "Un día de celebración vegana en Bristol",
-      "description": "El Bristol Vegan Fayre se celebró el 20 de junio de 2026, de 10:00 a 18:00, en el fin de semana del solsticio de verano. Fue una jornada dedicada a todo lo vegano, con puestos de comida, productos y charlas."
+      "description": "El Bristol Vegan Fayre se celebró el 20 de junio de 2026, de 10:00 a 18:00. Fue una feria vegana de un solo día en Bristol, Reino Unido."
     },
     "en": {
       "title": "Bristol Vegan Fayre 2026",
       "subtitle": "A one-day vegan celebration in Bristol",
-      "description": "The Bristol Vegan Fayre took place on 20 June 2026, from 10:00 to 18:00, on the summer solstice weekend. It was a day for all things vegan, with food stalls, products and talks."
+      "description": "The Bristol Vegan Fayre took place on 20 June 2026, from 10:00 to 18:00. It was a one-day vegan fair in Bristol, UK."
     },
     "availableCountries": [
       "GB"
@@ -184,12 +973,12 @@
     "es": {
       "title": "Veganuary 2026 reúne a unos 30 millones de personas",
       "subtitle": "La campaña de enero bate su récord mundial",
-      "description": "Veganuary informa que unos 30 millones de personas participaron en su campaña de enero de 2026. La cifra es una estimación de la propia organización, basada en encuestas en 12 países y datos de población. La campaña lanzó programas oficiales en Islandia e Irlanda y ofreció por primera vez el reto en hindi."
+      "description": "Veganuary informa que unos 30 millones de personas participaron en su campaña de enero de 2026. La cifra es una estimación de la propia organización, basada en encuestas en 12 países y datos de población. La campaña lanzó programas oficiales en Islandia e Irlanda y ofreció por primera vez el reto en hindi. La cifra cuenta a quienes probaron la comida vegana por un mes, no a quienes se hicieron veganos."
     },
     "en": {
       "title": "Veganuary 2026 reaches about 30 million people",
       "subtitle": "The January campaign sets a new world record",
-      "description": "Veganuary reports that about 30 million people joined its January 2026 campaign. The figure is the group's own estimate, based on surveys in 12 countries and population data. The campaign launched official programmes in Iceland and Ireland and offered the pledge in Hindi for the first time."
+      "description": "Veganuary reports that about 30 million people joined its January 2026 campaign. The figure is the group's own estimate, based on surveys in 12 countries and population data. The campaign launched official programmes in Iceland and Ireland and offered the pledge in Hindi for the first time. The figure counts people who tried vegan food for a month, not people who became vegan."
     }
   },
   {
@@ -203,17 +992,18 @@
       }
     ],
     "sourceLinks": [
-      "https://veganfta.com/articles/2026/06/27/peruvian-court-orders-public-university-to-provide-vegan-meal-options-in-landmark-rights-ruling/"
+      "https://veganfta.com/articles/2026/06/27/peruvian-court-orders-public-university-to-provide-vegan-meal-options-in-landmark-rights-ruling/",
+      "https://larepublica.pe/sociedad/2026/06/16/triunfo-estudiantil-pj-ordena-a-san-marcos-incorporar-menu-vegano-gratis-en-comedor-universitario-1281712"
     ],
     "es": {
       "title": "Perú: tribunal ordena ofrecer comida vegana en San Marcos",
-      "subtitle": "Fallo histórico en Lima sobre derechos de personas veganas",
-      "description": "El 3 de junio de 2026, el Sexto Juzgado Constitucional de Lima ordenó a la Universidad Nacional Mayor de San Marcos ofrecer opciones de comida vegana. El caso lo presentó Derecho Animal Perú en marzo de 2024. El tribunal dijo que negar estas opciones vulnera derechos como la igualdad y la libertad de conciencia. La universidad debe encuestar a sus estudiantes para planificar la oferta."
+      "subtitle": "Fallo de primera instancia sobre derechos de personas veganas; la universidad apeló",
+      "description": "El Sexto Juzgado Constitucional de Lima ordenó a la Universidad Nacional Mayor de San Marcos ofrecer un menú vegano en su comedor. La sentencia es del 28 de mayo de 2026, según La República. La demanda se presentó el 28 de febrero de 2024. El juzgado señaló que negar esta opción vulnera derechos como la igualdad y la libertad de conciencia. Es un fallo de primera instancia: la universidad apeló y, en junio de 2026, la decisión seguía en revisión."
     },
     "en": {
       "title": "Peru: court orders vegan meals at San Marcos university",
-      "subtitle": "Landmark ruling in Lima on the rights of vegans",
-      "description": "On 3 June 2026, the Sixth Constitutional Court of Lima ordered the National University of San Marcos to offer vegan meal options. Derecho Animal Perú filed the case in March 2024. The court said that denying these options violates rights such as equality and freedom of conscience. The university must survey its students to plan the supply."
+      "subtitle": "First-instance ruling on the rights of vegans; the university appealed",
+      "description": "The Sixth Constitutional Court of Lima ordered the National University of San Marcos to offer a vegan menu in its canteen. The ruling is dated 28 May 2026, according to La República. The claim was filed on 28 February 2024. The court said that denying this option violates rights such as equality and freedom of conscience. It is a first-instance ruling: the university appealed and, in June 2026, the decision was still under review."
     }
   },
   {
@@ -230,38 +1020,14 @@
       "https://forbes.pe/actualidad/2025-01-04/lima-es-septima-ciudad-con-mas-restaurantes-veganos-en-latinoamerica-segun-estudio/"
     ],
     "es": {
-      "title": "Lima es la 7.ª ciudad de Latinoamérica con más restaurantes veganos",
+      "title": "Lima, 7.ª ciudad de Latinoamérica en restaurantes aptos para veganos (2025)",
       "subtitle": "Perú ocupa el sexto lugar de la región, según Veganuary y HappyCow",
-      "description": "Según un ranking de Veganuary y HappyCow citado por Forbes Perú, Lima tiene 216 restaurantes veganos y ocupa el séptimo lugar en Latinoamérica. Perú es sexto entre los países, con 666 restaurantes. Cusco, Arequipa, Pisac, Trujillo e Iquitos son las ciudades peruanas con más opciones veganas."
+      "description": "Según un ranking de Veganuary y HappyCow citado por Forbes Perú en enero de 2025, Lima tiene 216 restaurantes aptos para personas veganas y ocupa el séptimo lugar en Latinoamérica. Perú es sexto entre los países, con 666. La cuenta incluye locales veganos, vegetarianos y con opciones veganas: no todos son 100% veganos. Cusco, Arequipa, Pisac, Trujillo e Iquitos también destacan."
     },
     "en": {
-      "title": "Lima ranks 7th in Latin America for vegan restaurants",
+      "title": "Lima ranks 7th in Latin America for vegan-friendly restaurants (2025)",
       "subtitle": "Peru is 6th in the region, per Veganuary and HappyCow",
-      "description": "A Veganuary and HappyCow ranking, cited by Forbes Perú, counts 216 vegan restaurants in Lima, the seventh most in Latin America. Peru ranks sixth among countries with 666 restaurants. Cusco, Arequipa, Pisac, Trujillo and Iquitos are the Peruvian cities with the most vegan options."
-    }
-  },
-  {
-    "category": "news",
-    "slug": "venus-williams-campana-pcrm-cancer-de-mama",
-    "publishedAt": "2026-08-31",
-    "images": [
-      {
-        "url": "https://www.pcrm.org/sites/default/files/2026-08/venus-funk.jpeg",
-        "description": "Venus Williams y la Dra. Kristi Funk"
-      }
-    ],
-    "sourceLinks": [
-      "https://www.pcrm.org/es/node/165181"
-    ],
-    "es": {
-      "title": "Venus Williams promueve la dieta vegetal contra el cáncer de mama",
-      "subtitle": "Nuevo anuncio de PCRM con la tenista y la Dra. Kristi Funk",
-      "description": "El Comité de Médicos por una Medicina Responsable (PCRM) lanzó un anuncio de 30 segundos para su campaña \"Let's Beat Breast Cancer\". Participan la tenista Venus Williams y la cirujana Kristi Funk. El mensaje invita a comer a base de plantas, hacer ejercicio, limitar el alcohol y mantener un peso saludable. Es un mensaje de una organización que promueve la dieta vegetal."
-    },
-    "en": {
-      "title": "Venus Williams backs plant-based eating against breast cancer",
-      "subtitle": "New PCRM ad with the tennis star and Dr. Kristi Funk",
-      "description": "The Physicians Committee for Responsible Medicine (PCRM) released a 30-second ad for its \"Let's Beat Breast Cancer\" campaign. Tennis champion Venus Williams and surgeon Kristi Funk take part. The message urges plant-based eating, exercise, less alcohol and a healthy weight. It comes from an organisation that promotes plant-based diets."
+      "description": "A Veganuary and HappyCow ranking, cited by Forbes Perú in January 2025, counts 216 vegan-friendly restaurants in Lima, the seventh most in Latin America. Peru ranks sixth among countries, with 666. The count includes vegan and vegetarian places and places with vegan options: not all are 100% vegan. Cusco, Arequipa, Pisac, Trujillo and Iquitos also stand out."
     }
   },
   {
@@ -283,13 +1049,13 @@
     ],
     "es": {
       "title": "III Festival Vegano Andino Cusco 2026",
-      "subtitle": "Tres días de comida vegetal, cultura y biodiversidad andina en Cusco",
-      "description": "Del 16 al 18 de octubre de 2026, desde las 11:00, en la Casa de la Cultura Accomoco, Cusco. Entrada libre."
+      "subtitle": "Tres días de comida vegana, cultura y biodiversidad andina en Cusco",
+      "description": "Se realizó del 16 al 18 de octubre de 2026, desde las 11:00, en la Casa de la Cultura Accomoco, Cusco, con entrada libre. Ya terminó."
     },
     "en": {
       "title": "3rd Andean Vegan Festival Cusco 2026",
-      "subtitle": "Three days of plant-based food, culture and Andean biodiversity in Cusco",
-      "description": "From 16 to 18 October 2026, from 11:00, at Casa de la Cultura Accomoco in Cusco. Free entry."
+      "subtitle": "Three days of vegan food, culture and Andean biodiversity in Cusco",
+      "description": "It took place from 16 to 18 October 2026, from 11:00, at Casa de la Cultura Accomoco in Cusco, with free entry. It is over."
     }
   },
   {
@@ -311,13 +1077,13 @@
     ],
     "es": {
       "title": "Feria Vegana Edición Halloween (Miraflores)",
-      "subtitle": "La feria vegana de Lima vuelve a su terraza en Miraflores, con disfraces",
-      "description": "Sábado 24 de octubre de 2026, desde las 12:00, en Thay Hostel Miraflores, Lima. Organiza samsara_restaurante."
+      "subtitle": "Feria vegana de Lima en una terraza de Miraflores, con disfraces",
+      "description": "Se realizó el sábado 24 de octubre de 2026, desde las 12:00, en Thay Hostel Miraflores, Lima. Organizó samsara_restaurante. Ya terminó."
     },
     "en": {
       "title": "Vegan Fair Halloween Edition (Miraflores)",
-      "subtitle": "Lima vegan fair returns to its Miraflores rooftop, with costumes",
-      "description": "Saturday 24 October 2026, from 12:00, at Thay Hostel Miraflores, Lima. Organised by samsara_restaurante."
+      "subtitle": "Lima vegan fair on a Miraflores rooftop, with costumes",
+      "description": "It took place on Saturday 24 October 2026, from 12:00, at Thay Hostel Miraflores, Lima. Organised by samsara_restaurante. It is over."
     }
   }
 ]
