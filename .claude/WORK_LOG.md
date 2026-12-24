@@ -12,6 +12,27 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-24 — Backend deployed and the 41 drafts are in the live database
+
+**Deploy.** Cloud Run revision `maplibera-backend-00015-gkd` has the same source as backend commit `4eb177a`
+(public figures, games, certifications). To go back: `gcloud run services update-traffic maplibera-backend
+--to-revisions=maplibera-backend-00014-hl7=100 --project=maplibera --region=us-central1`. This pins the traffic, so use
+`--to-latest` after the next good deploy. While the old revision runs, do not edit a game: it answers 500.
+
+**Old link removed.** The tag `strict` gave a public URL to a revision from October, from before the trash and the
+rule that gives drafts only to admins.
+
+**A 401 proves nothing.** The login check runs before the routes, so an unknown path also answers 401. To prove a
+deploy, compare the uploaded source with the commit and read a 200 from a signed-in session.
+
+**Import.** All 41 are drafts with the id `seed-<slug>`. A compare with a backup from just before the write showed
+108 old items unchanged and still 6 published items.
+
+**Follow-ups.** The import removes `meta`, so the database does not show that image permissions are open. Before an
+item is published, check `meta.imageRightsToConfirm` in its seed file (26 of the 41 have it).
+No signed-in `GET /version` was seen on the new revision yet: open the phone app once and look for a 200 in the log.
+Backend commit `4eb177a` is not in `master`, so a deploy from there removes the new types from the API.
+
 ## 2026-12-24 — Draft content for public figures, organizations and games, and AXE fixes
 
 **Content.** 41 new drafts in `docs/seed/` (public figures, organizations, games, books, podcasts, one news
