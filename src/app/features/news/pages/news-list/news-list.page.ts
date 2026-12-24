@@ -1,4 +1,11 @@
-import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  inject,
+  signal,
+  viewChild,
+} from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatButtonToggleModule } from '@angular/material/button-toggle';
 import { MatDialog } from '@angular/material/dialog';
@@ -14,6 +21,8 @@ import {
   NewsTranslateRequestedEvent,
 } from '../../components/news-card/news-card';
 import { LanguageService } from '../../../../core/i18n/language.service';
+import { bulkRemove } from '../../../../shared/utils/bulk-remove';
+import { TrashButton } from '../../../../shared/components/trash-button/trash-button';
 import { ConfirmDialog } from '../../../../shared/components/confirm-dialog/confirm-dialog';
 import { SelectionToolbar } from '../../../../shared/components/selection-toolbar/selection-toolbar';
 
@@ -43,12 +52,15 @@ type DrawerContext =
     NewsFormDrawer,
     NewsCard,
     SelectionToolbar,
+    TrashButton,
   ],
   templateUrl: './news-list.page.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class NewsListPage {
   private readonly newsItemService = inject(NewsItemService);
+  protected readonly trash = this.newsItemService.trash;
+  private readonly trashButton = viewChild.required(TrashButton);
   private readonly snackBar = inject(MatSnackBar);
   private readonly dialog = inject(MatDialog);
   protected readonly language = inject(LanguageService);
@@ -163,13 +175,18 @@ export class NewsListPage {
   }
 
   private async performBulkDelete(): Promise<void> {
+    const labels = this.language.t().bulkSelection;
     const ids = [...this.selectedIds()];
-    try {
-      await Promise.all(ids.map((id) => this.newsItemService.delete(id)));
-      this.clearSelection();
-    } catch {
-      const labels = this.language.t().bulkSelection;
+    const failed = await bulkRemove(ids, (id) => this.newsItemService.delete(id));
+    this.selectedIds.set(new Set(failed));
+    if (failed.length > 0) {
       this.snackBar.open(labels.actionFailedNotice, labels.actionFailedDismiss);
+      return;
     }
+    this.snackBar.open(labels.movedToTrashNotice(ids.length), labels.actionFailedDismiss, {
+      duration: 6000,
+    });
+    // The toolbar that held the focus is gone now.
+    this.trashButton().focus();
   }
 }

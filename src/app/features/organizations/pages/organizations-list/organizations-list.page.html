@@ -57,6 +57,7 @@
       <button mat-flat-button type="button" data-testid="add-button" (click)="openCreate()">
         {{ language.t().organizations.organizationsList.addButton }}
       </button>
+      <app-trash-button [store]="trash" />
     </div>
 
     @if (selectedCount() > 0) {

@@ -52,7 +52,17 @@
           </button>
         }
       </div>
+      <app-trash-button [store]="trash" />
     </div>
+
+    @if (selectedCount() > 0) {
+      <app-selection-toolbar
+        class="mb-6 block"
+        [selectedCount]="selectedCount()"
+        (deleteRequested)="requestBulkDelete()"
+        (clearRequested)="clearSelection()"
+      />
+    }
 
     @for (specialty of visibleSpecialties(); track specialty) {
       <section [attr.data-testid]="'specialty-section-' + specialty" class="mb-10">
@@ -85,6 +95,8 @@
               >
                 <app-professional-card
                   [professional]="professional"
+                  [selected]="isSelected(professional.id)"
+                  (selectionToggled)="toggleSelection(professional.id)"
                   (editRequested)="openEdit($event)"
                   (translateRequested)="openTranslate($event)"
                 />

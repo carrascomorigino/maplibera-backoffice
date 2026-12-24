@@ -1,4 +1,5 @@
 import { computed, signal } from '@angular/core';
+import { FakeTrash } from '../../../shared/testing/fake-trash';
 import { Section, SectionStatus } from '../models/section.model';
 import { ContentLanguage } from '../models/content-language.model';
 import { SectionTranslationInput } from '../services/section.service';
@@ -26,6 +27,8 @@ export function makeSection(overrides: Partial<Section> = {}): Section {
  * server-side and is covered by the backend's own tests, not here.
  */
 export class FakeSectionService {
+  readonly trash = new FakeTrash();
+
   /** Ids the test marks as having a write in flight; drives `isPending`. */
   readonly pendingIds = signal<ReadonlySet<string>>(new Set());
   isPending = (id: string): boolean => this.pendingIds().has(id);

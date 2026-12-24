@@ -1,0 +1,66 @@
+<h2 mat-dialog-title class="uppercase">{{ language.t().trash.title }}</h2>
+<!-- Outside the scrolling content, so a result is visible from any row. -->
+<div class="px-6 pt-4 text-sm">
+  <p class="mb-3 text-ink-600">{{ language.t().trash.help }}</p>
+  <p data-testid="trash-notice" role="status" class="text-emerald-700" [class.mb-3]="notice()">
+    {{ notice() }}
+  </p>
+  @if (error()) {
+    <p data-testid="trash-error" role="alert" class="mb-3 text-red-700">{{ error() }}</p>
+  }
+</div>
+<mat-dialog-content>
+  @switch (loadState()) {
+    @case ('loading') {
+      <mat-progress-spinner
+        data-testid="trash-loading"
+        mode="indeterminate"
+        diameter="32"
+        [attr.aria-label]="language.t().trash.loadingLabel"
+      />
+    }
+    @case ('failed') {
+      <p data-testid="trash-load-failed" role="alert" class="mb-3 text-sm text-red-700">
+        {{ language.t().trash.loadFailedError }}
+      </p>
+      <button mat-stroked-button type="button" data-testid="trash-retry" (click)="retry()">
+        {{ language.t().trash.retryButton }}
+      </button>
+    }
+    @case ('ready') {
+      <ul class="divide-y divide-ink-100">
+        @for (item of store.items(); track item.id) {
+          <li data-testid="trash-item" class="flex items-center justify-between gap-4 py-3">
+            <div class="min-w-0">
+              <p class="break-words font-medium text-ink-900">{{ titleOf(item) }}</p>
+              <p class="text-xs text-ink-600">
+                {{ language.t().trash.statusLabels[item.status] }} · {{ removedOn(item) }}
+              </p>
+            </div>
+            <button
+              mat-stroked-button
+              type="button"
+              class="shrink-0"
+              data-testid="trash-restore"
+              [disabled]="store.isPending(item.id)"
+              disabledInteractive
+              [attr.aria-label]="language.t().trash.restoreAria(titleOf(item))"
+              (click)="restore(item)"
+            >
+              {{ language.t().trash.restoreButton }}
+            </button>
+          </li>
+        } @empty {
+          <li data-testid="trash-empty" class="py-6 text-center text-ink-600">
+            {{ language.t().trash.emptyState }}
+          </li>
+        }
+      </ul>
+    }
+  }
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-flat-button type="button" data-testid="trash-close" mat-dialog-close>
+    {{ language.t().trash.closeButton }}
+  </button>
+</mat-dialog-actions>

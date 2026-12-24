@@ -1,6 +1,8 @@
 import { TestBed } from '@angular/core/testing';
 import { CdkDragDrop, CdkDropList } from '@angular/cdk/drag-drop';
+import { MatDialog } from '@angular/material/dialog';
 import { MatSnackBar } from '@angular/material/snack-bar';
+import { of } from 'rxjs';
 import { ProfessionalsListPage } from './professionals-list.page';
 import { ProfessionalService } from '../../services/professional.service';
 import { TranslationSuggestionService } from '../../../../shared/services/translation-suggestion.service';
@@ -149,5 +151,37 @@ describe('ProfessionalsListPage', () => {
     fixture.detectChanges();
 
     expect(fixture.nativeElement.querySelector('app-professional-form-drawer')).toBeNull();
+  });
+
+  describe('bulk selection', () => {
+    async function removeSelected(confirmed: boolean) {
+      const professional = professionalFixture('nutritionist', 'a');
+      service.seed([professional]);
+      const fixture = createFixture();
+      vi.spyOn(TestBed.inject(MatDialog), 'open').mockReturnValue({
+        afterClosed: () => of(confirmed),
+      } as ReturnType<MatDialog['open']>);
+      const root = fixture.nativeElement as HTMLElement;
+
+      root.querySelector<HTMLInputElement>('[data-testid="select-checkbox"] input')!.click();
+      fixture.detectChanges();
+      root.querySelector<HTMLButtonElement>('[data-testid="bulk-delete-button"]')!.click();
+      await fixture.whenStable();
+      return { professional, root };
+    }
+
+    it('moves the selected professional to the trash after confirming', async () => {
+      const { professional, root } = await removeSelected(true);
+
+      expect(service.delete).toHaveBeenCalledWith(professional.id);
+      expect(root.querySelector('[data-testid="bulk-delete-button"]')).toBeNull();
+      expect(root.querySelector('app-professional-card')).toBeNull();
+    });
+
+    it('removes nothing when the dialog is cancelled', async () => {
+      await removeSelected(false);
+
+      expect(service.delete).not.toHaveBeenCalled();
+    });
   });
 });

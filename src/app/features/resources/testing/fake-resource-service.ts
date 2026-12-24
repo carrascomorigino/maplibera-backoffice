@@ -1,4 +1,5 @@
 import { computed, signal } from '@angular/core';
+import { FakeTrash } from '../../../shared/testing/fake-trash';
 import {
   RESOURCE_CATEGORIES,
   Resource,
@@ -29,6 +30,8 @@ export function makeResource(overrides: Partial<Resource> = {}): Resource {
 
 /** Component-level test double for ResourceService — see FakeSectionService for rationale. */
 export class FakeResourceService {
+  readonly trash = new FakeTrash();
+
   /** Ids the test marks as having a write in flight; drives `isPending`. */
   readonly pendingIds = signal<ReadonlySet<string>>(new Set());
   isPending = (id: string): boolean => this.pendingIds().has(id);

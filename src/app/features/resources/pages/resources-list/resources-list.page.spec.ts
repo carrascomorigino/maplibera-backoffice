@@ -119,8 +119,7 @@ describe('ResourcesListPage', () => {
       container: { data: [a, b, c] as Resource[] },
     } as unknown as CdkDragDrop<Resource[]>;
     fixture.componentInstance.onDrop('nutrition', event);
-    await Promise.resolve();
-    await Promise.resolve();
+    await new Promise((resolve) => setTimeout(resolve));
 
     const bySlug = new Map(service.resources().map((r) => [r.slug, r.order]));
     expect(bySlug.get('b')).toBe(0);
@@ -156,8 +155,7 @@ describe('ResourcesListPage', () => {
 
       fixture.componentInstance['toggleSelection'](a.id);
       fixture.componentInstance['requestBulkDelete']();
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.delete).toHaveBeenCalledWith(a.id);
       expect(fixture.componentInstance['selectedCount']()).toBe(0);

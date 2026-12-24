@@ -85,17 +85,40 @@ export const es: Translations = {
   bulkSelection: {
     itemCheckboxAria: (itemLabel) => `Seleccionar ${itemLabel}`,
     selectedCountLabel: (count) => (count === 1 ? '1 seleccionado' : `${count} seleccionados`),
-    deleteSelectedButton: 'Eliminar seleccionados',
+    deleteSelectedButton: 'Mover a la papelera',
     clearSelectionButton: 'Quitar selección',
-    deleteConfirmTitle: 'Eliminar elementos seleccionados',
+    deleteConfirmTitle: 'Mover a la papelera',
     deleteConfirmMessage: (count) =>
       count === 1
-        ? '¿Eliminar el elemento seleccionado? Esta acción no se puede deshacer.'
-        : `¿Eliminar los ${count} elementos seleccionados? Esta acción no se puede deshacer.`,
-    deleteConfirmConfirmButton: 'Eliminar',
+        ? '¿Mover el elemento seleccionado a la papelera? La app deja de mostrarlo. Se puede restaurar después.'
+        : `¿Mover los ${count} elementos seleccionados a la papelera? La app deja de mostrarlos. Se pueden restaurar después.`,
+    deleteConfirmConfirmButton: 'Mover a la papelera',
     deleteConfirmCancelButton: 'Cancelar',
+    movedToTrashNotice: (count) =>
+      count === 1
+        ? '1 elemento movido a la papelera.'
+        : `${count} elementos movidos a la papelera.`,
     actionFailedNotice: 'Algo salió mal. Intentá de nuevo.',
     actionFailedDismiss: 'Cerrar',
+  },
+  trash: {
+    openButton: 'Papelera',
+    title: 'Papelera',
+    help: 'La app no muestra estos elementos. Al restaurar uno, vuelve con el estado que tenía: si estaba publicado, la app lo muestra otra vez.',
+    loadingLabel: 'Cargando la papelera',
+    emptyState: 'La papelera está vacía.',
+    statusLabels: { draft: 'Borrador', published: 'Publicado', paused: 'Pausado' },
+    removedOn: (date) => `Quitado el ${date}`,
+    restoreButton: 'Restaurar',
+    restoreAria: (itemTitle) => `Restaurar ${itemTitle}`,
+    restoredNotice: (itemTitle) => `"${itemTitle}" volvió a la lista.`,
+    notInTrashError: 'Este elemento ya no está en la papelera. Las listas ya están al día.',
+    slugTakenError: (slug) =>
+      `Otro elemento usa ahora el slug "${slug}". Hay que cambiar ese slug antes de restaurar este elemento.`,
+    restoreFailedError: 'No se pudo restaurar el elemento. Intentá de nuevo.',
+    loadFailedError: 'No se pudo cargar la papelera.',
+    retryButton: 'Reintentar',
+    closeButton: 'Cerrar',
   },
   dashboard: {
     heading: 'Panel',

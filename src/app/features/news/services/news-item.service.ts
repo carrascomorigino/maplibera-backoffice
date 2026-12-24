@@ -3,6 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { API_BASE_URL } from '../../../core/http/api-base-url.token';
 import { firstValueFrom } from 'rxjs';
 import { PendingIds } from '../../../shared/utils/pending-ids';
+import { TrashBin } from '../../../shared/utils/trash-bin';
 import { NewsCategory, NewsItem, NewsStatus, NewsTranslation } from '../models/news-item.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
@@ -31,6 +32,14 @@ export class NewsItemService {
   private readonly pending = new PendingIds();
 
   private readonly state = signal<NewsItem[]>([]);
+
+  /** Removed items. `delete` sends an item here; restoring one puts it back in the list. */
+  readonly trash = new TrashBin<NewsItem>(
+    this.http,
+    this.baseUrl,
+    (item) => this.state.update((items) => [...items, item]),
+    () => this.refresh(),
+  );
 
   readonly items = computed(() =>
     [...this.state()].sort((a, b) => {
