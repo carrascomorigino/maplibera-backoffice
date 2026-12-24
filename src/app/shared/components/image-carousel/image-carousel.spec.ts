@@ -86,8 +86,22 @@ describe('ImageCarousel', () => {
     fixture.detectChanges();
 
     expect(dots[1].style.opacity).toBe('1');
+    expect(dots[1].getAttribute('aria-current')).toBe('true');
+    expect(dots[0].hasAttribute('aria-current')).toBe(false);
     expect(dots[0].style.opacity).toBe('0.7');
     expect(Element.prototype.scrollIntoView).toHaveBeenCalled();
+  });
+
+  it('lets the keyboard reach the scroll track, and gives it a name', () => {
+    const fixture = createFixture([
+      { url: 'https://example.com/a.jpg' },
+      { url: 'https://example.com/b.jpg' },
+    ]);
+
+    const track = fixture.nativeElement.querySelector('[data-testid="carousel-track"]');
+    expect(track.getAttribute('tabindex')).toBe('0');
+    expect(track.getAttribute('role')).toBe('group');
+    expect(track.getAttribute('aria-label')).toBe(language.t().imageCarousel.trackAria);
   });
 
   it('renders previous/next buttons, disabled at the boundaries', () => {

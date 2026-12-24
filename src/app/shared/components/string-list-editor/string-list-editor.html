@@ -13,6 +13,7 @@
           <input
             matInput
             data-testid="string-list-row-input"
+            [attr.aria-label]="label() ? label() + ' ' + ($index + 1) : null"
             [formControl]="row"
             [maxlength]="rowMaxLength() ?? null"
             (blur)="onBlur()"

@@ -69,10 +69,16 @@ export class ResourceCard {
   /** Locks the card while a save or delete for this item is in flight. */
   protected readonly busy = computed(() => this.resourceService.isPending(this.resource().id));
   readonly selected = input<boolean>(false);
+  /** First and last inside its own group, so the moves that do nothing are off. */
+  readonly isFirst = input<boolean>(false);
+  readonly isLast = input<boolean>(false);
 
   readonly editRequested = output<ResourceEditRequestedEvent>();
   readonly translateRequested = output<ResourceTranslateRequestedEvent>();
   readonly selectionToggled = output<void>();
+  readonly moveToTopRequested = output<void>();
+  readonly moveUpRequested = output<void>();
+  readonly moveDownRequested = output<void>();
 
   private readonly _selectedLanguage = signal<ContentLanguage | undefined>(undefined);
 

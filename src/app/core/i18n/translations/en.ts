@@ -36,6 +36,7 @@ export const en: Translations = {
   languageTags: {
     untranslatedAria: (languageName) => `${languageName} not translated yet`,
     needsUpdateAria: (languageName) => `${languageName} needs updating`,
+    removeAria: (languageName) => `Remove translation: ${languageName}`,
     removeConfirmTitle: 'Remove translation',
     removeConfirmMessage: (languageName) =>
       `Remove the ${languageName} translation? Its content in that language will be lost.`,
@@ -78,6 +79,7 @@ export const en: Translations = {
     goToImageAria: (index) => `Go to image ${index}`,
     previousImageAria: 'Previous image',
     nextImageAria: 'Next image',
+    trackAria: 'Images',
   },
   fieldLimits: {
     charactersRemaining: (count) =>
@@ -147,8 +149,7 @@ export const en: Translations = {
       noLabel: 'No',
       allOfTheAbove: 'All of the above',
       noneOfTheAbove: 'None of the above',
-      reorderAriaLabel: (title) =>
-        `Reorder ${title}. Press space to lift, arrow keys to move, space to drop.`,
+      reorderAriaLabel: (title) => `${title}, can be dragged to reorder`,
       countryAvailabilityIndicator: (countries) => `Availability: ${countries}`,
       countryAvailabilityWorldwide: 'worldwide',
       filterAllLabel: 'All',
@@ -242,8 +243,10 @@ export const en: Translations = {
       editButton: 'Edit',
       publishAction: 'Publish',
       pauseAction: 'Pause',
-      reorderAriaLabel: (title) =>
-        `Reorder ${title}. Press space to lift, arrow keys to move, space to drop.`,
+      reorderAriaLabel: (title) => `${title}, can be dragged to reorder`,
+      moveToTopAriaLabel: (slug) => `Move ${slug} to top`,
+      moveUpAriaLabel: (slug) => `Move ${slug} up`,
+      moveDownAriaLabel: (slug) => `Move ${slug} down`,
     },
     resourceForm: {
       editHeading: (category) => `Edit resource: ${category}`,
@@ -389,8 +392,7 @@ export const en: Translations = {
       typeBadgeCampaign: 'Campaign',
       typeBadgeCertification: 'Certification',
       scopeGlobalLabel: 'Global',
-      reorderAriaLabel: (slug) =>
-        `Reorder ${slug}. Press space to lift, arrow keys to move, space to drop.`,
+      reorderAriaLabel: (slug) => `${slug}, can be dragged to reorder`,
       moveToTopAriaLabel: (slug) => `Move ${slug} to top`,
       moveUpAriaLabel: (slug) => `Move ${slug} up`,
       moveDownAriaLabel: (slug) => `Move ${slug} down`,
@@ -485,8 +487,7 @@ export const en: Translations = {
       publishAction: 'Publish',
       pauseAction: 'Pause',
       sourceLink: (date) => `Source of ${date}`,
-      reorderAriaLabel: (slug) =>
-        `Reorder ${slug}. Press space to lift, arrow keys to move, space to drop.`,
+      reorderAriaLabel: (slug) => `${slug}, can be dragged to reorder`,
       moveToTopAriaLabel: (slug) => `Move ${slug} to top`,
       moveUpAriaLabel: (slug) => `Move ${slug} up`,
       moveDownAriaLabel: (slug) => `Move ${slug} down`,
@@ -554,8 +555,10 @@ export const en: Translations = {
       specialtyBadgeDentist: 'Dentist',
       specialtyBadgeCoach: 'Coach',
       scopeGlobalLabel: 'Global',
-      reorderAriaLabel: (slug) =>
-        `Reorder ${slug}. Press space to lift, arrow keys to move, space to drop.`,
+      reorderAriaLabel: (slug) => `${slug}, can be dragged to reorder`,
+      moveToTopAriaLabel: (slug) => `Move ${slug} to top`,
+      moveUpAriaLabel: (slug) => `Move ${slug} up`,
+      moveDownAriaLabel: (slug) => `Move ${slug} down`,
       photoAlt: (name) => (name ? `Photo of ${name}` : 'Professional photo'),
       contactLinkWebsiteAria: 'Website',
       contactLinkInstagramAria: 'Instagram',

@@ -1,6 +1,7 @@
 import {
   ChangeDetectionStrategy,
   Component,
+  Injector,
   computed,
   effect,
   inject,
@@ -30,6 +31,7 @@ import { ConfirmDialog } from '../../../../shared/components/confirm-dialog/conf
 import { SelectionToolbar } from '../../../../shared/components/selection-toolbar/selection-toolbar';
 import { InfiniteScrollDirective } from '../../../../shared/directives/infinite-scroll.directive';
 import { moveDown, moveToTop, moveUp } from '../../../../shared/utils/list-reorder';
+import { rememberFocus } from '../../../../shared/utils/remember-focus';
 
 type DrawerContext =
   | { mode: 'create' }
@@ -71,6 +73,7 @@ export class SectionsListPage {
   private readonly trashButton = viewChild.required(TrashButton);
   private readonly snackBar = inject(MatSnackBar);
   private readonly dialog = inject(MatDialog);
+  private readonly injector = inject(Injector);
   protected readonly language = inject(LanguageService);
 
   protected readonly sections = this.sectionService.sections;
@@ -171,7 +174,7 @@ export class SectionsListPage {
       this.sections().map((section) => section.id),
       id,
     );
-    this.sectionService.reorder(ids).catch(() => this.notifyReorderFailed());
+    this.saveMove(ids);
   }
 
   protected onMoveUp(id: string): void {
@@ -179,7 +182,7 @@ export class SectionsListPage {
       this.sections().map((section) => section.id),
       id,
     );
-    this.sectionService.reorder(ids).catch(() => this.notifyReorderFailed());
+    this.saveMove(ids);
   }
 
   protected onMoveDown(id: string): void {
@@ -187,7 +190,15 @@ export class SectionsListPage {
       this.sections().map((section) => section.id),
       id,
     );
-    this.sectionService.reorder(ids).catch(() => this.notifyReorderFailed());
+    this.saveMove(ids);
+  }
+
+  private saveMove(ids: string[]): void {
+    const restoreFocus = rememberFocus(this.injector);
+    void this.sectionService
+      .reorder(ids)
+      .catch(() => this.notifyReorderFailed())
+      .then(restoreFocus);
   }
 
   protected onNearEnd(): void {

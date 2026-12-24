@@ -120,7 +120,11 @@
       <label data-testid="description-label" class="mb-1 block text-sm font-medium text-ink-700">
         {{ language.t().news.newsForm.descriptionLabel }}
       </label>
-      <app-markdown-editor formControlName="description" [maxLength]="descriptionMaxLength" />
+      <app-markdown-editor
+        formControlName="description"
+        [maxLength]="descriptionMaxLength"
+        [label]="language.t().news.newsForm.descriptionLabel"
+      />
     </div>
 
     <app-image-gallery-input
@@ -167,6 +171,7 @@
         [addButtonLabel]="
           language.t().stringListEditor.addRowButton(language.t().news.newsForm.sourceLinksLabel)
         "
+        [label]="language.t().news.newsForm.sourceLinksLabel"
       />
     </div>
 

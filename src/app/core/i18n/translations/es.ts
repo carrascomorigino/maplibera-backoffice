@@ -36,6 +36,7 @@ export const es: Translations = {
   languageTags: {
     untranslatedAria: (languageName) => `${languageName} sin traducir`,
     needsUpdateAria: (languageName) => `${languageName} necesita actualizarse`,
+    removeAria: (languageName) => `Quitar traducción: ${languageName}`,
     removeConfirmTitle: 'Quitar traducción',
     removeConfirmMessage: (languageName) =>
       `¿Quitar la traducción en ${languageName}? Se perderá el contenido en ese idioma.`,
@@ -78,6 +79,7 @@ export const es: Translations = {
     goToImageAria: (index) => `Ir a la imagen ${index}`,
     previousImageAria: 'Imagen anterior',
     nextImageAria: 'Imagen siguiente',
+    trackAria: 'Imágenes',
   },
   fieldLimits: {
     charactersRemaining: (count) =>
@@ -149,8 +151,7 @@ export const es: Translations = {
       noLabel: 'No',
       allOfTheAbove: 'Todas las anteriores',
       noneOfTheAbove: 'Ninguna de las anteriores',
-      reorderAriaLabel: (title) =>
-        `Reordenar ${title}. Presioná espacio para levantar, flechas para mover, espacio para soltar.`,
+      reorderAriaLabel: (title) => `${title}, se puede arrastrar para reordenar`,
       countryAvailabilityIndicator: (countries) => `Disponibilidad: ${countries}`,
       countryAvailabilityWorldwide: 'mundial',
       filterAllLabel: 'Todas',
@@ -244,8 +245,10 @@ export const es: Translations = {
       editButton: 'Editar',
       publishAction: 'Publicar',
       pauseAction: 'Pausar',
-      reorderAriaLabel: (title) =>
-        `Reordenar ${title}. Presioná espacio para levantar, flechas para mover, espacio para soltar.`,
+      reorderAriaLabel: (title) => `${title}, se puede arrastrar para reordenar`,
+      moveToTopAriaLabel: (slug) => `Mover ${slug} al principio`,
+      moveUpAriaLabel: (slug) => `Mover ${slug} hacia arriba`,
+      moveDownAriaLabel: (slug) => `Mover ${slug} hacia abajo`,
     },
     resourceForm: {
       editHeading: (category) => `Editar recurso: ${category}`,
@@ -391,8 +394,7 @@ export const es: Translations = {
       typeBadgeCampaign: 'Campaña',
       typeBadgeCertification: 'Certificación',
       scopeGlobalLabel: 'Global',
-      reorderAriaLabel: (slug) =>
-        `Reordenar ${slug}. Presioná espacio para levantar, flechas para mover, espacio para soltar.`,
+      reorderAriaLabel: (slug) => `${slug}, se puede arrastrar para reordenar`,
       moveToTopAriaLabel: (slug) => `Mover ${slug} al principio`,
       moveUpAriaLabel: (slug) => `Mover ${slug} hacia arriba`,
       moveDownAriaLabel: (slug) => `Mover ${slug} hacia abajo`,
@@ -487,8 +489,7 @@ export const es: Translations = {
       publishAction: 'Publicar',
       pauseAction: 'Pausar',
       sourceLink: (date) => `Fuente del ${date}`,
-      reorderAriaLabel: (slug) =>
-        `Reordenar ${slug}. Presioná espacio para levantar, flechas para mover, espacio para soltar.`,
+      reorderAriaLabel: (slug) => `${slug}, se puede arrastrar para reordenar`,
       moveToTopAriaLabel: (slug) => `Mover ${slug} al principio`,
       moveUpAriaLabel: (slug) => `Mover ${slug} hacia arriba`,
       moveDownAriaLabel: (slug) => `Mover ${slug} hacia abajo`,
@@ -556,8 +557,10 @@ export const es: Translations = {
       specialtyBadgeDentist: 'Dentista',
       specialtyBadgeCoach: 'Coach',
       scopeGlobalLabel: 'Global',
-      reorderAriaLabel: (slug) =>
-        `Reordenar ${slug}. Presioná espacio para levantar, flechas para mover, espacio para soltar.`,
+      reorderAriaLabel: (slug) => `${slug}, se puede arrastrar para reordenar`,
+      moveToTopAriaLabel: (slug) => `Mover ${slug} al principio`,
+      moveUpAriaLabel: (slug) => `Mover ${slug} hacia arriba`,
+      moveDownAriaLabel: (slug) => `Mover ${slug} hacia abajo`,
       photoAlt: (name) => (name ? `Foto de ${name}` : 'Foto del profesional'),
       contactLinkWebsiteAria: 'Sitio web',
       contactLinkInstagramAria: 'Instagram',
