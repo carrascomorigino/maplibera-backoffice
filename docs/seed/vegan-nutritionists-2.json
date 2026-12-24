@@ -1,0 +1,237 @@
+[
+  {
+    "slug": "abraham-lopez-moreno",
+    "specialty": "nutritionist",
+    "scopeType": "global",
+    "countryCode": "MX",
+    "licenseNumber": "Cédula profesional 15604012",
+    "dietarySpecialties": [
+      "Nutrición vegana",
+      "Nutrición deportiva"
+    ],
+    "contactLinks": {
+      "website": "https://nutriologovegano.com/",
+      "instagram": "https://www.instagram.com/abrahamlopeznutricion"
+    },
+    "images": [],
+    "es": {
+      "name": "Abraham López-Moreno",
+      "credentialsTitle": "Nutriólogo, cédula 15604012",
+      "bio": "Nutriólogo de México que atiende en línea. Ofrece programas de alimentación y entrenamiento para personas veganas, vegetarianas o que quieren reducir los productos animales."
+    },
+    "en": {
+      "name": "Abraham López-Moreno",
+      "credentialsTitle": "Nutritionist, licence 15604012",
+      "bio": "Nutritionist from Mexico working online. He offers nutrition and training programmes for vegans, vegetarians and people who want to eat fewer animal products."
+    },
+    "meta": {
+      "scope": "MX",
+      "countries": [
+        "MX"
+      ],
+      "officialUrl": "https://nutriologovegano.com/",
+      "sources": [
+        "https://nutriologovegano.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "He offers a service for vegans; he also serves people who are not vegan.",
+      "claims": [
+        {
+          "claim": "Serves vegans and vegetarians",
+          "quote": "Ya seas vegano, vegetariano o simplemente quieras reducir",
+          "source": "https://nutriologovegano.com/"
+        },
+        {
+          "claim": "Licence number",
+          "quote": "Cédula prof. 15604012",
+          "source": "https://nutriologovegano.com/"
+        }
+      ],
+      "imageCredits": [],
+      "unverified": [
+        "License number read on the professional’s own site, not checked in an official register; current standing not confirmed",
+        "His site also sells plans that include animal products."
+      ],
+      "licenseSource": "https://nutriologovegano.com/",
+      "licenseCheckedInRegister": false
+    }
+  },
+  {
+    "slug": "suriel-aceves",
+    "specialty": "nutritionist",
+    "scopeType": "global",
+    "countryCode": "MX",
+    "licenseNumber": "Cédula profesional 13993865",
+    "dietarySpecialties": [
+      "Nutrición vegana",
+      "Nutrición vegetariana"
+    ],
+    "contactLinks": {
+      "website": "https://nutricionconplantas.com/",
+      "instagram": "https://www.instagram.com/nutricionconplantas/"
+    },
+    "images": [],
+    "es": {
+      "name": "Suriel Aceves",
+      "credentialsTitle": "Licenciado en Nutrición, cédula 13993865",
+      "bio": "Nutriólogo de México, en Ciudad de México. Dice que promueve la alimentación basada en plantas para la salud, los derechos de los animales y la sostenibilidad. Ofrece consulta en línea para dietas vegetarianas y veganas (15 a 49 años)."
+    },
+    "en": {
+      "name": "Suriel Aceves",
+      "credentialsTitle": "Nutritionist, licence 13993865",
+      "bio": "Nutritionist in Mexico City. He says he promotes plant-based eating for health, animal rights and sustainability. He offers online consultations for vegetarian and vegan diets (ages 15 to 49)."
+    },
+    "meta": {
+      "scope": "MX",
+      "countries": [
+        "MX"
+      ],
+      "officialUrl": "https://nutricionconplantas.com/sobre-mi/",
+      "sources": [
+        "https://nutricionconplantas.com/sobre-mi/",
+        "https://nutricionconplantas.com/servicios/",
+        "https://nutricionconplantas.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "His own text names animal rights and veganism, and he serves vegans.",
+      "claims": [
+        {
+          "claim": "Names animal rights",
+          "quote": "defender los derechos de los animales",
+          "source": "https://nutricionconplantas.com/sobre-mi/"
+        },
+        {
+          "claim": "Serves people with vegan diets",
+          "quote": "Estás en transición al veganismo",
+          "source": "https://nutricionconplantas.com/servicios/"
+        }
+      ],
+      "imageCredits": [],
+      "unverified": [
+        "License number read on the professional’s own site, not checked in an official register; current standing not confirmed",
+        "Full name on his page: Suriel Mellado Aceves. Use it to look for the license in the register."
+      ],
+      "licenseSource": "https://nutricionconplantas.com/sobre-mi/",
+      "licenseCheckedInRegister": false
+    }
+  },
+  {
+    "slug": "patricia-ortega",
+    "specialty": "nutritionist",
+    "scopeType": "global",
+    "countryCode": "ES",
+    "licenseNumber": "IB00413",
+    "dietarySpecialties": [
+      "Nutrición vegana",
+      "Nutrición vegetariana",
+      "Salud digestiva"
+    ],
+    "contactLinks": {
+      "website": "https://patriciaorteganutricion.com/",
+      "instagram": "https://www.instagram.com/patriortega_nutricion/"
+    },
+    "images": [],
+    "es": {
+      "name": "Patricia Ortega",
+      "credentialsTitle": "Dietista-nutricionista, colegiada IB00413",
+      "bio": "Dietista-nutricionista de España especializada en alimentación vegetariana y vegana y en salud digestiva. Ofrece consulta en línea."
+    },
+    "en": {
+      "name": "Patricia Ortega",
+      "credentialsTitle": "Dietitian-nutritionist, registration IB00413",
+      "bio": "Dietitian-nutritionist from Spain specialised in vegetarian and vegan diets and in digestive health. She offers online consultations."
+    },
+    "meta": {
+      "scope": "ES",
+      "countries": [
+        "ES"
+      ],
+      "officialUrl": "https://patriciaorteganutricion.com/patri-ortega-nutricionista-vegetariana/",
+      "sources": [
+        "https://patriciaorteganutricion.com/patri-ortega-nutricionista-vegetariana/",
+        "https://patriciaorteganutricion.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "She offers a service for vegan diets; she does not say that she is vegan.",
+      "claims": [
+        {
+          "claim": "Specialised in vegetarian diets",
+          "quote": "especializada en alimentación vegetariana y salud digestiva",
+          "source": "https://patriciaorteganutricion.com/patri-ortega-nutricionista-vegetariana/"
+        },
+        {
+          "claim": "Registration number",
+          "quote": "número de colegiada IB00413",
+          "source": "https://patriciaorteganutricion.com/patri-ortega-nutricionista-vegetariana/"
+        },
+        {
+          "claim": "Vegetarian and vegan specialty",
+          "quote": "especializada en alimentación vegetariana y vegana",
+          "source": "https://patriciaorteganutricion.com/patri-ortega-nutricionista-vegetariana/"
+        }
+      ],
+      "imageCredits": [],
+      "unverified": [
+        "License number read on the professional’s own site, not checked in an official register; current standing not confirmed",
+        "Her own page says that she is vegetarian, not vegan; she serves vegan people."
+      ],
+      "licenseSource": "https://patriciaorteganutricion.com/patri-ortega-nutricionista-vegetariana/",
+      "licenseCheckedInRegister": false
+    }
+  },
+  {
+    "slug": "sarai-alonso",
+    "specialty": "nutritionist",
+    "scopeType": "global",
+    "countryCode": "ES",
+    "licenseNumber": "MAD00719",
+    "dietarySpecialties": [
+      "Nutrición vegana",
+      "Nutrición vegetariana"
+    ],
+    "contactLinks": {
+      "website": "https://saraialonso.com/especialidades/veganismo-y-vegetarianismo/"
+    },
+    "images": [],
+    "es": {
+      "name": "Sarai Alonso",
+      "credentialsTitle": "Nutricionista, colegiada MAD00719",
+      "bio": "Nutricionista de Madrid con consulta presencial y en línea. Su equipo ofrece planes para dietas veganas y vegetarianas. La consulta también atiende otros temas."
+    },
+    "en": {
+      "name": "Sarai Alonso",
+      "credentialsTitle": "Nutritionist, registration MAD00719",
+      "bio": "Nutritionist in Madrid with in-person and online consultations. Her team offers plans for vegan and vegetarian diets. The practice also covers other topics."
+    },
+    "meta": {
+      "scope": "ES",
+      "countries": [
+        "ES"
+      ],
+      "officialUrl": "https://saraialonso.com/especialidades/veganismo-y-vegetarianismo/",
+      "sources": [
+        "https://saraialonso.com/especialidades/veganismo-y-vegetarianismo/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "A service for vegans inside a general practice; she does not say that she is vegan.",
+      "claims": [
+        {
+          "claim": "Online sessions and vegan plans",
+          "quote": "Planes veganos y vegetarianos adaptados",
+          "source": "https://saraialonso.com/especialidades/veganismo-y-vegetarianismo/"
+        },
+        {
+          "claim": "Registration number",
+          "quote": "Nutricionista colegiada: MAD00719",
+          "source": "https://saraialonso.com/especialidades/veganismo-y-vegetarianismo/"
+        }
+      ],
+      "imageCredits": [],
+      "unverified": [
+        "License number read on the professional’s own site, not checked in an official register; current standing not confirmed"
+      ],
+      "licenseSource": "https://saraialonso.com/especialidades/veganismo-y-vegetarianismo/",
+      "licenseCheckedInRegister": false
+    }
+  }
+]

@@ -1,0 +1,1001 @@
+[
+  {
+    "category": "apps",
+    "slug": "veganicapp",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id6741021999",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.batatalabs.veganicapp",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/c7/50/55c75061-58fd-2b7e-5449-54561a5328a7/01_spot_pim.png/320x480bb.jpg",
+        "description": "Imagen oficial de la app Veganicapp"
+      }
+    ],
+    "es": {
+      "title": "Veganicapp: escáner vegano",
+      "shortDescription": "App para escanear ingredientes o códigos de barras y ver si un producto es apto para veganos. Incluye una guía de restaurantes y tiendas veganas. Gratis, con versión Premium."
+    },
+    "en": {
+      "title": "Veganicapp: vegan scanner",
+      "shortDescription": "App to scan ingredients or barcodes and check whether a product suits vegans. It includes a guide to vegan restaurants and shops. Free, with a Premium version."
+    },
+    "meta": {
+      "nameOnPage": "Veganicapp",
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://veganicapp.com/en/",
+      "sources": [
+        "https://apps.apple.com/pe/app/id6741021999",
+        "https://play.google.com/store/apps/details?id=com.batatalabs.veganicapp&hl=es&gl=PE",
+        "https://veganicapp.com/en/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It checks products for animal ingredients and helps find vegan places.",
+      "claims": [
+        {
+          "claim": "Checks which products suit vegans",
+          "quote": "verifica al instante cuáles son aptos para ti",
+          "source": "https://apps.apple.com/pe/app/id6741021999"
+        }
+      ],
+      "worksInPeru": true,
+      "languages": [
+        "es",
+        "en"
+      ],
+      "price": "Free, optional Premium",
+      "lastUpdate": "2026-12-18",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/c7/50/55c75061-58fd-2b7e-5449-54561a5328a7/01_spot_pim.png/320x480bb.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id6741021999"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-24; the app was not installed or tested",
+        "Number of products and places for Peru",
+        "Language list: Apple says EN, the store text and site are Spanish"
+      ]
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "vegamecum",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id1141545691",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.vegamecum.android",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/e6/7f/1be67f07-3e84-d424-435b-7afb0670b9b5/iphone_1.png/320x480bb.jpg",
+        "description": "Imagen oficial de la app Vegamecum"
+      }
+    ],
+    "es": {
+      "title": "Vegamecum: recetas veganas",
+      "shortDescription": "Recetario vegano en español y otros idiomas, sin lácteos ni huevo, con menú semanal, lista de la compra y modo cocina. Gratis, con funciones Premium."
+    },
+    "en": {
+      "title": "Vegamecum: vegan recipes",
+      "shortDescription": "Vegan recipe book in Spanish and other languages, with no dairy or eggs, a weekly menu, a shopping list and a cooking mode. Free, with Premium features."
+    },
+    "meta": {
+      "nameOnPage": "Vegamecum",
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://vegamecum.com/",
+      "sources": [
+        "https://apps.apple.com/pe/app/id1141545691",
+        "https://play.google.com/store/apps/details?id=com.vegamecum.android&hl=es&gl=PE",
+        "https://vegamecum.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It helps to cook without animal ingredients.",
+      "claims": [
+        {
+          "claim": "Recipes have no dairy or egg",
+          "quote": "recetas 100% vegetales, sin lácteos ni huevo",
+          "source": "https://play.google.com/store/apps/details?id=com.vegamecum.android&hl=es&gl=PE"
+        }
+      ],
+      "worksInPeru": true,
+      "languages": [
+        "es",
+        "en",
+        "ca",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "price": "Free, optional Premium",
+      "lastUpdate": "2026-11-26",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/e6/7f/1be67f07-3e84-d424-435b-7afb0670b9b5/iphone_1.png/320x480bb.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id1141545691"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-24; the app was not installed or tested"
+      ]
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "321-vegan",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id6736880006",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.app321vegan.veganapp",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/61/c0/5f61c0c4-032a-2251-fb50-fc665e1aba79/1.png/320x480bb.jpg",
+        "description": "Imagen oficial de la app 321 Vegan"
+      }
+    ],
+    "es": {
+      "title": "321 Vegan: escáner y mapa",
+      "shortDescription": "App gratuita y de código abierto para escanear productos, consultar aditivos y marcas de cosméticos y buscar lugares veganos. Es un proyecto francés."
+    },
+    "en": {
+      "title": "321 Vegan: scanner and map",
+      "shortDescription": "Free, open source app to scan products, check additives and cosmetics brands and find vegan places. It is a French project."
+    },
+    "meta": {
+      "nameOnPage": "321 Vegan",
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.321vegan.fr/",
+      "sources": [
+        "https://apps.apple.com/pe/app/id6736880006",
+        "https://play.google.com/store/apps/details?id=com.app321vegan.veganapp&hl=es&gl=PE",
+        "https://www.321vegan.fr/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Made by and for vegans to avoid animal products.",
+      "claims": [
+        {
+          "claim": "Made by and for the vegan community",
+          "quote": "creada por y para la comunidad vegana",
+          "source": "https://play.google.com/store/apps/details?id=com.app321vegan.veganapp&hl=es&gl=PE"
+        }
+      ],
+      "worksInPeru": true,
+      "languages": [
+        "fr",
+        "es"
+      ],
+      "price": "Free",
+      "lastUpdate": "2026-12-23",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/61/c0/5f61c0c4-032a-2251-fb50-fc665e1aba79/1.png/320x480bb.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id6736880006"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-24; the app was not installed or tested",
+        "Product coverage in Peru",
+        "Spanish seen on the Google Play page; the App Store lists only French"
+      ]
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "comer-vegano-app",
+    "appStoreUrl": "https://apps.apple.com/pe/app/id6499199870",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=branded.m52a323482506488c9c47876f4c6e8425.comervegano",
+    "images": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/c3/38/68c3381d-3ba7-20af-3a4c-86d72a99cfb6/da3bcb92-99bf-4f26-ad27-4e69d867ca04_home_iphone55_1242x22081724957542083.png/392x696bb.png",
+        "description": "Imagen oficial de la app Comer Vegano"
+      }
+    ],
+    "es": {
+      "title": "Comer Vegano: recetas",
+      "shortDescription": "Recetas veganas escritas en español con tablas nutricionales y menús de un día. El contenido requiere suscripción."
+    },
+    "en": {
+      "title": "Comer Vegano: recipes",
+      "shortDescription": "Written vegan recipes in Spanish with nutrition tables and one-day menus. The content needs a subscription."
+    },
+    "meta": {
+      "nameOnPage": "Comer Vegano",
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://comervegano.mx/",
+      "sources": [
+        "https://apps.apple.com/pe/app/id6499199870",
+        "https://play.google.com/store/apps/details?id=branded.m52a323482506488c9c47876f4c6e8425.comervegano&hl=es&gl=PE",
+        "https://comervegano.mx/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Vegan recipes for daily cooking.",
+      "claims": [
+        {
+          "claim": "Vegan recipes with nutrition tables",
+          "quote": "recetas veganas escritas con sus tablas nutricionales",
+          "source": "https://apps.apple.com/pe/app/id6499199870"
+        }
+      ],
+      "worksInPeru": true,
+      "languages": [
+        "es"
+      ],
+      "price": "Free download, subscription",
+      "lastUpdate": "2026-10-26",
+      "imageCredits": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/c3/38/68c3381d-3ba7-20af-3a4c-86d72a99cfb6/da3bcb92-99bf-4f26-ad27-4e69d867ca04_home_iphone55_1242x22081724957542083.png/392x696bb.png",
+          "license": "official, permission not confirmed",
+          "page": "https://apps.apple.com/pe/app/id6499199870"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-24; the app was not installed or tested",
+        "Subscription price"
+      ]
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "vegano-en-21-dias",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=org.pcrm.VeganKickstartRelaunch",
+    "images": [
+      {
+        "url": "https://play-lh.googleusercontent.com/po-DHNESj_1bL_-aDCTkkgtfwKHOeN6DK0dVsd3mkm_7C3HMiAm7zQdHYM4QrORuZMoIKgAJIr25opQGgLtTVQ=s0-br30",
+        "description": "Imagen oficial de la app Vegano en 21 Días"
+      }
+    ],
+    "es": {
+      "title": "Vegano en 21 Días",
+      "shortDescription": "Programa de tres semanas del Physicians Committee (PCRM) con videos y recetas vegetales. Su enfoque es la salud, no la ética hacia los animales."
+    },
+    "en": {
+      "title": "21-Day Vegan Kickstart",
+      "shortDescription": "A three-week programme by the Physicians Committee (PCRM) with videos and plant recipes. Its focus is health, not animal ethics."
+    },
+    "meta": {
+      "nameOnPage": "Vegano en 21 Días",
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.pcrm.org/vegankickstart",
+      "sources": [
+        "https://play.google.com/store/apps/details?id=org.pcrm.VeganKickstartRelaunch&hl=es&gl=PE",
+        "https://www.pcrm.org/vegankickstart"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It helps to start eating without animal foods; it is a health programme and does not cover the ethical side of veganism.",
+      "claims": [
+        {
+          "claim": "The programme is about a plant-based diet and health",
+          "quote": "alimentación basada en plantas puede reducir el riesgo",
+          "source": "https://play.google.com/store/apps/details?id=org.pcrm.VeganKickstartRelaunch&hl=es&gl=PE"
+        }
+      ],
+      "worksInPeru": true,
+      "languages": [
+        "es",
+        "en"
+      ],
+      "price": "Free",
+      "lastUpdate": "2026-12-01",
+      "imageCredits": [
+        {
+          "url": "https://play-lh.googleusercontent.com/po-DHNESj_1bL_-aDCTkkgtfwKHOeN6DK0dVsd3mkm_7C3HMiAm7zQdHYM4QrORuZMoIKgAJIr25opQGgLtTVQ=s0-br30",
+          "license": "official, permission not confirmed",
+          "page": "https://play.google.com/store/apps/details?id=org.pcrm.VeganKickstartRelaunch&hl=es&gl=PE"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-24; the app was not installed or tested",
+        "The Google Play text names an iOS version, but it was not found in the Peru App Store search",
+        "Price read as free install; not installed"
+      ]
+    }
+  },
+  {
+    "category": "apps",
+    "slug": "vegvisor",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.mrgain.veganverify",
+    "images": [
+      {
+        "url": "https://play-lh.googleusercontent.com/UjR4gPA-AGnlRWb_c9ccQUvOyLvoH582-kCiLuJkjzkb_hUp8-kM13fNVIGRpDgTn8mVSG5zusW2f_a2Dpw-CfU=s0-br30",
+        "description": "Imagen oficial de la app VegVisor"
+      }
+    ],
+    "es": {
+      "title": "VegVisor: escáner vegano",
+      "shortDescription": "Escanea códigos de barras y analiza ingredientes con inteligencia artificial para indicar si un producto es vegano. Confirma siempre el envase."
+    },
+    "en": {
+      "title": "VegVisor: vegan scanner",
+      "shortDescription": "Scans barcodes and analyses ingredients with artificial intelligence to say whether a product is vegan. Always check the package."
+    },
+    "meta": {
+      "nameOnPage": "VegVisor",
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://play.google.com/store/apps/details?id=com.mrgain.veganverify&hl=es&gl=PE",
+      "sources": [
+        "https://play.google.com/store/apps/details?id=com.mrgain.veganverify&hl=es&gl=PE"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It helps to detect animal ingredients.",
+      "claims": [
+        {
+          "claim": "Says if a product is vegan from its barcode",
+          "quote": "descubre al instante si un producto es vegano",
+          "source": "https://play.google.com/store/apps/details?id=com.mrgain.veganverify&hl=es&gl=PE"
+        }
+      ],
+      "worksInPeru": true,
+      "languages": [
+        "es"
+      ],
+      "price": "Free download",
+      "lastUpdate": "2026-11-11",
+      "imageCredits": [
+        {
+          "url": "https://play-lh.googleusercontent.com/UjR4gPA-AGnlRWb_c9ccQUvOyLvoH582-kCiLuJkjzkb_hUp8-kM13fNVIGRpDgTn8mVSG5zusW2f_a2Dpw-CfU=s0-br30",
+          "license": "official, permission not confirmed",
+          "page": "https://play.google.com/store/apps/details?id=com.mrgain.veganverify&hl=es&gl=PE"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "worksInPeru means listed in the Peru store(s) on 2026-12-24; the app was not installed or tested",
+        "Accuracy of the AI result",
+        "Developer background"
+      ]
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "series",
+    "slug": "silver-spoon",
+    "externalUrl": "https://www.aniplexusa.com/silverspoon/",
+    "images": [],
+    "es": {
+      "title": "Silver Spoon (Gin no Saji)",
+      "shortDescription": "Anime sobre un estudiante de una escuela agrícola que cría un cerdo sabiendo que irá al matadero, y luego compra y come su carne. Invita a pensar de dónde viene la comida. No es vegano."
+    },
+    "en": {
+      "title": "Silver Spoon (Gin no Saji)",
+      "shortDescription": "Anime about a farm school student who raises a pig knowing it will be slaughtered, then buys and eats its meat. It asks where food comes from. It is not vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.aniplexusa.com/silverspoon/",
+      "sources": [
+        "https://www.aniplexusa.com/silverspoon/",
+        "https://www.huffpost.com/entry/silver-spoon-anime-farms_b_8100990",
+        "https://www.ginsaji-anime.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It shows the attachment to a farm animal and its slaughter; it accepts eating meat.",
+      "claims": [
+        {
+          "claim": "The piglet is meant to be butchered and eaten",
+          "quote": "intended to be butchered and eaten",
+          "source": "https://www.huffpost.com/entry/silver-spoon-anime-farms_b_8100990"
+        }
+      ],
+      "imageCredits": [],
+      "unverified": [],
+      "nameOnPage": "Silver Spoon",
+      "openedInBrowser": [
+        "https://www.huffpost.com/entry/silver-spoon-anime-farms_b_8100990"
+      ],
+      "year": 2013,
+      "countryOfOrigin": [
+        "JP"
+      ],
+      "ageNote": "Shows the slaughter of farm animals"
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "series",
+    "slug": "beastars",
+    "externalUrl": "https://www.netflix.com/pe/title/81054847",
+    "images": [
+      {
+        "url": "https://occ-0-3596-1740.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcHP36AuOCOq4GwSk8LbsEQm_zSUcTJwJiMovgs1V8RcENdU3cRnx3MQXH6fMz4jKIuJHgTd9f0ExoHV-zqeI2kmkB63_SaHM_r6.jpg?r=fdb",
+        "description": "Imagen oficial de Beastars"
+      }
+    ],
+    "es": {
+      "title": "Beastars",
+      "shortDescription": "Anime en un mundo de animales con forma humana, donde comer carne está prohibido y un lobo lucha contra su instinto. Es una alegoría; no trata de animales reales ni es vegano."
+    },
+    "en": {
+      "title": "Beastars",
+      "shortDescription": "Anime set in a world of human-like animals where eating meat is illegal and a wolf fights his instinct. It is an allegory; it is not about real animals and not vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.netflix.com/pe/title/81054847",
+      "sources": [
+        "https://www.netflix.com/pe/title/81054847",
+        "https://en.wikipedia.org/wiki/Beastars"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Its conflict is about eating others; it is allegory.",
+      "claims": [
+        {
+          "claim": "Eating meat is illegal in this world",
+          "quote": "is strictly illegal",
+          "source": "https://en.wikipedia.org/wiki/Beastars"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://occ-0-3596-1740.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcHP36AuOCOq4GwSk8LbsEQm_zSUcTJwJiMovgs1V8RcENdU3cRnx3MQXH6fMz4jKIuJHgTd9f0ExoHV-zqeI2kmkB63_SaHM_r6.jpg?r=fdb",
+          "license": "official, permission not confirmed",
+          "page": "https://www.netflix.com/pe/title/81054847"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true,
+      "year": 2019,
+      "countryOfOrigin": [
+        "JP"
+      ],
+      "ageNote": "Violence and adult themes",
+      "whereToWatch": "Netflix (Peru page)"
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "series",
+    "slug": "kimba-el-leon-blanco",
+    "externalUrl": "https://tezukaosamu.net/en/anime/33.html",
+    "images": [],
+    "es": {
+      "title": "Kimba, el león blanco (Jungle Emperor)",
+      "shortDescription": "Anime clásico de Osamu Tezuka sobre un león blanco que quiere un reino en paz. En la historia original, a Leo le repugna ver a los animales matarse entre sí. No es vegano."
+    },
+    "en": {
+      "title": "Kimba the White Lion (Jungle Emperor)",
+      "shortDescription": "Classic anime by Osamu Tezuka about a white lion who wants a peaceful kingdom. In the original story, Leo is disgusted to see animals kill each other. It is not vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://tezukaosamu.net/en/anime/33.html",
+      "sources": [
+        "https://tezukaosamu.net/en/anime/33.html",
+        "https://tezukaosamu.net/en/manga/186.html"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It is about killing among animals and their relation with humans.",
+      "claims": [
+        {
+          "claim": "Leo rejects animals killing each other",
+          "quote": "disgust at wild animals killing each other",
+          "source": "https://tezukaosamu.net/en/manga/186.html"
+        },
+        {
+          "claim": "The series is about humans and animals",
+          "quote": "relationship between humans and animals",
+          "source": "https://tezukaosamu.net/en/anime/33.html"
+        }
+      ],
+      "imageCredits": [],
+      "unverified": [
+        "The quote about killing describes the manga, not a given anime episode",
+        "No current official place to watch found"
+      ],
+      "nameOnPage": "Jungle Emperor",
+      "year": 1965,
+      "countryOfOrigin": [
+        "JP"
+      ]
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "series",
+    "slug": "nadia-el-secreto-del-agua-azul",
+    "externalUrl": "https://gkids.com/films/nadia-the-secret-of-blue-water/",
+    "images": [
+      {
+        "url": "https://gkids.com/wp-content/uploads/2024/05/NADIA_NadiaSecretOfBlueWater_KeyStill_1.jpg",
+        "description": "Imagen oficial de Nadia: The Secret of Blue Water"
+      }
+    ],
+    "es": {
+      "title": "Nadia: el secreto del agua azul",
+      "shortDescription": "Anime de aventuras de Hideaki Anno. Su protagonista rechaza la carne y la caza. No es una obra vegana."
+    },
+    "en": {
+      "title": "Nadia: The Secret of Blue Water",
+      "shortDescription": "Adventure anime by Hideaki Anno. The heroine rejects meat and hunting. It is not a vegan work."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://gkids.com/films/nadia-the-secret-of-blue-water/",
+      "sources": [
+        "https://gkids.com/films/nadia-the-secret-of-blue-water/",
+        "https://www.crunchyroll.com/news/features/2020/5/21/a-celebration-of-women-of-color-in-anime"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "A positive vegetarian heroine who opposes hunting; vegetarian, not vegan.",
+      "claims": [
+        {
+          "claim": "Nadia rejects meat and hunting",
+          "quote": "openly detests meat and hunting",
+          "source": "https://www.crunchyroll.com/news/features/2020/5/21/a-celebration-of-women-of-color-in-anime"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://gkids.com/wp-content/uploads/2024/05/NADIA_NadiaSecretOfBlueWater_KeyStill_1.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://gkids.com/films/nadia-the-secret-of-blue-water/"
+        }
+      ],
+      "unverified": [],
+      "nameOnPage": "Nadia: The Secret of Blue Water",
+      "imageRightsToConfirm": true,
+      "countryOfOrigin": [
+        "JP"
+      ],
+      "openedInBrowser": [
+        "https://www.crunchyroll.com/news/features/2020/5/21/a-celebration-of-women-of-color-in-anime"
+      ]
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "movie",
+    "slug": "pom-poko",
+    "externalUrl": "https://gkids.com/films/pom-poko/",
+    "images": [
+      {
+        "url": "https://gkids.com/wp-content/uploads/2024/05/PMPKO_PomPoko_KeyStill_1-1024x574.jpg",
+        "description": "Imagen oficial de Pom Poko"
+      }
+    ],
+    "es": {
+      "title": "Pom Poko",
+      "shortDescription": "Película anime de Studio Ghibli: unos tanuki, animales del folclore japonés, pierden su bosque por la construcción de un suburbio y luchan por su hogar. No trata sobre veganismo."
+    },
+    "en": {
+      "title": "Pom Poko",
+      "shortDescription": "Studio Ghibli anime film: tanuki, animals from Japanese folklore, lose their forest to a new suburb and fight for their home. It is not about veganism."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://gkids.com/films/pom-poko/",
+      "sources": [
+        "https://gkids.com/films/pom-poko/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It takes the side of animals and their home against human expansion; not vegan.",
+      "claims": [
+        {
+          "claim": "Construction destroys the animals’ forest",
+          "quote": "clears the nearby forest",
+          "source": "https://gkids.com/films/pom-poko/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://gkids.com/wp-content/uploads/2024/05/PMPKO_PomPoko_KeyStill_1-1024x574.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://gkids.com/films/pom-poko/"
+        }
+      ],
+      "unverified": [],
+      "nameOnPage": "Pom Poko",
+      "imageRightsToConfirm": true,
+      "countryOfOrigin": [
+        "JP"
+      ],
+      "ageNote": "Some scenes may upset young children"
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "movie",
+    "slug": "la-princesa-mononoke",
+    "externalUrl": "https://gkids.com/films/princess-mononoke/",
+    "images": [
+      {
+        "url": "https://gkids.com/wp-content/uploads/2024/05/GF26_6Mononoke_Still.jpg",
+        "description": "Imagen oficial de Princess Mononoke"
+      }
+    ],
+    "es": {
+      "title": "La princesa Mononoke",
+      "shortDescription": "Película anime de Hayao Miyazaki: una joven criada por lobos defiende el bosque y a sus dioses animales frente a los humanos. Trata de naturaleza y animales, no de veganismo."
+    },
+    "en": {
+      "title": "Princess Mononoke",
+      "shortDescription": "Anime film by Hayao Miyazaki: a young woman raised by wolves defends the forest and its animal gods against humans. It is about nature and animals, not veganism."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://gkids.com/films/princess-mononoke/",
+      "sources": [
+        "https://gkids.com/films/princess-mononoke/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It takes the side of animals and their home against human expansion; not vegan.",
+      "claims": [
+        {
+          "claim": "She defends the forest and animals",
+          "quote": "prevent the humans from destroying her home",
+          "source": "https://gkids.com/films/princess-mononoke/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://gkids.com/wp-content/uploads/2024/05/GF26_6Mononoke_Still.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://gkids.com/films/princess-mononoke/"
+        }
+      ],
+      "unverified": [],
+      "nameOnPage": "Princess Mononoke",
+      "imageRightsToConfirm": true,
+      "countryOfOrigin": [
+        "JP"
+      ],
+      "ageNote": "Violence"
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "empatia-documental",
+    "externalUrl": "https://theobjective.com/further/lifestyle/2017-04-05/empatia-podemos-los-seres-humanos-convivir-de-forma-justa-y-etica-con-el-resto-de-los-animales/",
+    "images": [
+      {
+        "url": "https://www.livekindly.com/wp-content/uploads/2017/10/empathy.jpg",
+        "description": "Cartel del documental Empatía"
+      }
+    ],
+    "es": {
+      "title": "Empatía",
+      "shortDescription": "Documental español de 2017, de FAADA y La Diferencia. Su director, al inicio escéptico, revisa lo que come, viste y compra y cómo afecta a los animales. Sin imágenes explícitas."
+    },
+    "en": {
+      "title": "Empathy (Empatía)",
+      "shortDescription": "2017 Spanish documentary by FAADA and La Diferencia. Its sceptical director reviews what he eats, wears and buys and how it affects animals. No graphic footage."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://theobjective.com/further/lifestyle/2017-04-05/empatia-podemos-los-seres-humanos-convivir-de-forma-justa-y-etica-con-el-resto-de-los-animales/",
+      "sources": [
+        "https://theobjective.com/further/lifestyle/2017-04-05/empatia-podemos-los-seres-humanos-convivir-de-forma-justa-y-etica-con-el-resto-de-los-animales/",
+        "https://livekindly.com/?p=13611"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It presents veganism and the human relation with animals.",
+      "claims": [
+        {
+          "claim": "The film presents veganism",
+          "quote": "present veganism in a way which is empowering",
+          "source": "https://livekindly.com/?p=13611"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://www.livekindly.com/wp-content/uploads/2017/10/empathy.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://livekindly.com/?p=13611"
+        }
+      ],
+      "unverified": [
+        "Current place to watch: Vimeo On Demand is closed"
+      ],
+      "nameOnPage": "Empatía",
+      "imageRightsToConfirm": true,
+      "year": 2017,
+      "countryOfOrigin": [
+        "ES"
+      ]
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "santa-fiesta",
+    "externalUrl": "https://ficmec.es/portfolio_page/santa-fiesta/?lang=en",
+    "images": [
+      {
+        "url": "https://ficmec.es/wp-content/uploads/2017/05/Santa_Fiesta_00.jpg",
+        "description": "Imagen del documental Santa Fiesta"
+      }
+    ],
+    "es": {
+      "title": "Santa Fiesta",
+      "shortDescription": "Documental de Miguel Ángel Rolland sobre la crueldad contra los animales en las fiestas patronales de España. Contiene escenas de maltrato. No se presenta como vegano."
+    },
+    "en": {
+      "title": "Santa Fiesta",
+      "shortDescription": "Documentary by Miguel Ángel Rolland on cruelty to animals in Spanish local festivals. It contains scenes of abuse. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://ficmec.es/portfolio_page/santa-fiesta/?lang=en",
+      "sources": [
+        "https://ficmec.es/portfolio_page/santa-fiesta/?lang=en"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It opposes the use of animals in festivities.",
+      "claims": [
+        {
+          "claim": "It shows cruelty to animals in festivals",
+          "quote": "shows cruelty against animals during Spanish regional festivities",
+          "source": "https://ficmec.es/portfolio_page/santa-fiesta/?lang=en"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://ficmec.es/wp-content/uploads/2017/05/Santa_Fiesta_00.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://ficmec.es/portfolio_page/santa-fiesta/?lang=en"
+        }
+      ],
+      "unverified": [
+        "Current place to watch"
+      ],
+      "imageRightsToConfirm": true,
+      "countryOfOrigin": [
+        "ES"
+      ],
+      "ageNote": "Scenes of animal abuse"
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "gunda",
+    "externalUrl": "https://www.neonrated.com/film/gunda",
+    "images": [
+      {
+        "url": "https://www.datocms-assets.com/148598/1738572246-5fac5c2d26c21e0daf2546f8_gunda_keyart_web.jpg",
+        "description": "Cartel del documental Gunda"
+      }
+    ],
+    "es": {
+      "title": "Gunda",
+      "shortDescription": "Documental de Victor Kossakovsky en blanco y negro que acompaña la vida de una cerda, unas gallinas y unas vacas, con el sonido de la granja. No se presenta como vegano."
+    },
+    "en": {
+      "title": "Gunda",
+      "shortDescription": "Black and white documentary by Victor Kossakovsky that follows a mother pig, chickens and cows, with the sound of the farm. It is not presented as vegan."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.neonrated.com/film/gunda",
+      "sources": [
+        "https://www.neonrated.com/film/gunda"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It asks the viewer to consider animal consciousness and the human role.",
+      "claims": [
+        {
+          "claim": "It reflects on animal consciousness",
+          "quote": "meditate on the mystery of animal consciousness",
+          "source": "https://www.neonrated.com/film/gunda"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://www.datocms-assets.com/148598/1738572246-5fac5c2d26c21e0daf2546f8_gunda_keyart_web.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.neonrated.com/film/gunda"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true,
+      "year": 2021
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "documentary",
+    "slug": "cowspiracy",
+    "externalUrl": "https://www.netflix.com/pe/title/80033772",
+    "images": [
+      {
+        "url": "https://occ-0-3596-1740.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf2KWmGRrObG4MGyx0Xi8fMlTUUpn9M6zEQQ7S2aTgGz0jG52gYSvAgqhkEzNRiApAdI-YFmHuaeMI18D3Hjd_IZORUyIbBW1hJn.jpg?r=c4d",
+        "description": "Imagen oficial de Cowspiracy"
+      }
+    ],
+    "es": {
+      "title": "Cowspiracy: el secreto de la sostenibilidad",
+      "shortDescription": "Documental de Kip Andersen y Keegan Kuhn sobre el daño ambiental de la ganadería. Su enfoque es ecológico, no la ética hacia los animales. Netflix Perú ofrece audio en español."
+    },
+    "en": {
+      "title": "Cowspiracy: The Sustainability Secret",
+      "shortDescription": "Documentary by Kip Andersen and Keegan Kuhn on the environmental damage of animal agriculture. Its focus is ecology, not animal ethics. Netflix Peru offers Spanish audio."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.netflix.com/pe/title/80033772",
+      "sources": [
+        "https://www.netflix.com/pe/title/80033772",
+        "https://www.cowspiracy.com/about"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It questions animal farming for environmental reasons, not for the animals.",
+      "claims": [
+        {
+          "claim": "Animal agriculture is a main cause of environmental damage",
+          "quote": "Animal agriculture is the leading cause of deforestation",
+          "source": "https://www.cowspiracy.com/about"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://occ-0-3596-1740.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf2KWmGRrObG4MGyx0Xi8fMlTUUpn9M6zEQQ7S2aTgGz0jG52gYSvAgqhkEzNRiApAdI-YFmHuaeMI18D3Hjd_IZORUyIbBW1hJn.jpg?r=c4d",
+          "license": "official, permission not confirmed",
+          "page": "https://www.netflix.com/pe/title/80033772"
+        }
+      ],
+      "unverified": [],
+      "nameOnPage": "Cowspiracy",
+      "imageRightsToConfirm": true,
+      "whereToWatch": "Netflix (Peru page)"
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "book",
+    "slug": "la-era-del-veganismo",
+    "externalUrl": "https://www.planetadelibros.com/libro-la-era-del-veganismo/345978",
+    "images": [
+      {
+        "url": "https://proassetspdlcom.cdnstatics2.com/usuaris/libros/thumbs/8228b146-e75b-438d-8ee5-8db17d63eb9b/d_360_620/portada_la-era-del-veganismo_ibai-vegan_202202250958.webp",
+        "description": "Portada del libro La era del veganismo"
+      }
+    ],
+    "es": {
+      "title": "La era del veganismo",
+      "shortDescription": "Libro de Ibai Vegan, \"un manifiesto en favor de los animales\": responde preguntas frecuentes sobre veganismo y repasa la historia de los derechos de los animales."
+    },
+    "en": {
+      "title": "La era del veganismo",
+      "shortDescription": "Book in Spanish by Ibai Vegan, a manifesto for animals: it answers common questions about veganism and reviews the history of animal rights."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.planetadelibros.com/libro-la-era-del-veganismo/345978",
+      "sources": [
+        "https://www.planetadelibros.com/libro-la-era-del-veganismo/345978"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "A book for veganism and the animals.",
+      "claims": [
+        {
+          "claim": "The book is a manifesto for animals",
+          "quote": "Un manifiesto en favor de los animales",
+          "source": "https://www.planetadelibros.com/libro-la-era-del-veganismo/345978"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://proassetspdlcom.cdnstatics2.com/usuaris/libros/thumbs/8228b146-e75b-438d-8ee5-8db17d63eb9b/d_360_620/portada_la-era-del-veganismo_ibai-vegan_202202250958.webp",
+          "license": "official, permission not confirmed",
+          "page": "https://www.planetadelibros.com/libro-la-era-del-veganismo/345978"
+        }
+      ],
+      "unverified": [],
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "book",
+    "slug": "la-politica-sexual-de-la-carne",
+    "externalUrl": "https://ochodoscuatroediciones.org/libro/la-politica-sexual-la-carne/",
+    "images": [
+      {
+        "url": "https://ochodoscuatroediciones.org/wp-content/uploads/2016/11/portada.jpeg",
+        "description": "Portada del libro La política sexual de la carne"
+      }
+    ],
+    "es": {
+      "title": "La política sexual de la carne",
+      "shortDescription": "Libro de Carol J. Adams que relaciona los valores patriarcales con el trato a los demás animales. Es una teoría feminista vegetariana. Edición de ochodoscuatro."
+    },
+    "en": {
+      "title": "The Sexual Politics of Meat",
+      "shortDescription": "Book by Carol J. Adams linking patriarchal values with the treatment of other animals. It is feminist vegetarian theory. Spanish edition by ochodoscuatro."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://ochodoscuatroediciones.org/libro/la-politica-sexual-la-carne/",
+      "sources": [
+        "https://ochodoscuatroediciones.org/libro/la-politica-sexual-la-carne/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It criticises meat eating and the objectification of animals; vegetarian theory.",
+      "claims": [
+        {
+          "claim": "It is a feminist vegetarian theory",
+          "quote": "Una teoría crítica feminista vegetariana",
+          "source": "https://ochodoscuatroediciones.org/libro/la-politica-sexual-la-carne/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://ochodoscuatroediciones.org/wp-content/uploads/2016/11/portada.jpeg",
+          "license": "official, permission not confirmed",
+          "page": "https://ochodoscuatroediciones.org/libro/la-politica-sexual-la-carne/"
+        }
+      ],
+      "unverified": [],
+      "nameOnPage": "La política sexual de la carne",
+      "imageRightsToConfirm": true
+    }
+  },
+  {
+    "category": "multimedia",
+    "mediaType": "book",
+    "slug": "veganismo-libro-infantil",
+    "externalUrl": "https://www.marcialpons.es/libros/veganismo/9788412683592/",
+    "images": [
+      {
+        "url": "https://www.marcialpons.es/media/img/portadas/2025/10/24/9788412683592.jpg",
+        "description": "Portada del libro Veganismo"
+      }
+    ],
+    "es": {
+      "title": "Veganismo",
+      "shortDescription": "Libro informativo ilustrado de Susana Monteagudo y Catarina Sobral (Litera Libros) para familias, escuelas y bibliotecas. Explica si el veganismo es una dieta o una cuestión ética."
+    },
+    "en": {
+      "title": "Veganismo (children’s book)",
+      "shortDescription": "Illustrated information book in Spanish by Susana Monteagudo and Catarina Sobral (Litera Libros) for families, schools and libraries. It asks whether veganism is a diet or an ethical matter."
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.marcialpons.es/libros/veganismo/9788412683592/",
+      "sources": [
+        "https://www.marcialpons.es/libros/veganismo/9788412683592/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "It explains veganism and its ethical side to children.",
+      "claims": [
+        {
+          "claim": "It is for families, schools and libraries",
+          "quote": "libro informativo sobre veganismo para familias, escuelas, bibliotecas",
+          "source": "https://www.marcialpons.es/libros/veganismo/9788412683592/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://www.marcialpons.es/media/img/portadas/2025/10/24/9788412683592.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.marcialpons.es/libros/veganismo/9788412683592/"
+        }
+      ],
+      "unverified": [],
+      "nameOnPage": "Veganismo",
+      "imageRightsToConfirm": true,
+      "year": 2025
+    }
+  }
+]
