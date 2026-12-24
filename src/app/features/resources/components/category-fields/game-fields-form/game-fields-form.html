@@ -1,0 +1,23 @@
+<div [formGroup]="form" class="flex flex-col gap-4">
+  <mat-form-field class="min-w-0">
+    <mat-label>{{ language.t().resources.categoryFields.games.externalUrlLabel }}</mat-label>
+    <input matInput formControlName="externalUrl" (blur)="onBlur()" />
+    @if (form.controls.externalUrl.hasError('pattern')) {
+      <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+    }
+  </mat-form-field>
+
+  <div role="group" aria-labelledby="game-platforms-label">
+    <p id="game-platforms-label" class="mb-1 text-sm font-medium text-ink-700">
+      {{ language.t().resources.categoryFields.games.platformsLabel }}
+    </p>
+    <app-string-list-editor
+      formControlName="platforms"
+      [addButtonLabel]="
+        language
+          .t()
+          .stringListEditor.addRowButton(language.t().resources.categoryFields.games.platformsLabel)
+      "
+    />
+  </div>
+</div>

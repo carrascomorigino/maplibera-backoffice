@@ -55,6 +55,7 @@ export class FakeResourceService {
       recipes: [],
       multimedia: [],
       apps: [],
+      games: [],
     };
     for (const resource of this.resources()) {
       groups[resource.category].push(resource);

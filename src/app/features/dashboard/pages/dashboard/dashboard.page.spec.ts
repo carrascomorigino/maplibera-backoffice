@@ -6,6 +6,7 @@ import { ResourceService } from '../../../resources/services/resource.service';
 import { NewsItemService } from '../../../news/services/news-item.service';
 import { OrganizationService } from '../../../organizations/services/organization.service';
 import { ProfessionalService } from '../../../professionals/services/professional.service';
+import { PublicFigureService } from '../../../public-figures/services/public-figure.service';
 import { LanguageService } from '../../../../core/i18n/language.service';
 import { FakeSectionService, makeSection } from '../../../guide/testing/fake-section-service';
 import {
@@ -21,6 +22,10 @@ import {
   FakeProfessionalService,
   makeProfessional,
 } from '../../../professionals/testing/fake-professional-service';
+import {
+  FakePublicFigureService,
+  makePublicFigure,
+} from '../../../public-figures/testing/fake-public-figure-service';
 
 describe('DashboardPage', () => {
   let sectionService: FakeSectionService;
@@ -28,6 +33,7 @@ describe('DashboardPage', () => {
   let newsItemService: FakeNewsItemService;
   let organizationService: FakeOrganizationService;
   let professionalService: FakeProfessionalService;
+  let publicFigureService: FakePublicFigureService;
   let language: LanguageService;
 
   beforeEach(() => {
@@ -36,6 +42,7 @@ describe('DashboardPage', () => {
     newsItemService = new FakeNewsItemService();
     organizationService = new FakeOrganizationService();
     professionalService = new FakeProfessionalService();
+    publicFigureService = new FakePublicFigureService();
 
     TestBed.configureTestingModule({
       providers: [
@@ -45,6 +52,7 @@ describe('DashboardPage', () => {
         { provide: NewsItemService, useValue: newsItemService },
         { provide: OrganizationService, useValue: organizationService },
         { provide: ProfessionalService, useValue: professionalService },
+        { provide: PublicFigureService, useValue: publicFigureService },
       ],
     });
     language = TestBed.inject(LanguageService);
@@ -94,6 +102,7 @@ describe('DashboardPage', () => {
       news: '/news',
       organizations: '/organizations',
       professionals: '/professionals',
+      'public-figures': '/public-figures',
     };
 
     for (const [key, href] of Object.entries(expectedLinks)) {
@@ -113,6 +122,7 @@ describe('DashboardPage', () => {
       makeOrganization({ status: 'paused' }),
     ]);
     professionalService.seed([makeProfessional({ status: 'draft' })]);
+    publicFigureService.seed([makePublicFigure(), makePublicFigure()]);
 
     const fixture = createFixture();
     const compiled = fixture.nativeElement as HTMLElement;
@@ -126,5 +136,6 @@ describe('DashboardPage', () => {
     expect(totalFor('news')).toBe('1');
     expect(totalFor('organizations')).toBe('2');
     expect(totalFor('professionals')).toBe('1');
+    expect(totalFor('public-figures')).toBe('2');
   });
 });

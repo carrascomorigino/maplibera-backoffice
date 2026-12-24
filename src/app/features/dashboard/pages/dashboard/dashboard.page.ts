@@ -6,6 +6,7 @@ import { ResourceService } from '../../../resources/services/resource.service';
 import { NewsItemService } from '../../../news/services/news-item.service';
 import { OrganizationService } from '../../../organizations/services/organization.service';
 import { ProfessionalService } from '../../../professionals/services/professional.service';
+import { PublicFigureService } from '../../../public-figures/services/public-figure.service';
 import { LanguageService } from '../../../../core/i18n/language.service';
 
 type ItemStatus = 'draft' | 'published' | 'paused';
@@ -33,6 +34,7 @@ export class DashboardPage {
   private readonly newsItemService = inject(NewsItemService);
   private readonly organizationService = inject(OrganizationService);
   private readonly professionalService = inject(ProfessionalService);
+  private readonly publicFigureService = inject(PublicFigureService);
   protected readonly language = inject(LanguageService);
 
   protected readonly cards = computed<DashboardCard[]>(() => {
@@ -66,6 +68,13 @@ export class DashboardPage {
         'medical_services',
         this.professionalService.professionals(),
         '/professionals',
+      ),
+      this.toCard(
+        'public-figures',
+        labels.publicFiguresLabel,
+        'record_voice_over',
+        this.publicFigureService.publicFigures(),
+        '/public-figures',
       ),
     ];
   });

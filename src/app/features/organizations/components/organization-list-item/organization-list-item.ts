@@ -118,6 +118,8 @@ export class OrganizationListItem {
         return labels.typeBadgeSocialNetwork;
       case 'campaign':
         return labels.typeBadgeCampaign;
+      case 'certification':
+        return labels.typeBadgeCertification;
     }
   });
 

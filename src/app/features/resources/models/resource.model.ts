@@ -1,6 +1,6 @@
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
-export type ResourceCategory = 'nutrition' | 'recipes' | 'multimedia' | 'apps';
+export type ResourceCategory = 'nutrition' | 'recipes' | 'multimedia' | 'apps' | 'games';
 export type ResourceStatus = 'draft' | 'published' | 'paused';
 export type MultimediaType = 'documentary' | 'movie' | 'series' | 'cartoon' | 'book' | 'podcast';
 
@@ -83,14 +83,36 @@ export interface AppResource extends ResourceBase {
   translations: Partial<Record<ContentLanguage, AppTranslation>>;
 }
 
-export type Resource = NutritionResource | RecipeResource | MultimediaResource | AppResource;
+export interface GameTranslation {
+  title: string;
+  shortDescription: string;
+}
+
+export interface GameResource extends ResourceBase {
+  category: 'games';
+  /** Page where people can get or play the game today. */
+  externalUrl: string;
+  platforms: string[];
+  images?: ResourceImage[];
+  /** Trailer or gameplay. */
+  videoUrl?: string;
+  translations: Partial<Record<ContentLanguage, GameTranslation>>;
+}
+
+export type Resource =
+  NutritionResource | RecipeResource | MultimediaResource | AppResource | GameResource;
 
 export type ResourceTranslation =
-  NutritionTranslation | RecipeTranslation | MultimediaTranslation | AppTranslation;
+  | NutritionTranslation
+  | RecipeTranslation
+  | MultimediaTranslation
+  | AppTranslation
+  | GameTranslation;
 
 export const RESOURCE_CATEGORIES: readonly ResourceCategory[] = [
   'nutrition',
   'recipes',
   'multimedia',
   'apps',
+  'games',
 ];

@@ -1,0 +1,123 @@
+<mat-drawer-container class="h-full">
+  <mat-drawer
+    #drawer
+    mode="over"
+    position="end"
+    [opened]="isDrawerOpen()"
+    (closedStart)="onCancelled()"
+  >
+    @if (isDrawerOpen()) {
+      <app-public-figure-form-drawer
+        [publicFigure]="drawerPublicFigure()"
+        [targetLanguage]="drawerTargetLanguage()"
+        [sourceLanguage]="drawerSourceLanguage()"
+        [staleSourceLanguage]="drawerStaleSourceLanguage()"
+        (saved)="onSaved()"
+        (cancelled)="onCancelled()"
+      />
+    }
+  </mat-drawer>
+
+  <mat-drawer-content class="p-4 sm:p-6 md:p-8">
+    <div class="mb-6 flex flex-wrap items-center justify-between gap-4">
+      <h1 class="headline">
+        {{ language.t().publicFigures.publicFiguresList.heading }}
+      </h1>
+
+      <mat-button-toggle-group
+        [value]="activeFilter()"
+        (change)="activeFilter.set($event.value)"
+        [attr.aria-label]="language.t().publicFigures.publicFiguresList.filterGroupAriaLabel"
+      >
+        <mat-button-toggle value="all" data-testid="filter-all">
+          {{ language.t().publicFigures.publicFiguresList.filterAllLabel }}
+        </mat-button-toggle>
+        @for (group of groups; track group) {
+          <mat-button-toggle [value]="group" [attr.data-testid]="'filter-' + group">
+            {{ language.t().publicFigures.groupsPlural[group] }}
+          </mat-button-toggle>
+        }
+      </mat-button-toggle-group>
+
+      <mat-button-toggle-group
+        [value]="statusFilter()"
+        (change)="statusFilter.set($event.value)"
+        [attr.aria-label]="language.t().publicFigures.publicFiguresList.statusFilterAriaLabel"
+      >
+        <mat-button-toggle value="all" data-testid="status-filter-all">
+          {{ language.t().publicFigures.publicFiguresList.statusFilterAllLabel }}
+        </mat-button-toggle>
+        @for (status of statuses; track status) {
+          <mat-button-toggle [value]="status" [attr.data-testid]="'status-filter-' + status">
+            {{ statusFilterLabel(status) }}
+          </mat-button-toggle>
+        }
+      </mat-button-toggle-group>
+
+      <button mat-flat-button type="button" data-testid="add-button" (click)="openCreate()">
+        {{ language.t().publicFigures.publicFiguresList.addButton }}
+      </button>
+      <app-trash-button [store]="trash" />
+    </div>
+
+    @if (selectedCount() > 0) {
+      <app-selection-toolbar
+        class="mb-4 block"
+        [selectedCount]="selectedCount()"
+        (deleteRequested)="requestBulkDelete()"
+        (clearRequested)="clearSelection()"
+      />
+    }
+
+    @if (filteredPublicFigures().length === 0) {
+      <p
+        data-testid="empty-state"
+        class="rounded-2xl bg-surface-sunken p-8 text-center text-base text-ink-500"
+      >
+        {{ language.t().publicFigures.publicFiguresList.emptyState }}
+      </p>
+    } @else {
+      <div
+        cdkDropList
+        [cdkDropListData]="visiblePublicFigures()"
+        [cdkDropListDisabled]="!reorderingEnabled()"
+        class="grid gap-4"
+        style="grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr))"
+        (cdkDropListDropped)="onDrop($event)"
+      >
+        @for (
+          figure of visiblePublicFigures();
+          track figure.slug;
+          let isFirst = $first;
+          let isLast = $last
+        ) {
+          <div
+            cdkDrag
+            tabindex="0"
+            [attr.aria-label]="
+              language.t().publicFigures.publicFiguresList.reorderAriaLabel(figure.slug)
+            "
+          >
+            <app-public-figure-list-item
+              [publicFigure]="figure"
+              [selected]="isSelected(figure.id)"
+              [isFirst]="isFirst"
+              [isLast]="isLast"
+              [reorderingDisabled]="!reorderingEnabled()"
+              (editRequested)="openEdit($event)"
+              (translateRequested)="openTranslate($event)"
+              (selectionToggled)="toggleSelection(figure.id)"
+              (moveToTopRequested)="onMoveToTop(figure.id)"
+              (moveUpRequested)="onMoveUp(figure.id)"
+              (moveDownRequested)="onMoveDown(figure.id)"
+            />
+          </div>
+        }
+      </div>
+
+      @if (hasMore()) {
+        <div appInfiniteScroll (nearEnd)="onNearEnd()" class="h-4"></div>
+      }
+    }
+  </mat-drawer-content>
+</mat-drawer-container>

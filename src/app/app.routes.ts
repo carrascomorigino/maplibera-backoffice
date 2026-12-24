@@ -39,4 +39,10 @@ export const routes: Routes = [
     loadChildren: () =>
       import('./features/professionals/professionals.routes').then((m) => m.routes),
   },
+  {
+    path: 'public-figures',
+    canActivate: [authGuard],
+    loadChildren: () =>
+      import('./features/public-figures/public-figures.routes').then((m) => m.routes),
+  },
 ];
