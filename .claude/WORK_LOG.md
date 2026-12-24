@@ -12,6 +12,24 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-23 — Vegan seed content for Peru and the world, and past events
+
+**What counts as vegan here.** Veganism is an ethical position against the use of animals (food,
+clothes, cosmetics, tests, shows). A plant-based diet is only one part of it, so the two words are never
+synonyms in the content. Films that do not call themselves vegan say so in their text.
+
+**Past events are derived, never written.** `isPastEvent` compares `eventDate` with the local day
+(`TODAY` token). The card shows a badge and blocks Publish; Pause still works. Nothing changes the saved
+status by itself, because the dev environment uses the live API. `eventDate` is a start date with no end
+date, so an event of several days counts as past from its second day.
+
+**Seed files.** `docs/seed/*.json` is not imported by any script. `meta` (sources, image credits, doubts)
+is for editors only and must be removed before an import.
+
+**Follow-ups.** The backend must accept `movie`, `series`, `cartoon` and `videoUrl` for multimedia before
+those items can be saved. Image permissions and license numbers in the official registers are not
+confirmed.
+
 ## 2026-12-22 — Component shapes aligned with the Mapagino web
 
 The colors already came from the Mapagino tokens, but the shapes did not, so the app still looked like
