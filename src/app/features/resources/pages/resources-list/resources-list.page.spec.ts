@@ -40,6 +40,7 @@ describe('ResourcesListPage', () => {
       recipes: { preparationMinutes: 10 },
       multimedia: { mediaType: 'podcast', externalUrl: 'https://example.com' },
       apps: {},
+      games: { externalUrl: 'https://example.com', platforms: [] },
     }[category]!;
     return makeResource({
       category,
@@ -51,11 +52,35 @@ describe('ResourcesListPage', () => {
     } as Partial<Resource>);
   }
 
+  it('keeps the keyboard focus on the item after a move', async () => {
+    service.seed(['a', 'b', 'c'].map((slug, i) => resourceFixture('nutrition', slug, i)));
+    const fixture = createFixture();
+    document.body.append(fixture.nativeElement);
+    const find = (name: string, slug: string) =>
+      [
+        ...(fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>(
+          `[data-testid="move-${name}-button"]`,
+        ),
+      ].find((button) => button.getAttribute('aria-label')!.includes(` ${slug} `))!;
+
+    find('up', 'c').focus();
+    find('up', 'c').click();
+    await fixture.whenStable();
+    expect(document.activeElement).toBe(find('up', 'c'));
+
+    // It is the first one now, so "up" is off and the focus goes to the next button that works.
+    find('up', 'c').click();
+    await fixture.whenStable();
+    expect(find('up', 'c').disabled).toBe(true);
+    expect(document.activeElement).toBe(find('down', 'c'));
+    fixture.nativeElement.remove();
+  });
+
   it('shows an empty-category state for each category with no resources', () => {
     const fixture = createFixture();
 
     expect(fixture.nativeElement.querySelectorAll('[data-testid^="empty-category-"]').length).toBe(
-      4,
+      5,
     );
   });
 
@@ -85,6 +110,20 @@ describe('ResourcesListPage', () => {
     expect(
       fixture.nativeElement.querySelector('[data-testid="category-section-recipes"]'),
     ).toBeNull();
+  });
+
+  it('has a filter that shows only the games', () => {
+    service.seed([resourceFixture('games', 'a-game'), resourceFixture('apps', 'an-app')]);
+    const fixture = createFixture();
+    const native = fixture.nativeElement as HTMLElement;
+
+    (native.querySelector('[data-testid="filter-games"] button') as HTMLButtonElement).click();
+    fixture.detectChanges();
+
+    expect(native.querySelector('[data-testid="category-section-games"]')?.textContent).toContain(
+      'a-game',
+    );
+    expect(native.querySelector('[data-testid="category-section-apps"]')).toBeNull();
   });
 
   it('opens the drawer with the category locked when an "add" button is clicked', () => {
@@ -119,14 +158,34 @@ describe('ResourcesListPage', () => {
       container: { data: [a, b, c] as Resource[] },
     } as unknown as CdkDragDrop<Resource[]>;
     fixture.componentInstance.onDrop('nutrition', event);
-    await Promise.resolve();
-    await Promise.resolve();
+    await new Promise((resolve) => setTimeout(resolve));
 
     const bySlug = new Map(service.resources().map((r) => [r.slug, r.order]));
     expect(bySlug.get('b')).toBe(0);
     expect(bySlug.get('c')).toBe(1);
     expect(bySlug.get('a')).toBe(2);
     expect(bySlug.get(recipe.slug)).toBe(0);
+  });
+
+  it.each([
+    ['to-top', 'c', ['c', 'a', 'b']],
+    ['up', 'c', ['a', 'c', 'b']],
+    ['down', 'a', ['b', 'a', 'c']],
+  ])('moves an item with the move-%s button, only inside its own group', async (name, slug, order) => {
+    const items = ['a', 'b', 'c'].map((s, i) => resourceFixture('nutrition', s, i));
+    service.seed([...items, resourceFixture('recipes', 'other', 0)]);
+    const fixture = createFixture();
+    const buttons = fixture.nativeElement.querySelectorAll(
+      `[data-testid="move-${name}-button"]`,
+    ) as NodeListOf<HTMLButtonElement>;
+    const button = [...buttons].find((b) => b.getAttribute('aria-label')!.includes(` ${slug} `))!;
+
+    button.click();
+    await new Promise((resolve) => setTimeout(resolve));
+
+    const moved = service.resources().filter((x) => x.slug !== 'other');
+    expect(moved.sort((x, y) => x.order - y.order).map((x) => x.slug)).toEqual(order);
+    expect(service.resources().find((x) => x.slug === 'other')!.order).toBe(0);
   });
 
   it('closes the drawer when the form emits saved', () => {
@@ -156,8 +215,7 @@ describe('ResourcesListPage', () => {
 
       fixture.componentInstance['toggleSelection'](a.id);
       fixture.componentInstance['requestBulkDelete']();
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.delete).toHaveBeenCalledWith(a.id);
       expect(fixture.componentInstance['selectedCount']()).toBe(0);

@@ -1,11 +1,17 @@
 <div
-  class="flex w-full max-w-sm flex-col gap-5 rounded-xl border border-ink-100 bg-surface-card p-8 shadow-sm"
+  class="panel-card flex w-full max-w-md flex-col gap-6 p-6 text-center sm:p-8"
 >
+  <div
+    class="mx-auto flex size-40 items-center justify-center rounded-full bg-surface p-7 shadow-[inset_0_0_0_6px_var(--color-brand-400)]"
+  >
+    <img ngSrc="mapagino_jugando.png" alt="" width="480" height="563" priority class="h-full w-auto" />
+  </div>
+
   <div class="flex flex-col gap-1">
-    <h1 class="text-xl font-semibold tracking-tight text-ink-900">
+    <h1 class="headline">
       {{ language.t().auth.heading }}
     </h1>
-    <p class="text-sm text-ink-600">{{ language.t().auth.subheading }}</p>
+    <p class="text-base text-ink-500">{{ language.t().auth.subheading }}</p>
   </div>
 
   @if (error(); as errorKey) {

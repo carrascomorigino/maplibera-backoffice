@@ -53,7 +53,7 @@ export interface ResourceTranslateRequestedEvent {
     '[attr.inert]': 'busy() ? "" : null',
     '[attr.aria-busy]': 'busy()',
     class:
-      'relative flex min-w-0 flex-col gap-2 rounded-2xl border border-ink-100 bg-surface-card p-3 sm:p-4 shadow-[0_1px_2px_-1px_rgba(23,21,31,0.06),0_1px_3px_rgba(23,21,31,0.04)] transition-shadow hover:shadow-[0_2px_4px_-1px_rgba(23,21,31,0.08),0_4px_8px_rgba(23,21,31,0.05)]',
+      'panel-card relative flex min-w-0 flex-col gap-3 p-4 sm:p-5',
   },
 })
 export class ResourceCard {
@@ -69,10 +69,16 @@ export class ResourceCard {
   /** Locks the card while a save or delete for this item is in flight. */
   protected readonly busy = computed(() => this.resourceService.isPending(this.resource().id));
   readonly selected = input<boolean>(false);
+  /** First and last inside its own group, so the moves that do nothing are off. */
+  readonly isFirst = input<boolean>(false);
+  readonly isLast = input<boolean>(false);
 
   readonly editRequested = output<ResourceEditRequestedEvent>();
   readonly translateRequested = output<ResourceTranslateRequestedEvent>();
   readonly selectionToggled = output<void>();
+  readonly moveToTopRequested = output<void>();
+  readonly moveUpRequested = output<void>();
+  readonly moveDownRequested = output<void>();
 
   private readonly _selectedLanguage = signal<ContentLanguage | undefined>(undefined);
 

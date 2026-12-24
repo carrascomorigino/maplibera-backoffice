@@ -63,6 +63,17 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "local": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true,
+              "fileReplacements": [
+                {
+                  "replace": "src/environments/environment.ts",
+                  "with": "src/environments/environment.local.ts"
+                }
+              ]
             }
           },
           "defaultConfiguration": "production"
@@ -78,6 +89,10 @@
             },
             "development": {
               "buildTarget": "maplibera-backoffice:build:development"
+            },
+            "local": {
+              "buildTarget": "maplibera-backoffice:build:local",
+              "port": 4201
             }
           },
           "defaultConfiguration": "development"

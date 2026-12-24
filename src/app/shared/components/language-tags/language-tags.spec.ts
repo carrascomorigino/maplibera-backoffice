@@ -73,6 +73,19 @@ describe('LanguageTags', () => {
     expect(tag(fixture, 'en').className).not.toContain('ring');
   });
 
+  it('uses two separate, named buttons, so no button is inside another', () => {
+    const fixture = createFixture({ translatedLanguages: ['en', 'es'], selectedLanguage: 'es' });
+    const remove = removeButton(fixture, 'es')!;
+
+    expect(tag(fixture, 'es').tagName).toBe('BUTTON');
+    expect(tag(fixture, 'es').contains(remove)).toBe(false);
+    expect(remove.getAttribute('aria-label')).toContain('Español');
+    expect(tag(fixture, 'es').getAttribute('aria-pressed')).toBe('true');
+    expect(tag(fixture, 'en').getAttribute('aria-pressed')).toBe('false');
+    // This one starts a translation, so it is not a toggle.
+    expect(tag(fixture, 'fr').hasAttribute('aria-pressed')).toBe(false);
+  });
+
   it('emits translateRequested when clicking a gray (untranslated) tag', () => {
     const fixture = createFixture({ translatedLanguages: ['en'], selectedLanguage: 'en' });
     const spy = vi.fn();

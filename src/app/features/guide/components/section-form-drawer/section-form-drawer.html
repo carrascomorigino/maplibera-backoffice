@@ -4,7 +4,7 @@
   class="flex h-full w-full min-w-0 max-w-full flex-col overflow-hidden sm:w-[26rem]"
 >
   <div class="flex min-w-0 flex-1 flex-col gap-4 overflow-y-auto overflow-x-hidden p-6">
-    <h2 class="text-lg font-semibold tracking-tight text-ink-900">
+    <h2 class="headline headline-sm">
       {{
         section()
           ? language.t().guide.sectionForm.editHeading
@@ -14,7 +14,7 @@
 
     <span
       data-testid="working-language-indicator"
-      class="w-fit rounded-full bg-brand-50 px-2 py-1 text-xs font-medium text-brand-700"
+      class="w-fit rounded-full bg-brand-100 px-2.5 py-1 text-xs font-medium text-brand-700"
     >
       {{
         language.t().guide.sectionForm.workingLanguageLabel(contentLanguageLabels[targetLanguage()])
@@ -88,7 +88,11 @@
       <label data-testid="description-label" class="mb-1 block text-sm font-medium text-ink-700">{{
         language.t().guide.sectionForm.descriptionLabel
       }}</label>
-      <app-markdown-editor formControlName="description" [maxLength]="descriptionMaxLength" />
+      <app-markdown-editor
+        formControlName="description"
+        [maxLength]="descriptionMaxLength"
+        [label]="language.t().guide.sectionForm.descriptionLabel"
+      />
     </div>
 
     @if (staleSourceLanguage() && descriptionSuggestionDiffers()) {
@@ -210,7 +214,7 @@
     <app-question-editor formControlName="question" />
   </div>
 
-  <div class="flex gap-2 border-t border-ink-100 bg-surface-muted p-6">
+  <div class="flex flex-wrap gap-2 border-t border-ink-900/12 bg-surface p-4 sm:px-6">
     <button
       mat-flat-button
       type="button"

@@ -1,3 +1,8 @@
+import type {
+  PublicFigureGroup,
+  PublicFigureSocialLinks,
+} from '../../../features/public-figures/models/public-figure.model';
+
 export type UiLanguage = 'es' | 'en';
 
 export interface Translations {
@@ -10,6 +15,7 @@ export interface Translations {
     newsLink: string;
     organizationsLink: string;
     professionalsLink: string;
+    publicFiguresLink: string;
   };
   auth: {
     heading: string;
@@ -33,6 +39,7 @@ export interface Translations {
   languageTags: {
     untranslatedAria: (languageName: string) => string;
     needsUpdateAria: (languageName: string) => string;
+    removeAria: (languageName: string) => string;
     removeConfirmTitle: string;
     removeConfirmMessage: (languageName: string) => string;
     removeConfirmConfirmButton: string;
@@ -74,6 +81,7 @@ export interface Translations {
     goToImageAria: (index: number) => string;
     previousImageAria: string;
     nextImageAria: string;
+    trackAria: string;
   };
   fieldLimits: {
     charactersRemaining: (count: number) => string;
@@ -87,8 +95,27 @@ export interface Translations {
     deleteConfirmMessage: (count: number) => string;
     deleteConfirmConfirmButton: string;
     deleteConfirmCancelButton: string;
+    movedToTrashNotice: (count: number) => string;
     actionFailedNotice: string;
     actionFailedDismiss: string;
+  };
+  trash: {
+    openButton: string;
+    title: string;
+    help: string;
+    loadingLabel: string;
+    emptyState: string;
+    statusLabels: Record<'draft' | 'published' | 'paused', string>;
+    removedOn: (date: string) => string;
+    restoreButton: string;
+    restoreAria: (itemTitle: string) => string;
+    restoredNotice: (itemTitle: string) => string;
+    notInTrashError: string;
+    slugTakenError: (slug: string) => string;
+    restoreFailedError: string;
+    loadFailedError: string;
+    retryButton: string;
+    closeButton: string;
   };
   dashboard: {
     heading: string;
@@ -97,6 +124,7 @@ export interface Translations {
     newsLabel: string;
     organizationsLabel: string;
     professionalsLabel: string;
+    publicFiguresLabel: string;
     totalLabel: string;
     publishedLabel: string;
     draftLabel: string;
@@ -193,20 +221,26 @@ export interface Translations {
       addRecipeButton: string;
       addMultimediaButton: string;
       addAppButton: string;
+      addGameButton: string;
       filterAllLabel: string;
       filterNutritionLabel: string;
       filterRecipesLabel: string;
       filterMultimediaLabel: string;
       filterAppsLabel: string;
+      filterGamesLabel: string;
       categoryHeadingNutrition: string;
       categoryHeadingRecipes: string;
       categoryHeadingMultimedia: string;
       categoryHeadingApps: string;
+      categoryHeadingGames: string;
       emptyCategoryState: string;
       editButton: string;
       publishAction: string;
       pauseAction: string;
       reorderAriaLabel: (title: string) => string;
+      moveToTopAriaLabel: (slug: string) => string;
+      moveUpAriaLabel: (slug: string) => string;
+      moveDownAriaLabel: (slug: string) => string;
     };
     resourceForm: {
       editHeading: (category: string) => string;
@@ -247,13 +281,21 @@ export interface Translations {
       multimedia: {
         mediaTypeLabel: string;
         mediaTypeDocumentary: string;
+        mediaTypeMovie: string;
+        mediaTypeSeries: string;
+        mediaTypeCartoon: string;
         mediaTypeBook: string;
         mediaTypePodcast: string;
         externalUrlLabel: string;
+        trailerUrlLabel: string;
       };
       apps: {
         appStoreUrlLabel: string;
         playStoreUrlLabel: string;
+      };
+      games: {
+        externalUrlLabel: string;
+        platformsLabel: string;
       };
     };
   };
@@ -272,6 +314,8 @@ export interface Translations {
       categoryBadgeEvent: string;
       publishedAtIndicator: (date: string) => string;
       eventDateIndicator: (date: string) => string;
+      pastEventBadge: string;
+      pastEventHint: string;
       countryAvailabilityIndicator: (countries: string) => string;
       countryAvailabilityWorldwide: string;
     };
@@ -325,6 +369,7 @@ export interface Translations {
       filterNgoLabel: string;
       filterSocialNetworkLabel: string;
       filterCampaignLabel: string;
+      filterCertificationLabel: string;
       statusFilterAllLabel: string;
       statusFilterDraftLabel: string;
       statusFilterPublishedLabel: string;
@@ -337,6 +382,7 @@ export interface Translations {
       typeBadgeNgo: string;
       typeBadgeSocialNetwork: string;
       typeBadgeCampaign: string;
+      typeBadgeCertification: string;
       scopeGlobalLabel: string;
       reorderAriaLabel: (slug: string) => string;
       moveToTopAriaLabel: (slug: string) => string;
@@ -356,6 +402,7 @@ export interface Translations {
       typeNgoOption: string;
       typeSocialNetworkOption: string;
       typeCampaignOption: string;
+      typeCertificationOption: string;
       nameLabel: string;
       slugLabel: string;
       slugPatternError: string;
@@ -380,6 +427,67 @@ export interface Translations {
       telegramLabel: string;
       whatsappLabel: string;
       volunteerFormUrlLabel: string;
+      saveButton: string;
+      publishButton: string;
+      cancelButton: string;
+      workingLanguageLabel: (languageName: string) => string;
+      suggestionLoadingText: string;
+      suggestionFailedNotice: string;
+      suggestionFailedDismiss: string;
+      previewButton: string;
+      acceptTranslationButton: string;
+      previewLoadingText: string;
+      actionFailedNotice: string;
+      actionFailedDismiss: string;
+    };
+  };
+  publicFigures: {
+    /** Name of one item of the group, for a card badge or a form option. */
+    groups: Record<PublicFigureGroup, string>;
+    /** Name of the whole group, for a filter. */
+    groupsPlural: Record<PublicFigureGroup, string>;
+    socialNetworks: Record<keyof PublicFigureSocialLinks, string>;
+    publicFiguresList: {
+      heading: string;
+      addButton: string;
+      filterGroupAriaLabel: string;
+      statusFilterAriaLabel: string;
+      filterAllLabel: string;
+      statusFilterAllLabel: string;
+      statusFilterDraftLabel: string;
+      statusFilterPublishedLabel: string;
+      statusFilterPausedLabel: string;
+      emptyState: string;
+      editButton: string;
+      publishAction: string;
+      pauseAction: string;
+      sourceLink: (date: string) => string;
+      reorderAriaLabel: (slug: string) => string;
+      moveToTopAriaLabel: (slug: string) => string;
+      moveUpAriaLabel: (slug: string) => string;
+      moveDownAriaLabel: (slug: string) => string;
+    };
+    publicFigureForm: {
+      editHeading: string;
+      newHeading: string;
+      groupLabel: string;
+      nameLabel: string;
+      slugLabel: string;
+      slugPatternError: string;
+      duplicateSlugError: string;
+      bioLabel: string;
+      imageRowLabel: string;
+      addImageButton: string;
+      imageDescriptionLabel: string;
+      videoUrlLabel: string;
+      countryLabel: string;
+      noCountryOption: string;
+      sourceLegend: string;
+      sourceHelp: string;
+      sourceUrlLabel: string;
+      sourceUrlRequiredError: string;
+      sourceDateLabel: string;
+      sourceDateRequiredError: string;
       saveButton: string;
       publishButton: string;
       cancelButton: string;
@@ -421,6 +529,9 @@ export interface Translations {
       specialtyBadgeCoach: string;
       scopeGlobalLabel: string;
       reorderAriaLabel: (slug: string) => string;
+      moveToTopAriaLabel: (slug: string) => string;
+      moveUpAriaLabel: (slug: string) => string;
+      moveDownAriaLabel: (slug: string) => string;
       photoAlt: (name: string) => string;
       contactLinkWebsiteAria: string;
       contactLinkInstagramAria: string;

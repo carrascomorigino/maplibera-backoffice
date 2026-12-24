@@ -3,6 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { API_BASE_URL } from '../../../core/http/api-base-url.token';
 import { firstValueFrom } from 'rxjs';
 import { PendingIds } from '../../../shared/utils/pending-ids';
+import { TrashBin } from '../../../shared/utils/trash-bin';
 import {
   PROFESSIONAL_SPECIALTIES,
   Professional,
@@ -73,6 +74,14 @@ export class ProfessionalService {
   private readonly pending = new PendingIds();
 
   private readonly state = signal<Professional[]>([]);
+
+  /** Removed items. `delete` sends an item here; restoring one puts it back in the list. */
+  readonly trash = new TrashBin<Professional>(
+    this.http,
+    this.baseUrl,
+    (item) => this.state.update((items) => [...items, item]),
+    () => this.refresh(),
+  );
 
   private readonly specialtyOrder = new Map(
     PROFESSIONAL_SPECIALTIES.map((specialty, index) => [specialty, index]),
@@ -161,6 +170,15 @@ export class ProfessionalService {
     );
     this.replace(updated);
     return updated;
+  }
+
+  async delete(id: string): Promise<void> {
+    await this.pending.track(id, () =>
+      firstValueFrom(this.http.delete<void>(`${this.baseUrl}/${id}`)),
+    );
+    this.state.update((professionals) =>
+      professionals.filter((professional) => professional.id !== id),
+    );
   }
 
   async reorder(specialty: ProfessionalSpecialty, orderedIds: string[]): Promise<void> {

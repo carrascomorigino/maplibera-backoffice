@@ -68,6 +68,30 @@ describe('SectionsListPage', () => {
     });
   }
 
+  it('keeps the keyboard focus on the item after a move', async () => {
+    service.seed(['a', 'b', 'c'].map((slug, i) => makeSection({ slug, order: i, translations: { en: { title: slug, description: '' } } })));
+    const fixture = createFixture();
+    document.body.append(fixture.nativeElement);
+    const find = (name: string, slug: string) =>
+      [
+        ...(fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>(
+          `[data-testid="move-${name}-button"]`,
+        ),
+      ].find((button) => button.getAttribute('aria-label')!.includes(` ${slug} `))!;
+
+    find('up', 'c').focus();
+    find('up', 'c').click();
+    await fixture.whenStable();
+    expect(document.activeElement).toBe(find('up', 'c'));
+
+    // It is the first one now, so "up" is off and the focus goes to the next button that works.
+    find('up', 'c').click();
+    await fixture.whenStable();
+    expect(find('up', 'c').disabled).toBe(true);
+    expect(document.activeElement).toBe(find('down', 'c'));
+    fixture.nativeElement.remove();
+  });
+
   it('shows the page heading', () => {
     const fixture = createFixture();
 
@@ -120,8 +144,7 @@ describe('SectionsListPage', () => {
       currentIndex: 2,
       container: { data: sections },
     } as CdkDragDrop<Section[]>);
-    await Promise.resolve();
-    await Promise.resolve();
+    await new Promise((resolve) => setTimeout(resolve));
 
     expect(service.sections().map((s) => s.slug)).toEqual([b.slug, c.slug, a.slug]);
   });
@@ -272,8 +295,7 @@ describe('SectionsListPage', () => {
 
       fixture.componentInstance['toggleSelection'](a.id);
       fixture.componentInstance['requestBulkDelete']();
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.delete).toHaveBeenCalledWith(a.id);
       expect(fixture.componentInstance['selectedCount']()).toBe(0);
@@ -307,8 +329,7 @@ describe('SectionsListPage', () => {
 
       fixture.componentInstance['toggleSelection'](a.id);
       fixture.componentInstance['requestBulkDelete']();
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(snackBar.open).toHaveBeenCalled();
       expect(fixture.componentInstance['selectedCount']()).toBe(1);
@@ -379,8 +400,7 @@ describe('SectionsListPage', () => {
       const fixture = createFixture();
 
       fixture.componentInstance['onMoveToTop'](b.id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.sections().map((s) => s.slug)).toEqual([b.slug, a.slug, c.slug]);
     });
@@ -393,8 +413,7 @@ describe('SectionsListPage', () => {
       const fixture = createFixture();
 
       fixture.componentInstance['onMoveUp'](c.id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.sections().map((s) => s.slug)).toEqual([a.slug, c.slug, b.slug]);
     });
@@ -407,8 +426,7 @@ describe('SectionsListPage', () => {
       const fixture = createFixture();
 
       fixture.componentInstance['onMoveDown'](a.id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.sections().map((s) => s.slug)).toEqual([b.slug, a.slug, c.slug]);
     });
@@ -422,8 +440,7 @@ describe('SectionsListPage', () => {
       const snackBar = TestBed.inject(MatSnackBar);
 
       fixture.componentInstance['onMoveUp'](b.id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(snackBar.open).toHaveBeenCalled();
     });
@@ -472,8 +489,7 @@ describe('SectionsListPage', () => {
         currentIndex: 1,
         container: { data: sections },
       } as CdkDragDrop<Section[]>);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
       fixture.detectChanges();
 
       expect(fixture.componentInstance['visibleCount']()).toBe(48);

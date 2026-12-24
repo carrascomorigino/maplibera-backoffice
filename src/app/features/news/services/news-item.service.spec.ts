@@ -170,4 +170,14 @@ describe('NewsItemService', () => {
 
     await expect(promise).rejects.toBeTruthy();
   });
+
+  it('puts a restored item back in the list', async () => {
+    await setup([item({ id: 'a' })]);
+
+    const promise = service.trash.restore('b');
+    httpMock.expectOne(`${BASE_URL}/trash/b/restore`).flush(item({ id: 'b' }));
+    await promise;
+
+    expect(service.items().map((entry) => entry.id)).toEqual(['a', 'b']);
+  });
 });

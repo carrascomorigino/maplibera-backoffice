@@ -7,6 +7,7 @@ import { NewsItemService } from '../../services/news-item.service';
 import { LanguageService } from '../../../../core/i18n/language.service';
 import { NewsItem } from '../../models/news-item.model';
 import { FakeNewsItemService, makeNewsItem } from '../../testing/fake-news-item-service';
+import { TODAY } from '../../../../shared/utils/today';
 
 describe('NewsCard', () => {
   let service: FakeNewsItemService;
@@ -20,6 +21,7 @@ describe('NewsCard', () => {
       providers: [
         { provide: NewsItemService, useValue: service },
         { provide: MatSnackBar, useValue: { open: snackBarOpen } },
+        { provide: TODAY, useValue: () => '2026-12-23' },
       ],
     });
     language = TestBed.inject(LanguageService);
@@ -203,6 +205,63 @@ describe('NewsCard', () => {
     ).click();
 
     expect(selectionToggled).toHaveBeenCalled();
+  });
+
+  describe('past events', () => {
+    function statusButton(fixture: ReturnType<typeof createFixture>, item: NewsItem) {
+      return fixture.nativeElement.querySelector(
+        `[data-testid="status-action-${item.slug}"]`,
+      ) as HTMLButtonElement;
+    }
+
+    it('marks a past event and disables Publish', () => {
+      const item = eventItem();
+      const fixture = createFixture(item);
+
+      expect(
+        fixture.nativeElement
+          .querySelector('[data-testid="past-event-badge"]')
+          ?.textContent?.trim(),
+      ).toBe(language.t().news.newsList.pastEventBadge);
+      const button = statusButton(fixture, item);
+      expect(button.getAttribute('aria-disabled')).toBe('true');
+      expect(button.disabled).toBe(false); // stays focusable, so the hint can be read
+      button.click();
+      expect(service.publish).not.toHaveBeenCalled();
+      const hint = fixture.nativeElement.querySelector('[data-testid="past-event-hint"]');
+      expect(hint?.textContent?.trim()).toBe(language.t().news.newsList.pastEventHint);
+      expect(button.getAttribute('aria-describedby')).toBe(hint?.id);
+    });
+
+    it('still lets a published past event be paused', () => {
+      const item: NewsItem = { ...eventItem(), status: 'published' };
+      const fixture = createFixture(item);
+
+      const button = statusButton(fixture, item);
+      expect(button.disabled).toBe(false);
+      button.click();
+
+      expect(service.pause).toHaveBeenCalledWith(item.id);
+    });
+
+    it('never changes the saved status by itself', () => {
+      createFixture({ ...eventItem(), status: 'published' });
+
+      expect(service.pause).not.toHaveBeenCalled();
+    });
+
+    it('leaves an event of today, a future event and news enabled', () => {
+      for (const item of [
+        { ...eventItem(), eventDate: '2026-12-23' },
+        { ...eventItem(), eventDate: '2027-01-01' },
+        newsItem(),
+      ]) {
+        const fixture = createFixture(item);
+
+        expect(fixture.nativeElement.querySelector('[data-testid="past-event-badge"]')).toBeNull();
+        expect(statusButton(fixture, item).getAttribute('aria-disabled')).not.toBe('true');
+      }
+    });
   });
 
   describe('busy lock', () => {

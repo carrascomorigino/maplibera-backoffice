@@ -12,6 +12,95 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-24 — Backend deployed and the 41 drafts are in the live database
+
+**Deploy.** Cloud Run revision `maplibera-backend-00015-gkd` has the same source as backend commit `4eb177a`
+(public figures, games, certifications). To go back: `gcloud run services update-traffic maplibera-backend
+--to-revisions=maplibera-backend-00014-hl7=100 --project=maplibera --region=us-central1`. This pins the traffic, so use
+`--to-latest` after the next good deploy. While the old revision runs, do not edit a game: it answers 500.
+
+**Old link removed.** The tag `strict` gave a public URL to a revision from October, from before the trash and the
+rule that gives drafts only to admins.
+
+**A 401 proves nothing.** The login check runs before the routes, so an unknown path also answers 401. To prove a
+deploy, compare the uploaded source with the commit and read a 200 from a signed-in session.
+
+**Import.** All 41 are drafts with the id `seed-<slug>`. A compare with a backup from just before the write showed
+108 old items unchanged and still 6 published items.
+
+**Follow-ups.** The import removes `meta`, so the database does not show that image permissions are open. Before an
+item is published, check `meta.imageRightsToConfirm` in its seed file (26 of the 41 have it).
+No signed-in `GET /version` was seen on the new revision yet: open the phone app once and look for a 200 in the log.
+Backend commit `4eb177a` is not in `master`, so a deploy from there removes the new types from the API.
+
+## 2026-12-24 — Draft content for public figures, organizations and games, and AXE fixes
+
+**Content.** 41 new drafts in `docs/seed/` (public figures, organizations, games, books, podcasts, one news
+item, one guide section, health professionals). They were imported to the emulator only, never to the live
+database. The health professionals file is ignored by git on purpose, because this repository is public.
+
+**The rule for a person.** Own words, in a dated source, that name the animals as the reason. If the key
+sentence is the journalist's, or the animals are only a side reason, the person stays out. `sourceUrl` is the page
+that gives the reason, even when a newer page only confirms "vegan". That is why some dates are old.
+
+**AXE.** The lists hid errors while they were empty, and so did the forms: check both with real items.
+`MarkdownEditor` and `StringListEditor` now take a `label`, because a `<label>` next to them does not reach
+their fields. The page has one `<main>`, and a language tag is now two buttons, not a button in a button.
+`aria-hidden-focus` on `.cdk-focus-trap-anchor` can still appear with an open drawer: it comes from the
+CDK, and the Tab key returns to the form.
+
+**Reorder with the keyboard.** The resource and professional cards now have the same move buttons as the other
+lists. A row that changes its place in the DOM loses the focus, so all five lists use `rememberFocus`. The row
+labels promised keys that no code handled; they now only say that a row can be dragged.
+
+**Follow-ups.** No proven event in Peru, nutritionist or
+dentist was found. Image permissions are not confirmed (see `meta`).
+
+## 2026-12-24 — Trash with restore, and the vegan content is in the live database
+
+**Trash.** The backend moves a removed item to a second collection, so no list needs a filter. Here,
+`TrashBin` (`shared/utils/trash-bin.ts`) holds the trash of one feature and gives a restored item back
+to its service. There is no "delete forever" on purpose. A restore needs a free slug (409).
+
+**Import.** The `docs/seed/vegan-*.json` files were imported once, by a local script that is not in the
+repo. New items are drafts with the id `seed-<slug>`. Published items were not touched, so the English
+text and the question that the seed has for `que-es-el-veganismo` are not live. Past 2026 events are
+in the trash.
+
+**Follow-ups.** Before an item is published: confirm image permissions and license numbers (see `meta`
+in the seed files).
+
+## 2026-12-23 — Vegan seed content for Peru and the world, and past events
+
+**What counts as vegan here.** Veganism is an ethical position against the use of animals (food,
+clothes, cosmetics, tests, shows). A plant-based diet is only one part of it, so the two words are never
+synonyms in the content. Films that do not call themselves vegan say so in their text.
+
+**Past events are derived, never written.** `isPastEvent` compares `eventDate` with the local day
+(`TODAY` token). The card shows a badge and blocks Publish; Pause still works. Nothing changes the saved
+status by itself, because the dev environment uses the live API. `eventDate` is a start date with no end
+date, so an event of several days counts as past from its second day.
+
+**Seed files.** `docs/seed/*.json` is not imported by any script. `meta` (sources, image credits, doubts)
+is for editors only and must be removed before an import.
+
+**Follow-ups.** The backend must accept `movie`, `series`, `cartoon` and `videoUrl` for multimedia before
+those items can be saved. Image permissions and license numbers in the official registers are not
+confirmed.
+
+## 2026-12-22 — Component shapes aligned with the Mapagino web
+
+The colors already came from the Mapagino tokens, but the shapes did not, so the app still looked like
+stock Material. The reference is `tokens.css` and `style.css` in the `mapagino` web repo.
+
+**Where to change things.** Material parts (buttons, toggles, fields, dialogs, drawers) are set with the
+`mat.*-overrides` mixins in `src/material-theme.scss`; the old `--mdc-*` variables had no effect in
+Material 21. Shared shapes are the `headline`, `panel-card`, `icon-chip` and `nav-pill` utilities in
+`src/styles.css`. Anton has one weight, so a font-weight utility on a headline gives fake bold.
+
+**Deliberately different from the web.** Card titles stay in Roboto with normal case, because editors
+must see the real capitals. The dark theme of the web is not ported.
+
 ## 2026-08-29 — Firebase Auth, token interceptor, and a real production backend URL
 
 The starting request was "replace localStorage with HTTP calls". That part was already done in

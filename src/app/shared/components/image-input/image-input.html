@@ -4,18 +4,10 @@
     [attr.aria-label]="label()"
     (change)="setMode($event)"
   >
-    <mat-button-toggle
-      value="url"
-      data-testid="image-input-mode-url"
-      [attr.aria-pressed]="mode() === 'url'"
-    >
+    <mat-button-toggle value="url" data-testid="image-input-mode-url">
       {{ language.t().imageInput.urlModeLabel }}
     </mat-button-toggle>
-    <mat-button-toggle
-      value="upload"
-      data-testid="image-input-mode-upload"
-      [attr.aria-pressed]="mode() === 'upload'"
-    >
+    <mat-button-toggle value="upload" data-testid="image-input-mode-upload">
       {{ language.t().imageInput.uploadModeLabel }}
     </mat-button-toggle>
   </mat-button-toggle-group>

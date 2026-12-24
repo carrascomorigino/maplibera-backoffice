@@ -16,5 +16,7 @@ export function categoryLabel(
       return labels.categoryHeadingMultimedia;
     case 'apps':
       return labels.categoryHeadingApps;
+    case 'games':
+      return labels.categoryHeadingGames;
   }
 }

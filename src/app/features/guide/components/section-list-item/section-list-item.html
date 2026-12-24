@@ -4,7 +4,7 @@
       data-testid="select-checkbox"
       [checked]="selected()"
       (change)="selectionToggled.emit()"
-      [attr.aria-label]="language.t().bulkSelection.itemCheckboxAria(section().slug)"
+      [aria-label]="language.t().bulkSelection.itemCheckboxAria(section().slug)"
     />
     <span
       cdkDragHandle
@@ -67,7 +67,7 @@
 }
 
 <div>
-  <p data-testid="section-title" class="line-clamp-2 break-words font-medium text-ink-900">
+  <p data-testid="section-title" class="line-clamp-2 break-words text-lg font-bold leading-6 text-ink-900">
     {{ translation()?.title }}
   </p>
   <p data-testid="section-slug" class="truncate font-mono text-xs text-ink-500">
@@ -94,7 +94,7 @@
     </div>
   }
 
-  <p data-testid="country-availability-indicator" class="mt-1 text-xs text-ink-400">
+  <p data-testid="country-availability-indicator" class="mt-1 text-xs text-ink-500">
     {{ countryAvailabilityIndicator() }}
   </p>
 </div>

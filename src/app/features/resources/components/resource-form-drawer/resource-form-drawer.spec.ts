@@ -7,9 +7,11 @@ import { TranslationSuggestionService } from '../../../../shared/services/transl
 import { LanguageService } from '../../../../core/i18n/language.service';
 import {
   AppResource,
+  GameResource,
   MultimediaResource,
   RecipeResource,
   Resource,
+  ResourceCategory,
 } from '../../models/resource.model';
 import { FakeResourceService, makeResource } from '../../testing/fake-resource-service';
 import { TITLE_MAX_LENGTH, SHORT_DESCRIPTION_MAX_LENGTH } from '../../utils/field-limits';
@@ -42,7 +44,7 @@ describe('ResourceFormDrawer', () => {
   });
 
   function createFixture(
-    category: 'nutrition' | 'recipes' | 'multimedia' | 'apps' = 'nutrition',
+    category: ResourceCategory = 'nutrition',
     targetLanguage: 'es' | 'en' | 'fr' | 'pt' = 'en',
   ) {
     const fixture = TestBed.createComponent(ResourceFormDrawer);
@@ -94,6 +96,27 @@ describe('ResourceFormDrawer', () => {
     expect(service.resources()[0].status).toBe('draft');
     expect(service.resources()[0].translations.en?.title).toBe('Omega 3');
     expect(saved).toBe(true);
+  });
+
+  it('saves a game with its link and platforms as shared fields', async () => {
+    const fixture = createFixture('games');
+    const component = fixture.componentInstance;
+
+    component.form.controls.title.setValue('A game');
+    component.form.controls.shortDescription.setValue('About animals');
+    component.form.controls.categoryFields.setValue({
+      externalUrl: 'https://example.com/game',
+      platforms: ['Web'],
+    });
+    fixture.detectChanges();
+    buttons(fixture).save.click();
+    await settle();
+
+    const game = service.resources()[0] as GameResource;
+    expect(game.category).toBe('games');
+    expect(game.externalUrl).toBe('https://example.com/game');
+    expect(game.platforms).toEqual(['Web']);
+    expect(game.translations.en).toEqual({ title: 'A game', shortDescription: 'About animals' });
   });
 
   it('creates and publishes on Publish for a new resource', async () => {
@@ -252,7 +275,7 @@ describe('ResourceFormDrawer', () => {
   });
 
   describe('video link', () => {
-    it.each(['nutrition', 'recipes', 'apps'] as const)(
+    it.each(['nutrition', 'recipes', 'multimedia', 'apps'] as const)(
       'shows the video link field for %s',
       (category) => {
         const fixture = createFixture(category);
@@ -262,12 +285,6 @@ describe('ResourceFormDrawer', () => {
         ).not.toBeNull();
       },
     );
-
-    it('hides the video link field for multimedia', () => {
-      const fixture = createFixture('multimedia');
-
-      expect(fixture.nativeElement.querySelector('input[formcontrolname="videoUrl"]')).toBeNull();
-    });
 
     it('rejects a malformed URL and accepts a valid one', () => {
       const fixture = createFixture('nutrition');
@@ -288,7 +305,7 @@ describe('ResourceFormDrawer', () => {
       expect(buttons(fixture).save.disabled).toBe(false);
     });
 
-    it('persists the video link for a category that supports it', async () => {
+    it('persists the video link', async () => {
       const fixture = createFixture('apps');
       const component = fixture.componentInstance;
 
@@ -303,22 +320,24 @@ describe('ResourceFormDrawer', () => {
       expect(updated.videoUrl).toBe('https://example.com/video.mp4');
     });
 
-    it('omits the video link from the persisted payload for multimedia', async () => {
+    it('persists the trailer link of a film', async () => {
       const fixture = createFixture('multimedia');
       const component = fixture.componentInstance;
 
       component.form.controls.title.setValue('Doc');
       component.form.controls.shortDescription.setValue('A documentary');
       component.form.controls.categoryFields.setValue({
-        mediaType: 'documentary',
+        mediaType: 'movie',
         externalUrl: 'https://example.com/watch',
       });
+      component.form.controls.videoUrl.setValue('https://example.com/trailer');
       fixture.detectChanges();
       buttons(fixture).save.click();
       await settle();
 
-      const updated = service.resources()[0] as unknown as Record<string, unknown>;
-      expect(updated['videoUrl']).toBeUndefined();
+      const updated = service.resources()[0] as MultimediaResource;
+      expect(updated.mediaType).toBe('movie');
+      expect(updated.videoUrl).toBe('https://example.com/trailer');
     });
   });
 

@@ -73,6 +73,30 @@ describe('OrganizationsListPage', () => {
     });
   }
 
+  it('keeps the keyboard focus on the item after a move', async () => {
+    service.seed(['a', 'b', 'c'].map((slug, i) => orgFixture('ngo', slug, i)));
+    const fixture = createFixture();
+    document.body.append(fixture.nativeElement);
+    const find = (name: string, slug: string) =>
+      [
+        ...(fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>(
+          `[data-testid="move-${name}-button"]`,
+        ),
+      ].find((button) => button.getAttribute('aria-label')!.includes(` ${slug} `))!;
+
+    find('up', 'c').focus();
+    find('up', 'c').click();
+    await fixture.whenStable();
+    expect(document.activeElement).toBe(find('up', 'c'));
+
+    // It is the first one now, so "up" is off and the focus goes to the next button that works.
+    find('up', 'c').click();
+    await fixture.whenStable();
+    expect(find('up', 'c').disabled).toBe(true);
+    expect(document.activeElement).toBe(find('down', 'c'));
+    fixture.nativeElement.remove();
+  });
+
   it('shows an empty state when there are no organizations', () => {
     const fixture = createFixture();
 
@@ -100,6 +124,20 @@ describe('OrganizationsListPage', () => {
       fixture.nativeElement.querySelectorAll('[data-testid="organization-name"]'),
     ).map((el) => (el as HTMLElement).textContent?.trim());
     expect(names).toEqual(['an-ngo']);
+  });
+
+  it('has a filter and a card badge for certifications', () => {
+    service.seed([orgFixture('certification', 'a-label', 0), orgFixture('ngo', 'an-ngo', 1)]);
+    const fixture = createFixture();
+    const native = fixture.nativeElement as HTMLElement;
+    const labels = language.t().organizations.organizationsList;
+
+    expect(native.querySelector('[data-testid="filter-certification"]')?.textContent?.trim()).toBe(
+      labels.filterCertificationLabel,
+    );
+    expect(native.querySelector('[data-testid="type-badge"]')?.textContent?.trim()).toBe(
+      labels.typeBadgeCertification,
+    );
   });
 
   it('filters to a single status when a status filter option is selected', () => {
@@ -187,8 +225,7 @@ describe('OrganizationsListPage', () => {
       currentIndex: 2,
       container: { data: orgs },
     } as CdkDragDrop<Organization[]>);
-    await Promise.resolve();
-    await Promise.resolve();
+    await new Promise((resolve) => setTimeout(resolve));
 
     expect(service.organizations().map((o) => o.slug)).toEqual([b.slug, c.slug, a.slug]);
   });
@@ -250,8 +287,7 @@ describe('OrganizationsListPage', () => {
       const fixture = createFixture();
 
       fixture.componentInstance['onMoveToTop'](b.id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.reorder).toHaveBeenCalledWith([b.id, a.id, c.id]);
     });
@@ -264,8 +300,7 @@ describe('OrganizationsListPage', () => {
       const fixture = createFixture();
 
       fixture.componentInstance['onMoveUp'](c.id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.reorder).toHaveBeenCalledWith([a.id, c.id, b.id]);
     });
@@ -278,8 +313,7 @@ describe('OrganizationsListPage', () => {
       const fixture = createFixture();
 
       fixture.componentInstance['onMoveDown'](a.id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.reorder).toHaveBeenCalledWith([b.id, a.id, c.id]);
     });
@@ -329,8 +363,7 @@ describe('OrganizationsListPage', () => {
       expect(fixture.componentInstance['visibleCount']()).toBe(48);
 
       fixture.componentInstance['onMoveToTop'](orgs[5].id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
       fixture.detectChanges();
 
       expect(fixture.componentInstance['visibleCount']()).toBe(48);
@@ -377,8 +410,7 @@ describe('OrganizationsListPage', () => {
 
       fixture.componentInstance['toggleSelection'](a.id);
       fixture.componentInstance['requestBulkDelete']();
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.delete).toHaveBeenCalledWith(a.id);
       expect(fixture.componentInstance['selectedCount']()).toBe(0);

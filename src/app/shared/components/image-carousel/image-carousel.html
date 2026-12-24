@@ -7,6 +7,10 @@
 } @else if (images().length > 1) {
   <div class="relative aspect-[4/3] w-full">
     <div
+      data-testid="carousel-track"
+      tabindex="0"
+      role="group"
+      [attr.aria-label]="language.t().imageCarousel.trackAria"
       class="scrollbar-hide flex aspect-[4/3] w-full overflow-x-auto rounded-xl"
       style="scroll-snap-type: x mandatory;"
     >
@@ -42,16 +46,19 @@
       <mat-icon class="!text-lg">chevron_right</mat-icon>
     </button>
 
-    <div class="absolute bottom-1 left-1/2 flex -translate-x-1/2 gap-1 rounded-full bg-ink-900/70 px-1.5 py-1">
+    <div class="absolute bottom-1 left-1/2 flex -translate-x-1/2 rounded-full bg-ink-900/70">
       @for (image of images(); track $index; let i = $index) {
         <button
           type="button"
           data-testid="carousel-dot"
-          class="h-2 w-2 rounded-full bg-white transition-opacity"
+          class="flex h-6 w-6 items-center justify-center rounded-full transition-opacity"
           [style.opacity]="activeIndex() === i ? 1 : 0.7"
+          [attr.aria-current]="activeIndex() === i ? 'true' : null"
           [attr.aria-label]="language.t().imageCarousel.goToImageAria(i + 1)"
           (click)="goToSlide(i)"
-        ></button>
+        >
+          <span class="h-2 w-2 rounded-full bg-white"></span>
+        </button>
       }
     </div>
   </div>

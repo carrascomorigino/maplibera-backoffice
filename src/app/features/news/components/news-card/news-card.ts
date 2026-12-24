@@ -22,6 +22,8 @@ import { BusyOverlay } from '../../../../shared/components/busy-overlay/busy-ove
 import { LanguageService } from '../../../../core/i18n/language.service';
 import { LanguageTags } from '../../../../shared/components/language-tags/language-tags';
 import { countryDisplayName } from '../../../../shared/models/country.model';
+import { TODAY } from '../../../../shared/utils/today';
+import { isPastEvent } from '../../utils/past-event';
 import { ConfirmDialog } from '../../../../shared/components/confirm-dialog/confirm-dialog';
 
 export interface NewsEditRequestedEvent {
@@ -44,14 +46,14 @@ export interface NewsTranslateRequestedEvent {
   host: {
     '[attr.inert]': 'busy() ? "" : null',
     '[attr.aria-busy]': 'busy()',
-    class:
-      'relative flex min-w-0 flex-col gap-2 rounded-2xl border border-ink-100 bg-surface-card p-3 sm:p-4 shadow-[0_1px_2px_-1px_rgba(23,21,31,0.06),0_1px_3px_rgba(23,21,31,0.04)] transition-shadow hover:shadow-[0_2px_4px_-1px_rgba(23,21,31,0.08),0_4px_8px_rgba(23,21,31,0.05)]',
+    class: 'panel-card relative flex min-w-0 flex-col gap-3 p-4 sm:p-5',
   },
 })
 export class NewsCard {
   private readonly newsItemService = inject(NewsItemService);
   private readonly dialog = inject(MatDialog);
   private readonly snackBar = inject(MatSnackBar);
+  private readonly today = inject(TODAY);
   protected readonly language = inject(LanguageService);
   protected readonly contentLanguages = CONTENT_LANGUAGES;
   protected readonly contentLanguageLabels = CONTENT_LANGUAGE_LABELS;
@@ -61,6 +63,13 @@ export class NewsCard {
   /** Locks the card while a save or delete for this item is in flight. */
   protected readonly busy = computed(() => this.newsItemService.isPending(this.item().id));
   readonly selected = input<boolean>(false);
+
+  /** Derived, never written back: the environment talks to live data, so opening the list must not
+   * change a saved status. */
+  protected readonly pastEvent = computed(() => isPastEvent(this.item(), this.today()));
+  protected readonly publishBlocked = computed(
+    () => this.pastEvent() && this.item().status !== 'published',
+  );
 
   readonly editRequested = output<NewsEditRequestedEvent>();
   readonly translateRequested = output<NewsTranslateRequestedEvent>();
@@ -137,6 +146,11 @@ export class NewsCard {
 
   protected onStatusAction(): void {
     const item = this.item();
+    // Read the day again: the page may stay open past midnight, and a button that is
+    // `disabledInteractive` still receives focus.
+    if (item.status !== 'published' && isPastEvent(item, this.today())) {
+      return;
+    }
     const action =
       item.status === 'published'
         ? this.newsItemService.pause(item.id)

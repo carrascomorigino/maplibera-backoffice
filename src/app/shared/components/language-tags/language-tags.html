@@ -1,29 +1,31 @@
 <div class="flex flex-wrap items-center gap-1">
   @for (lang of languages(); track lang) {
-    <span
-      [attr.data-testid]="'language-tag-' + lang"
-      [class]="tagClass(lang)"
-      role="button"
-      tabindex="0"
-      [attr.aria-label]="
-        !isTranslated(lang)
-          ? language.t().languageTags.untranslatedAria(contentLanguageLabels[lang])
-          : isStale(lang)
-            ? language.t().languageTags.needsUpdateAria(contentLanguageLabels[lang])
-            : null
-      "
-      (click)="onTagClick(lang)"
-      (keydown.enter)="onTagClick(lang)"
-    >
-      <span>{{ contentLanguageLabels[lang] }}{{ isStale(lang) ? ' ⚠' : '' }}</span>
+    <span class="relative inline-flex">
+      <button
+        type="button"
+        [attr.data-testid]="'language-tag-' + lang"
+        [class]="tagClass(lang)"
+        [attr.aria-pressed]="isTranslated(lang) ? lang === selectedLanguage() : null"
+        [attr.aria-label]="
+          !isTranslated(lang)
+            ? language.t().languageTags.untranslatedAria(contentLanguageLabels[lang])
+            : isStale(lang)
+              ? language.t().languageTags.needsUpdateAria(contentLanguageLabels[lang])
+              : null
+        "
+        (click)="onTagClick(lang)"
+      >
+        {{ contentLanguageLabels[lang] }}{{ isStale(lang) ? ' ⚠' : '' }}
+      </button>
       @if (canRemove(lang)) {
         <button
           type="button"
           [attr.data-testid]="'language-tag-remove-' + lang"
-          class="leading-none text-current"
-          (click)="onRemoveClick($event, lang)"
+          [attr.aria-label]="language.t().languageTags.removeAria(contentLanguageLabels[lang])"
+          class="absolute right-0 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-xs leading-none text-brand-700"
+          (click)="languageRemoved.emit(lang)"
         >
-          ×
+          <span aria-hidden="true">×</span>
         </button>
       }
     </span>

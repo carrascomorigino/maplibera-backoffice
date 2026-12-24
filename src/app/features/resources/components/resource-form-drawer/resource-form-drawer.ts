@@ -31,6 +31,7 @@ import { NutritionFieldsForm } from '../category-fields/nutrition-fields-form/nu
 import { RecipeFieldsForm } from '../category-fields/recipe-fields-form/recipe-fields-form';
 import { MultimediaFieldsForm } from '../category-fields/multimedia-fields-form/multimedia-fields-form';
 import { AppFieldsForm } from '../category-fields/app-fields-form/app-fields-form';
+import { GameFieldsForm } from '../category-fields/game-fields-form/game-fields-form';
 import { ImageGalleryInput } from '../../../../shared/components/image-gallery-input/image-gallery-input';
 import { GalleryImageValue } from '../../../../shared/models/gallery-image-value.model';
 import { ImageValue } from '../../../../shared/models/image-value.model';
@@ -50,6 +51,7 @@ const SHARED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
   recipes: ['preparationMinutes'],
   multimedia: ['mediaType', 'externalUrl'],
   apps: ['appStoreUrl', 'playStoreUrl'],
+  games: ['externalUrl', 'platforms'],
 };
 
 const TRANSLATED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
@@ -57,6 +59,7 @@ const TRANSLATED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
   recipes: ['ingredients', 'steps'],
   multimedia: [],
   apps: [],
+  games: [],
 };
 
 const DEFAULT_CATEGORY_FIELDS: Record<ResourceCategory, Record<string, unknown>> = {
@@ -64,6 +67,7 @@ const DEFAULT_CATEGORY_FIELDS: Record<ResourceCategory, Record<string, unknown>>
   recipes: { preparationMinutes: 0, ingredients: [], steps: [] },
   multimedia: { mediaType: 'documentary', externalUrl: '' },
   apps: { appStoreUrl: '', playStoreUrl: '' },
+  games: { externalUrl: '', platforms: [] },
 };
 
 @Component({
@@ -79,6 +83,7 @@ const DEFAULT_CATEGORY_FIELDS: Record<ResourceCategory, Record<string, unknown>>
     RecipeFieldsForm,
     MultimediaFieldsForm,
     AppFieldsForm,
+    GameFieldsForm,
   ],
   templateUrl: './resource-form-drawer.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -454,9 +459,7 @@ export class ResourceFormDrawer {
         })),
     );
     sharedFields['images'] = imagesPayload;
-    if (category !== 'multimedia') {
-      sharedFields['videoUrl'] = videoUrl || undefined;
-    }
+    sharedFields['videoUrl'] = videoUrl || undefined;
 
     const existing = this.resource();
     if (existing) {

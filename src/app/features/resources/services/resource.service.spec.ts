@@ -186,4 +186,14 @@ describe('ResourceService', () => {
 
     await expect(promise).rejects.toBeTruthy();
   });
+
+  it('puts a restored item back in the list', async () => {
+    await setup([resource({ id: 'a' })]);
+
+    const promise = service.trash.restore('b');
+    httpMock.expectOne(`${BASE_URL}/trash/b/restore`).flush(resource({ id: 'b' }));
+    await promise;
+
+    expect(service.resources().map((entry) => entry.id)).toEqual(['a', 'b']);
+  });
 });

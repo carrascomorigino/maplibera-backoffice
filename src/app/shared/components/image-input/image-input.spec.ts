@@ -100,13 +100,13 @@ describe('ImageInput', () => {
   it('marks the active mode toggle as pressed', () => {
     const fixture = createFixture();
 
-    expect(urlModeButton(fixture).getAttribute('aria-pressed')).toBe('true');
-    expect(uploadModeButton(fixture).getAttribute('aria-pressed')).toBe('false');
+    expect(urlModeButton(fixture).querySelector('button')!.getAttribute('aria-checked')).toBe('true');
+    expect(uploadModeButton(fixture).querySelector('button')!.getAttribute('aria-checked')).toBe('false');
 
     clickUploadMode(fixture);
 
-    expect(urlModeButton(fixture).getAttribute('aria-pressed')).toBe('false');
-    expect(uploadModeButton(fixture).getAttribute('aria-pressed')).toBe('true');
+    expect(urlModeButton(fixture).querySelector('button')!.getAttribute('aria-checked')).toBe('false');
+    expect(uploadModeButton(fixture).querySelector('button')!.getAttribute('aria-checked')).toBe('true');
   });
 
   it('defaults to url mode for a url value', () => {

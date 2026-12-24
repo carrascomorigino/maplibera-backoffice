@@ -3,8 +3,10 @@ import { HttpClient } from '@angular/common/http';
 import { API_BASE_URL } from '../../../core/http/api-base-url.token';
 import { firstValueFrom } from 'rxjs';
 import { PendingIds } from '../../../shared/utils/pending-ids';
+import { TrashBin } from '../../../shared/utils/trash-bin';
 import {
   AppTranslation,
+  GameTranslation,
   MultimediaTranslation,
   MultimediaType,
   NutritionTranslation,
@@ -54,6 +56,7 @@ export type ResourceCreateInput =
         mediaType: MultimediaType;
         externalUrl: string;
         images?: ResourceImageInput[];
+        videoUrl?: string;
       };
       language: ContentLanguage;
       translation: MultimediaTranslation;
@@ -69,6 +72,18 @@ export type ResourceCreateInput =
       };
       language: ContentLanguage;
       translation: AppTranslation;
+    }
+  | {
+      category: 'games';
+      slug: string;
+      sharedFields: {
+        externalUrl: string;
+        platforms: string[];
+        images?: ResourceImageInput[];
+        videoUrl?: string;
+      };
+      language: ContentLanguage;
+      translation: GameTranslation;
     };
 
 @Injectable({ providedIn: 'root' })
@@ -79,6 +94,14 @@ export class ResourceService {
   private readonly pending = new PendingIds();
 
   private readonly state = signal<Resource[]>([]);
+
+  /** Removed items. `delete` sends an item here; restoring one puts it back in the list. */
+  readonly trash = new TrashBin<Resource>(
+    this.http,
+    this.baseUrl,
+    (item) => this.state.update((items) => [...items, item]),
+    () => this.refresh(),
+  );
 
   private readonly categoryOrder = new Map(
     RESOURCE_CATEGORIES.map((category, index) => [category, index]),
@@ -98,6 +121,7 @@ export class ResourceService {
       recipes: [],
       multimedia: [],
       apps: [],
+      games: [],
     };
     for (const resource of this.resources()) {
       groups[resource.category].push(resource);
