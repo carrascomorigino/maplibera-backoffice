@@ -12,6 +12,20 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-24 — Trash with restore, and the vegan content is in the live database
+
+**Trash.** The backend moves a removed item to a second collection, so no list needs a filter. Here,
+`TrashBin` (`shared/utils/trash-bin.ts`) holds the trash of one feature and gives a restored item back
+to its service. There is no "delete forever" on purpose. A restore needs a free slug (409).
+
+**Import.** The `docs/seed/vegan-*.json` files were imported once, by a local script that is not in the
+repo. New items are drafts with the id `seed-<slug>`. Published items were not touched, so the English
+text and the question that the seed has for `que-es-el-veganismo` are not live. Past 2026 events are
+in the trash.
+
+**Follow-ups.** Before an item is published: confirm image permissions and license numbers (see `meta`
+in the seed files).
+
 ## 2026-12-23 — Vegan seed content for Peru and the world, and past events
 
 **What counts as vegan here.** Veganism is an ethical position against the use of animals (food,

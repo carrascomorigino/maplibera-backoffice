@@ -187,8 +187,7 @@ describe('OrganizationsListPage', () => {
       currentIndex: 2,
       container: { data: orgs },
     } as CdkDragDrop<Organization[]>);
-    await Promise.resolve();
-    await Promise.resolve();
+    await new Promise((resolve) => setTimeout(resolve));
 
     expect(service.organizations().map((o) => o.slug)).toEqual([b.slug, c.slug, a.slug]);
   });
@@ -250,8 +249,7 @@ describe('OrganizationsListPage', () => {
       const fixture = createFixture();
 
       fixture.componentInstance['onMoveToTop'](b.id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.reorder).toHaveBeenCalledWith([b.id, a.id, c.id]);
     });
@@ -264,8 +262,7 @@ describe('OrganizationsListPage', () => {
       const fixture = createFixture();
 
       fixture.componentInstance['onMoveUp'](c.id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.reorder).toHaveBeenCalledWith([a.id, c.id, b.id]);
     });
@@ -278,8 +275,7 @@ describe('OrganizationsListPage', () => {
       const fixture = createFixture();
 
       fixture.componentInstance['onMoveDown'](a.id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.reorder).toHaveBeenCalledWith([b.id, a.id, c.id]);
     });
@@ -329,8 +325,7 @@ describe('OrganizationsListPage', () => {
       expect(fixture.componentInstance['visibleCount']()).toBe(48);
 
       fixture.componentInstance['onMoveToTop'](orgs[5].id);
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
       fixture.detectChanges();
 
       expect(fixture.componentInstance['visibleCount']()).toBe(48);
@@ -377,8 +372,7 @@ describe('OrganizationsListPage', () => {
 
       fixture.componentInstance['toggleSelection'](a.id);
       fixture.componentInstance['requestBulkDelete']();
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.delete).toHaveBeenCalledWith(a.id);
       expect(fixture.componentInstance['selectedCount']()).toBe(0);

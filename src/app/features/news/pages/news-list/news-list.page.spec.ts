@@ -124,8 +124,7 @@ describe('NewsListPage', () => {
 
       fixture.componentInstance['toggleSelection'](a.id);
       fixture.componentInstance['requestBulkDelete']();
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve));
 
       expect(service.delete).toHaveBeenCalledWith(a.id);
       expect(fixture.componentInstance['selectedCount']()).toBe(0);

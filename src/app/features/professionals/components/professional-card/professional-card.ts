@@ -10,6 +10,7 @@ import {
 import { NgOptimizedImage } from '@angular/common';
 import { CdkDragHandle } from '@angular/cdk/drag-drop';
 import { MatButtonModule } from '@angular/material/button';
+import { MatCheckboxModule } from '@angular/material/checkbox';
 import { MatIconModule } from '@angular/material/icon';
 import { MatDialog } from '@angular/material/dialog';
 import { MatSnackBar } from '@angular/material/snack-bar';
@@ -52,6 +53,7 @@ interface ContactLinkEntry {
     NgOptimizedImage,
     CdkDragHandle,
     MatButtonModule,
+    MatCheckboxModule,
     MatIconModule,
     LanguageTags,
   ],
@@ -60,8 +62,7 @@ interface ContactLinkEntry {
   host: {
     '[attr.inert]': 'busy() ? "" : null',
     '[attr.aria-busy]': 'busy()',
-    class:
-      'panel-card relative flex min-w-0 flex-col gap-3 p-4 sm:p-5',
+    class: 'panel-card relative flex min-w-0 flex-col gap-3 p-4 sm:p-5',
   },
 })
 export class ProfessionalCard {
@@ -79,6 +80,9 @@ export class ProfessionalCard {
     this.professionalService.isPending(this.professional().id),
   );
 
+  readonly selected = input<boolean>(false);
+
+  readonly selectionToggled = output<void>();
   readonly editRequested = output<ProfessionalEditRequestedEvent>();
   readonly translateRequested = output<ProfessionalTranslateRequestedEvent>();
 

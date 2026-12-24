@@ -1,4 +1,5 @@
 import { computed, signal } from '@angular/core';
+import { FakeTrash } from '../../../shared/testing/fake-trash';
 import { Organization, OrganizationStatus } from '../models/organization.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
 import {
@@ -27,6 +28,8 @@ export function makeOrganization(overrides: Partial<Organization> = {}): Organiz
 
 /** Component-level test double for OrganizationService — see FakeSectionService for rationale. */
 export class FakeOrganizationService {
+  readonly trash = new FakeTrash();
+
   /** Ids the test marks as having a write in flight; drives `isPending`. */
   readonly pendingIds = signal<ReadonlySet<string>>(new Set());
   isPending = (id: string): boolean => this.pendingIds().has(id);

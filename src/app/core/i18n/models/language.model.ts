@@ -87,8 +87,27 @@ export interface Translations {
     deleteConfirmMessage: (count: number) => string;
     deleteConfirmConfirmButton: string;
     deleteConfirmCancelButton: string;
+    movedToTrashNotice: (count: number) => string;
     actionFailedNotice: string;
     actionFailedDismiss: string;
+  };
+  trash: {
+    openButton: string;
+    title: string;
+    help: string;
+    loadingLabel: string;
+    emptyState: string;
+    statusLabels: Record<'draft' | 'published' | 'paused', string>;
+    removedOn: (date: string) => string;
+    restoreButton: string;
+    restoreAria: (itemTitle: string) => string;
+    restoredNotice: (itemTitle: string) => string;
+    notInTrashError: string;
+    slugTakenError: (slug: string) => string;
+    restoreFailedError: string;
+    loadFailedError: string;
+    retryButton: string;
+    closeButton: string;
   };
   dashboard: {
     heading: string;

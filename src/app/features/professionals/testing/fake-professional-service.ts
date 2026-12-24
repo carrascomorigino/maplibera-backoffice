@@ -1,4 +1,5 @@
 import { computed, signal } from '@angular/core';
+import { FakeTrash } from '../../../shared/testing/fake-trash';
 import {
   PROFESSIONAL_SPECIALTIES,
   Professional,
@@ -31,6 +32,8 @@ export function makeProfessional(overrides: Partial<Professional> = {}): Profess
 
 /** Component-level test double for ProfessionalService — see FakeSectionService for rationale. */
 export class FakeProfessionalService {
+  readonly trash = new FakeTrash();
+
   /** Ids the test marks as having a write in flight; drives `isPending`. */
   readonly pendingIds = signal<ReadonlySet<string>>(new Set());
   isPending = (id: string): boolean => this.pendingIds().has(id);
@@ -158,6 +161,10 @@ export class FakeProfessionalService {
           : professional,
       ),
     );
+  });
+
+  delete = vi.fn(async (id: string): Promise<void> => {
+    this._professionals.update((professionals) => professionals.filter((p) => p.id !== id));
   });
 
   publish = vi.fn((id: string): Promise<Professional> => this.setStatus(id, 'published'));

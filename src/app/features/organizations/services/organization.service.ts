@@ -3,6 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { API_BASE_URL } from '../../../core/http/api-base-url.token';
 import { firstValueFrom } from 'rxjs';
 import { PendingIds } from '../../../shared/utils/pending-ids';
+import { TrashBin } from '../../../shared/utils/trash-bin';
 import {
   Organization,
   OrganizationContactLinks,
@@ -38,6 +39,14 @@ export class OrganizationService {
   private readonly pending = new PendingIds();
 
   private readonly state = signal<Organization[]>([]);
+
+  /** Removed items. `delete` sends an item here; restoring one puts it back in the list. */
+  readonly trash = new TrashBin<Organization>(
+    this.http,
+    this.baseUrl,
+    (item) => this.state.update((items) => [...items, item]),
+    () => this.refresh(),
+  );
 
   readonly organizations = computed(() => [...this.state()].sort((a, b) => a.order - b.order));
 

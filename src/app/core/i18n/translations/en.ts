@@ -85,17 +85,38 @@ export const en: Translations = {
   bulkSelection: {
     itemCheckboxAria: (itemLabel) => `Select ${itemLabel}`,
     selectedCountLabel: (count) => (count === 1 ? '1 selected' : `${count} selected`),
-    deleteSelectedButton: 'Delete selected',
+    deleteSelectedButton: 'Move to trash',
     clearSelectionButton: 'Clear selection',
-    deleteConfirmTitle: 'Delete selected items',
+    deleteConfirmTitle: 'Move to trash',
     deleteConfirmMessage: (count) =>
       count === 1
-        ? 'Delete the selected item? This cannot be undone.'
-        : `Delete the ${count} selected items? This cannot be undone.`,
-    deleteConfirmConfirmButton: 'Delete',
+        ? 'Move the selected item to the trash? The app stops showing it. You can restore it later.'
+        : `Move the ${count} selected items to the trash? The app stops showing them. You can restore them later.`,
+    deleteConfirmConfirmButton: 'Move to trash',
     deleteConfirmCancelButton: 'Cancel',
+    movedToTrashNotice: (count) =>
+      count === 1 ? '1 item moved to the trash.' : `${count} items moved to the trash.`,
     actionFailedNotice: 'Something went wrong. Please try again.',
     actionFailedDismiss: 'Dismiss',
+  },
+  trash: {
+    openButton: 'Trash',
+    title: 'Trash',
+    help: 'The app does not show these items. A restored item gets back the status it had, so a published one shows in the app again.',
+    loadingLabel: 'Loading the trash',
+    emptyState: 'The trash is empty.',
+    statusLabels: { draft: 'Draft', published: 'Published', paused: 'Paused' },
+    removedOn: (date) => `Removed on ${date}`,
+    restoreButton: 'Restore',
+    restoreAria: (itemTitle) => `Restore ${itemTitle}`,
+    restoredNotice: (itemTitle) => `"${itemTitle}" is back in the list.`,
+    notInTrashError: 'This item is no longer in the trash. The lists are up to date now.',
+    slugTakenError: (slug) =>
+      `Another item uses the slug "${slug}" now. Change that slug, then restore this item.`,
+    restoreFailedError: 'The item could not be restored. Please try again.',
+    loadFailedError: 'The trash could not be loaded.',
+    retryButton: 'Try again',
+    closeButton: 'Close',
   },
   dashboard: {
     heading: 'Dashboard',

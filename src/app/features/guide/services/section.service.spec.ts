@@ -193,4 +193,14 @@ describe('SectionService', () => {
       await expect(promise).rejects.toBeTruthy();
     });
   });
+
+  it('puts a restored item back in the list', async () => {
+    await setup([section({ id: 'a' })]);
+
+    const promise = service.trash.restore('b');
+    httpMock.expectOne(`${BASE_URL}/trash/b/restore`).flush(section({ id: 'b' }));
+    await promise;
+
+    expect(service.sections().map((entry) => entry.id)).toEqual(['a', 'b']);
+  });
 });
