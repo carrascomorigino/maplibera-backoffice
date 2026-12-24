@@ -111,15 +111,17 @@
       [descriptionMaxLength]="galleryDescriptionMaxLength"
     />
 
-    @if (category() !== 'multimedia') {
-      <mat-form-field class="min-w-0">
-        <mat-label>{{ language.t().resources.resourceForm.videoUrlLabel }}</mat-label>
-        <input matInput formControlName="videoUrl" />
-        @if (form.controls.videoUrl.hasError('pattern')) {
-          <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
-        }
-      </mat-form-field>
-    }
+    <mat-form-field class="min-w-0">
+      <mat-label>{{
+        category() === 'multimedia'
+          ? language.t().resources.categoryFields.multimedia.trailerUrlLabel
+          : language.t().resources.resourceForm.videoUrlLabel
+      }}</mat-label>
+      <input matInput formControlName="videoUrl" />
+      @if (form.controls.videoUrl.hasError('pattern')) {
+        <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+      }
+    </mat-form-field>
 
     @switch (category()) {
       @case ('nutrition') {

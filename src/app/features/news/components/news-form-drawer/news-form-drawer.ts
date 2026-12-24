@@ -42,14 +42,12 @@ import {
   DESCRIPTION_MAX_LENGTH,
 } from '../../utils/field-limits';
 import { CountrySelect } from '../../../guide/components/country-select/country-select';
+import { TODAY } from '../../../../shared/utils/today';
+import { isPastEvent } from '../../utils/past-event';
 import { BusyOverlay } from '../../../../shared/components/busy-overlay/busy-overlay';
 import { LanguageService } from '../../../../core/i18n/language.service';
 
 type CountryScope = 'all' | 'specific';
-
-function todayIso(): string {
-  return new Date().toISOString().slice(0, 10);
-}
 
 @Component({
   selector: 'app-news-form-drawer',
@@ -76,6 +74,7 @@ export class NewsFormDrawer {
   private readonly translationSuggestionService = inject(TranslationSuggestionService);
   private readonly staleSuggestionCache = inject(StaleTranslationSuggestionCache);
   private readonly snackBar = inject(MatSnackBar);
+  private readonly today = inject(TODAY);
   protected readonly language = inject(LanguageService);
   protected readonly contentLanguageLabels = CONTENT_LANGUAGE_LABELS;
   protected readonly titleMaxLength = TITLE_MAX_LENGTH;
@@ -212,7 +211,7 @@ export class NewsFormDrawer {
             description: image.description,
           })),
           videoUrl: item?.videoUrl ?? '',
-          publishedAt: item?.publishedAt ?? todayIso(),
+          publishedAt: item?.publishedAt ?? this.today(),
           eventDate: item?.eventDate ?? null,
           sourceLinks: item?.sourceLinks ?? [],
           countryScope: item?.availableCountries?.length ? 'specific' : 'all',
@@ -291,8 +290,13 @@ export class NewsFormDrawer {
     }
   }
 
+  /** A new event with a past date can be saved as a draft, but not published. */
+  protected publishBlocked(): boolean {
+    return isPastEvent(this.form.getRawValue(), this.today());
+  }
+
   protected async publish(): Promise<void> {
-    if (this.saving()) {
+    if (this.saving() || this.publishBlocked()) {
       return;
     }
     this.saving.set(true);

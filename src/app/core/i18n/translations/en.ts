@@ -259,9 +259,13 @@ export const en: Translations = {
       multimedia: {
         mediaTypeLabel: 'Type',
         mediaTypeDocumentary: 'Documentary',
+        mediaTypeMovie: 'Film',
+        mediaTypeSeries: 'Series',
+        mediaTypeCartoon: 'Cartoon',
         mediaTypeBook: 'Book',
         mediaTypePodcast: 'Podcast',
-        externalUrlLabel: 'Video link',
+        externalUrlLabel: 'Official page or video link',
+        trailerUrlLabel: 'Trailer link',
       },
       apps: {
         appStoreUrlLabel: 'App Store URL',
@@ -284,6 +288,8 @@ export const en: Translations = {
       categoryBadgeEvent: 'Event',
       publishedAtIndicator: (date) => `Published: ${date}`,
       eventDateIndicator: (date) => `Event: ${date}`,
+      pastEventBadge: 'Past date',
+      pastEventHint: 'The start date has passed. Change it to publish.',
       countryAvailabilityIndicator: (countries) => `Availability: ${countries}`,
       countryAvailabilityWorldwide: 'worldwide',
     },
