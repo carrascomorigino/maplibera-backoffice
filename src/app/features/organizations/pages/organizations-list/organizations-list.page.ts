@@ -231,6 +231,8 @@ export class OrganizationsListPage {
         return labels.filterSocialNetworkLabel;
       case 'campaign':
         return labels.filterCampaignLabel;
+      case 'certification':
+        return labels.filterCertificationLabel;
     }
   }
 

@@ -102,6 +102,20 @@ describe('OrganizationsListPage', () => {
     expect(names).toEqual(['an-ngo']);
   });
 
+  it('has a filter and a card badge for certifications', () => {
+    service.seed([orgFixture('certification', 'a-label', 0), orgFixture('ngo', 'an-ngo', 1)]);
+    const fixture = createFixture();
+    const native = fixture.nativeElement as HTMLElement;
+    const labels = language.t().organizations.organizationsList;
+
+    expect(native.querySelector('[data-testid="filter-certification"]')?.textContent?.trim()).toBe(
+      labels.filterCertificationLabel,
+    );
+    expect(native.querySelector('[data-testid="type-badge"]')?.textContent?.trim()).toBe(
+      labels.typeBadgeCertification,
+    );
+  });
+
   it('filters to a single status when a status filter option is selected', () => {
     service.seed([
       orgFixture('local-group', 'a-draft', 0, 'draft'),

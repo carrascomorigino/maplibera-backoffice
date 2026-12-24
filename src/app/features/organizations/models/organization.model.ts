@@ -1,6 +1,7 @@
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
-export type OrganizationType = 'local-group' | 'ngo' | 'social-network' | 'campaign';
+export type OrganizationType =
+  'local-group' | 'ngo' | 'social-network' | 'campaign' | 'certification';
 export type OrganizationStatus = 'draft' | 'published' | 'paused';
 export type OrganizationScopeType = 'global' | 'country' | 'city';
 
@@ -45,6 +46,7 @@ export const ORGANIZATION_TYPES: readonly OrganizationType[] = [
   'ngo',
   'social-network',
   'campaign',
+  'certification',
 ];
 
 export const ORGANIZATION_STATUSES: readonly OrganizationStatus[] = [

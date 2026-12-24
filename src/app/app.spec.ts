@@ -67,6 +67,12 @@ describe('App', () => {
     expect(resourcesLink?.textContent?.trim()).toBe(language.t().nav.resourcesLink);
   });
 
+  it('should render a nav link to the public figures module', async () => {
+    const fixture = await renderSignedIn();
+    const link = (fixture.nativeElement as HTMLElement).querySelector('a[href="/public-figures"]');
+    expect(link?.textContent?.trim()).toBe(language.t().nav.publicFiguresLink);
+  });
+
   it('should render the app title translated', async () => {
     const fixture = await renderSignedIn();
     const compiled = fixture.nativeElement as HTMLElement;

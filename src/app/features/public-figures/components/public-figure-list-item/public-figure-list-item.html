@@ -1,0 +1,150 @@
+<div class="flex flex-wrap items-center justify-between gap-2">
+  <div class="flex flex-wrap items-center gap-2">
+    <mat-checkbox
+      data-testid="select-checkbox"
+      [checked]="selected()"
+      (change)="selectionToggled.emit()"
+      [aria-label]="language.t().bulkSelection.itemCheckboxAria(publicFigure().slug)"
+    />
+    <span
+      cdkDragHandle
+      data-testid="drag-handle"
+      aria-hidden="true"
+      class="cursor-move text-ink-300 hover:text-ink-500"
+    >
+      <mat-icon>drag_indicator</mat-icon>
+    </span>
+    <button
+      mat-icon-button
+      type="button"
+      data-testid="move-to-top-button"
+      [disabled]="reorderingDisabled() || isFirst()"
+      [attr.aria-label]="
+        language.t().publicFigures.publicFiguresList.moveToTopAriaLabel(publicFigure().slug)
+      "
+      (click)="moveToTopRequested.emit()"
+    >
+      <mat-icon>vertical_align_top</mat-icon>
+    </button>
+    <button
+      mat-icon-button
+      type="button"
+      data-testid="move-up-button"
+      [disabled]="reorderingDisabled() || isFirst()"
+      [attr.aria-label]="
+        language.t().publicFigures.publicFiguresList.moveUpAriaLabel(publicFigure().slug)
+      "
+      (click)="moveUpRequested.emit()"
+    >
+      <mat-icon>arrow_upward</mat-icon>
+    </button>
+    <button
+      mat-icon-button
+      type="button"
+      data-testid="move-down-button"
+      [disabled]="reorderingDisabled() || isLast()"
+      [attr.aria-label]="
+        language.t().publicFigures.publicFiguresList.moveDownAriaLabel(publicFigure().slug)
+      "
+      (click)="moveDownRequested.emit()"
+    >
+      <mat-icon>arrow_downward</mat-icon>
+    </button>
+    <span
+      data-testid="group-badge"
+      class="rounded-full bg-brand-100 px-2.5 py-1 text-xs font-medium text-brand-700"
+    >
+      {{ groupBadgeLabel() }}
+    </span>
+  </div>
+  <span
+    data-testid="status-badge"
+    class="rounded-full px-2 py-1 text-xs font-medium"
+    [class]="statusBadgeClass(publicFigure().status)"
+  >
+    {{ publicFigure().status }}
+  </span>
+</div>
+
+@if (publicFigure().images?.length) {
+  <app-image-carousel [images]="publicFigure().images!" />
+} @else {
+  <div
+    data-testid="photo-placeholder"
+    class="flex aspect-[4/3] w-full items-center justify-center rounded-xl bg-surface-sunken text-ink-300"
+  >
+    <mat-icon>person</mat-icon>
+  </div>
+}
+
+<p
+  data-testid="public-figure-name"
+  class="line-clamp-2 break-words text-lg font-bold leading-6 text-ink-900"
+>
+  {{ translation()?.name }}
+</p>
+<p class="line-clamp-3 break-words text-sm text-ink-500">{{ translation()?.bio }}</p>
+
+@if (countryLabel(); as country) {
+  <span
+    data-testid="country-badge"
+    class="w-fit rounded-full bg-ink-50 px-2 py-1 text-xs text-ink-600"
+  >
+    {{ country }}
+  </span>
+}
+
+<a
+  data-testid="source-link"
+  [href]="publicFigure().sourceUrl"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="w-fit text-sm text-ink-700 underline underline-offset-2 hover:text-primary"
+>
+  {{ language.t().publicFigures.publicFiguresList.sourceLink(publicFigure().sourceDate) }}
+</a>
+
+@if (socialLinkEntries().length > 0) {
+  <div class="flex flex-wrap gap-2">
+    @for (entry of socialLinkEntries(); track entry.key) {
+      <a
+        [attr.data-testid]="'social-link-' + entry.key"
+        [href]="entry.url"
+        target="_blank"
+        rel="noopener noreferrer"
+        [attr.aria-label]="entry.ariaLabel"
+        class="flex h-8 w-8 items-center justify-center rounded-full bg-ink-50 text-ink-500 transition-colors hover:bg-primary/10 hover:text-primary"
+      >
+        <mat-icon>{{ entry.icon }}</mat-icon>
+      </a>
+    }
+  </div>
+}
+
+<app-language-tags
+  [languages]="contentLanguages"
+  [translatedLanguages]="availableLanguages()"
+  [staleLanguages]="publicFigure().staleLanguages ?? {}"
+  [selectedLanguage]="selectedLanguage()"
+  (languageSelected)="onLanguageSelected($event)"
+  (translateRequested)="onTranslateRequested($event)"
+  (languageRemoved)="onLanguageRemoved($event)"
+/>
+
+<div class="mt-auto flex flex-wrap gap-2">
+  <button mat-stroked-button type="button" data-testid="edit-button" (click)="onEdit()">
+    {{ language.t().publicFigures.publicFiguresList.editButton }}
+  </button>
+  <button
+    mat-stroked-button
+    type="button"
+    [attr.data-testid]="'status-action-' + publicFigure().slug"
+    (click)="onStatusAction()"
+  >
+    {{ statusActionLabel(publicFigure().status) }}
+  </button>
+</div>
+
+@if (busy()) {
+  <app-busy-overlay />
+}

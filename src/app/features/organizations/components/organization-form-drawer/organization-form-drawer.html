@@ -85,6 +85,17 @@
         />
         {{ language.t().organizations.organizationForm.typeCampaignOption }}
       </label>
+      <label class="flex items-center gap-2">
+        <input
+          type="radio"
+          name="type"
+          data-testid="type-certification"
+          [checked]="form.controls.type.value === 'certification'"
+          [disabled]="form.controls.type.disabled"
+          (change)="form.controls.type.setValue('certification')"
+        />
+        {{ language.t().organizations.organizationForm.typeCertificationOption }}
+      </label>
     </fieldset>
 
     <mat-form-field class="min-w-0">

@@ -40,6 +40,7 @@ describe('ResourcesListPage', () => {
       recipes: { preparationMinutes: 10 },
       multimedia: { mediaType: 'podcast', externalUrl: 'https://example.com' },
       apps: {},
+      games: { externalUrl: 'https://example.com', platforms: [] },
     }[category]!;
     return makeResource({
       category,
@@ -55,7 +56,7 @@ describe('ResourcesListPage', () => {
     const fixture = createFixture();
 
     expect(fixture.nativeElement.querySelectorAll('[data-testid^="empty-category-"]').length).toBe(
-      4,
+      5,
     );
   });
 
@@ -85,6 +86,20 @@ describe('ResourcesListPage', () => {
     expect(
       fixture.nativeElement.querySelector('[data-testid="category-section-recipes"]'),
     ).toBeNull();
+  });
+
+  it('has a filter that shows only the games', () => {
+    service.seed([resourceFixture('games', 'a-game'), resourceFixture('apps', 'an-app')]);
+    const fixture = createFixture();
+    const native = fixture.nativeElement as HTMLElement;
+
+    (native.querySelector('[data-testid="filter-games"] button') as HTMLButtonElement).click();
+    fixture.detectChanges();
+
+    expect(native.querySelector('[data-testid="category-section-games"]')?.textContent).toContain(
+      'a-game',
+    );
+    expect(native.querySelector('[data-testid="category-section-apps"]')).toBeNull();
   });
 
   it('opens the drawer with the category locked when an "add" button is clicked', () => {

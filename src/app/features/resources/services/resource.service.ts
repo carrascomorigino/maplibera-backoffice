@@ -6,6 +6,7 @@ import { PendingIds } from '../../../shared/utils/pending-ids';
 import { TrashBin } from '../../../shared/utils/trash-bin';
 import {
   AppTranslation,
+  GameTranslation,
   MultimediaTranslation,
   MultimediaType,
   NutritionTranslation,
@@ -71,6 +72,18 @@ export type ResourceCreateInput =
       };
       language: ContentLanguage;
       translation: AppTranslation;
+    }
+  | {
+      category: 'games';
+      slug: string;
+      sharedFields: {
+        externalUrl: string;
+        platforms: string[];
+        images?: ResourceImageInput[];
+        videoUrl?: string;
+      };
+      language: ContentLanguage;
+      translation: GameTranslation;
     };
 
 @Injectable({ providedIn: 'root' })
@@ -108,6 +121,7 @@ export class ResourceService {
       recipes: [],
       multimedia: [],
       apps: [],
+      games: [],
     };
     for (const resource of this.resources()) {
       groups[resource.category].push(resource);

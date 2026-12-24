@@ -1,0 +1,251 @@
+<form
+  [formGroup]="form"
+  [attr.inert]="saving() ? '' : null"
+  class="flex h-full w-full min-w-0 max-w-full flex-col overflow-hidden sm:w-[26rem]"
+>
+  <div class="flex min-w-0 flex-1 flex-col gap-4 overflow-y-auto overflow-x-hidden p-6">
+    <h2 class="headline headline-sm">
+      {{
+        publicFigure()
+          ? language.t().publicFigures.publicFigureForm.editHeading
+          : language.t().publicFigures.publicFigureForm.newHeading
+      }}
+    </h2>
+
+    <span
+      data-testid="working-language-indicator"
+      class="w-fit rounded-full bg-brand-100 px-2.5 py-1 text-xs font-medium text-brand-700"
+    >
+      {{
+        language
+          .t()
+          .publicFigures.publicFigureForm.workingLanguageLabel(
+            contentLanguageLabels[targetLanguage()]
+          )
+      }}
+    </span>
+
+    @if (loading()) {
+      <p data-testid="suggestion-loading" class="text-sm text-ink-500">
+        {{ language.t().publicFigures.publicFigureForm.suggestionLoadingText }}
+      </p>
+    }
+
+    @if (staleSourceLanguage() && staleSuggestionLoading()) {
+      <p data-testid="stale-preview-loading" class="text-sm text-ink-500">
+        {{ language.t().publicFigures.publicFigureForm.previewLoadingText }}
+      </p>
+    }
+
+    <fieldset class="flex min-w-0 flex-col gap-2">
+      <legend class="text-sm font-medium text-ink-700">
+        {{ language.t().publicFigures.publicFigureForm.groupLabel }}
+      </legend>
+      @for (group of groups; track group) {
+        <label class="flex items-center gap-2">
+          <input
+            type="radio"
+            name="group"
+            [attr.data-testid]="'group-' + group"
+            [checked]="form.controls.group.value === group"
+            [disabled]="form.controls.group.disabled"
+            (change)="form.controls.group.setValue(group)"
+          />
+          {{ language.t().publicFigures.groups[group] }}
+        </label>
+      }
+    </fieldset>
+
+    <mat-form-field class="min-w-0">
+      <mat-label>{{ language.t().publicFigures.publicFigureForm.nameLabel }}</mat-label>
+      <input matInput formControlName="name" [maxlength]="nameMaxLength" />
+      <mat-hint align="end">{{
+        language
+          .t()
+          .fieldLimits.charactersRemaining(nameMaxLength - form.controls.name.value.length)
+      }}</mat-hint>
+    </mat-form-field>
+
+    <mat-form-field class="min-w-0">
+      <mat-label>{{ language.t().publicFigures.publicFigureForm.slugLabel }}</mat-label>
+      <input matInput formControlName="slug" />
+      @if (form.controls.slug.hasError('pattern')) {
+        <mat-error>{{ language.t().publicFigures.publicFigureForm.slugPatternError }}</mat-error>
+      } @else if (form.controls.slug.hasError('duplicateSlug')) {
+        <mat-error>{{ language.t().publicFigures.publicFigureForm.duplicateSlugError }}</mat-error>
+      }
+    </mat-form-field>
+
+    @if (staleSourceLanguage() && suggestionDiffers()) {
+      <div class="flex flex-col gap-1">
+        @if (!previewRevealed()) {
+          <button
+            mat-stroked-button
+            type="button"
+            data-testid="preview-button"
+            (click)="previewStaleSuggestion()"
+          >
+            {{ language.t().publicFigures.publicFigureForm.previewButton }}
+          </button>
+        }
+        @if (previewRevealed()) {
+          <div
+            data-testid="suggestion-preview-panel"
+            class="flex items-center justify-between gap-2 rounded-lg border border-gold-200 bg-gold-50 p-2 text-sm"
+          >
+            <span>{{ staleSuggestion()?.name }}</span>
+            <button
+              mat-stroked-button
+              type="button"
+              data-testid="accept-suggestion-button"
+              (click)="acceptSuggestion()"
+            >
+              {{ language.t().publicFigures.publicFigureForm.acceptTranslationButton }}
+            </button>
+          </div>
+        }
+      </div>
+    }
+
+    <div class="min-w-0">
+      <label data-testid="bio-label" class="mb-1 block text-sm font-medium text-ink-700">
+        {{ language.t().publicFigures.publicFigureForm.bioLabel }}
+      </label>
+      <app-markdown-editor formControlName="bio" [maxLength]="bioMaxLength" />
+    </div>
+
+    <app-image-gallery-input
+      formControlName="images"
+      [imageRowLabel]="language.t().publicFigures.publicFigureForm.imageRowLabel"
+      [addButtonLabel]="language.t().publicFigures.publicFigureForm.addImageButton"
+      [descriptionLabel]="language.t().publicFigures.publicFigureForm.imageDescriptionLabel"
+      [descriptionMaxLength]="galleryDescriptionMaxLength"
+    />
+
+    <mat-form-field class="min-w-0">
+      <mat-label>{{ language.t().publicFigures.publicFigureForm.videoUrlLabel }}</mat-label>
+      <input matInput formControlName="videoUrl" />
+      @if (form.controls.videoUrl.hasError('pattern')) {
+        <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+      }
+    </mat-form-field>
+
+    <div class="flex min-w-0 flex-col gap-1">
+      <label class="text-sm font-medium text-ink-700" for="country-select">{{
+        language.t().publicFigures.publicFigureForm.countryLabel
+      }}</label>
+      <select
+        id="country-select"
+        data-testid="country-select"
+        formControlName="countryCode"
+        class="rounded-lg border border-ink-400 bg-surface-card p-3 text-ink-900 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30"
+      >
+        <option [ngValue]="null">
+          {{ language.t().publicFigures.publicFigureForm.noCountryOption }}
+        </option>
+        @for (option of countryOptions; track option.code) {
+          <option [value]="option.code">{{ option.label }}</option>
+        }
+      </select>
+    </div>
+
+    <fieldset class="flex min-w-0 flex-col gap-3">
+      <legend class="mb-2 text-sm font-medium text-ink-700">
+        {{ language.t().publicFigures.publicFigureForm.sourceLegend }}
+      </legend>
+      <p id="source-help" class="text-sm text-ink-600">
+        {{ language.t().publicFigures.publicFigureForm.sourceHelp }}
+      </p>
+      <mat-form-field class="min-w-0">
+        <mat-label>{{ language.t().publicFigures.publicFigureForm.sourceUrlLabel }}</mat-label>
+        <input matInput formControlName="sourceUrl" aria-describedby="source-help" />
+        @if (form.controls.sourceUrl.hasError('pattern')) {
+          <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+        } @else if (form.controls.sourceUrl.hasError('required')) {
+          <mat-error>{{
+            language.t().publicFigures.publicFigureForm.sourceUrlRequiredError
+          }}</mat-error>
+        }
+      </mat-form-field>
+      <mat-form-field class="min-w-0">
+        <mat-label>{{ language.t().publicFigures.publicFigureForm.sourceDateLabel }}</mat-label>
+        <input matInput type="date" formControlName="sourceDate" />
+        @if (form.controls.sourceDate.hasError('required')) {
+          <mat-error>{{
+            language.t().publicFigures.publicFigureForm.sourceDateRequiredError
+          }}</mat-error>
+        }
+      </mat-form-field>
+    </fieldset>
+
+    <mat-form-field class="min-w-0">
+      <mat-label>{{ language.t().publicFigures.socialNetworks.website }}</mat-label>
+      <input matInput formControlName="website" />
+      @if (form.controls.website.hasError('pattern')) {
+        <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+      }
+    </mat-form-field>
+
+    <mat-form-field class="min-w-0">
+      <mat-label>{{ language.t().publicFigures.socialNetworks.instagram }}</mat-label>
+      <input matInput formControlName="instagram" />
+      @if (form.controls.instagram.hasError('pattern')) {
+        <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+      }
+    </mat-form-field>
+
+    <mat-form-field class="min-w-0">
+      <mat-label>{{ language.t().publicFigures.socialNetworks.youtube }}</mat-label>
+      <input matInput formControlName="youtube" />
+      @if (form.controls.youtube.hasError('pattern')) {
+        <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+      }
+    </mat-form-field>
+
+    <mat-form-field class="min-w-0">
+      <mat-label>{{ language.t().publicFigures.socialNetworks.tiktok }}</mat-label>
+      <input matInput formControlName="tiktok" />
+      @if (form.controls.tiktok.hasError('pattern')) {
+        <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+      }
+    </mat-form-field>
+
+    <mat-form-field class="min-w-0">
+      <mat-label>{{ language.t().publicFigures.socialNetworks.twitch }}</mat-label>
+      <input matInput formControlName="twitch" />
+      @if (form.controls.twitch.hasError('pattern')) {
+        <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+      }
+    </mat-form-field>
+  </div>
+
+  <div class="flex flex-wrap gap-2 border-t border-ink-900/12 bg-surface p-4 sm:px-6">
+    <button
+      mat-flat-button
+      type="button"
+      data-testid="save-button"
+      [disabled]="form.invalid || saving()"
+      (click)="save()"
+    >
+      {{ language.t().publicFigures.publicFigureForm.saveButton }}
+    </button>
+    @if (!publicFigure()) {
+      <button
+        mat-flat-button
+        type="button"
+        data-testid="publish-button"
+        [disabled]="form.invalid || saving()"
+        (click)="publish()"
+      >
+        {{ language.t().publicFigures.publicFigureForm.publishButton }}
+      </button>
+    }
+    <button mat-stroked-button type="button" data-testid="cancel-button" (click)="cancel()">
+      {{ language.t().publicFigures.publicFigureForm.cancelButton }}
+    </button>
+  </div>
+</form>
+
+@if (saving()) {
+  <app-busy-overlay />
+}

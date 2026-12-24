@@ -168,6 +168,8 @@ export class ResourcesListPage {
         return labels.addMultimediaButton;
       case 'apps':
         return labels.addAppButton;
+      case 'games':
+        return labels.addGameButton;
     }
   }
 
@@ -182,6 +184,8 @@ export class ResourcesListPage {
         return labels.filterMultimediaLabel;
       case 'apps':
         return labels.filterAppsLabel;
+      case 'games':
+        return labels.filterGamesLabel;
     }
   }
 

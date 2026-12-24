@@ -1,3 +1,8 @@
+import type {
+  PublicFigureGroup,
+  PublicFigureSocialLinks,
+} from '../../../features/public-figures/models/public-figure.model';
+
 export type UiLanguage = 'es' | 'en';
 
 export interface Translations {
@@ -10,6 +15,7 @@ export interface Translations {
     newsLink: string;
     organizationsLink: string;
     professionalsLink: string;
+    publicFiguresLink: string;
   };
   auth: {
     heading: string;
@@ -116,6 +122,7 @@ export interface Translations {
     newsLabel: string;
     organizationsLabel: string;
     professionalsLabel: string;
+    publicFiguresLabel: string;
     totalLabel: string;
     publishedLabel: string;
     draftLabel: string;
@@ -212,15 +219,18 @@ export interface Translations {
       addRecipeButton: string;
       addMultimediaButton: string;
       addAppButton: string;
+      addGameButton: string;
       filterAllLabel: string;
       filterNutritionLabel: string;
       filterRecipesLabel: string;
       filterMultimediaLabel: string;
       filterAppsLabel: string;
+      filterGamesLabel: string;
       categoryHeadingNutrition: string;
       categoryHeadingRecipes: string;
       categoryHeadingMultimedia: string;
       categoryHeadingApps: string;
+      categoryHeadingGames: string;
       emptyCategoryState: string;
       editButton: string;
       publishAction: string;
@@ -277,6 +287,10 @@ export interface Translations {
       apps: {
         appStoreUrlLabel: string;
         playStoreUrlLabel: string;
+      };
+      games: {
+        externalUrlLabel: string;
+        platformsLabel: string;
       };
     };
   };
@@ -350,6 +364,7 @@ export interface Translations {
       filterNgoLabel: string;
       filterSocialNetworkLabel: string;
       filterCampaignLabel: string;
+      filterCertificationLabel: string;
       statusFilterAllLabel: string;
       statusFilterDraftLabel: string;
       statusFilterPublishedLabel: string;
@@ -362,6 +377,7 @@ export interface Translations {
       typeBadgeNgo: string;
       typeBadgeSocialNetwork: string;
       typeBadgeCampaign: string;
+      typeBadgeCertification: string;
       scopeGlobalLabel: string;
       reorderAriaLabel: (slug: string) => string;
       moveToTopAriaLabel: (slug: string) => string;
@@ -381,6 +397,7 @@ export interface Translations {
       typeNgoOption: string;
       typeSocialNetworkOption: string;
       typeCampaignOption: string;
+      typeCertificationOption: string;
       nameLabel: string;
       slugLabel: string;
       slugPatternError: string;
@@ -405,6 +422,67 @@ export interface Translations {
       telegramLabel: string;
       whatsappLabel: string;
       volunteerFormUrlLabel: string;
+      saveButton: string;
+      publishButton: string;
+      cancelButton: string;
+      workingLanguageLabel: (languageName: string) => string;
+      suggestionLoadingText: string;
+      suggestionFailedNotice: string;
+      suggestionFailedDismiss: string;
+      previewButton: string;
+      acceptTranslationButton: string;
+      previewLoadingText: string;
+      actionFailedNotice: string;
+      actionFailedDismiss: string;
+    };
+  };
+  publicFigures: {
+    /** Name of one item of the group, for a card badge or a form option. */
+    groups: Record<PublicFigureGroup, string>;
+    /** Name of the whole group, for a filter. */
+    groupsPlural: Record<PublicFigureGroup, string>;
+    socialNetworks: Record<keyof PublicFigureSocialLinks, string>;
+    publicFiguresList: {
+      heading: string;
+      addButton: string;
+      filterGroupAriaLabel: string;
+      statusFilterAriaLabel: string;
+      filterAllLabel: string;
+      statusFilterAllLabel: string;
+      statusFilterDraftLabel: string;
+      statusFilterPublishedLabel: string;
+      statusFilterPausedLabel: string;
+      emptyState: string;
+      editButton: string;
+      publishAction: string;
+      pauseAction: string;
+      sourceLink: (date: string) => string;
+      reorderAriaLabel: (slug: string) => string;
+      moveToTopAriaLabel: (slug: string) => string;
+      moveUpAriaLabel: (slug: string) => string;
+      moveDownAriaLabel: (slug: string) => string;
+    };
+    publicFigureForm: {
+      editHeading: string;
+      newHeading: string;
+      groupLabel: string;
+      nameLabel: string;
+      slugLabel: string;
+      slugPatternError: string;
+      duplicateSlugError: string;
+      bioLabel: string;
+      imageRowLabel: string;
+      addImageButton: string;
+      imageDescriptionLabel: string;
+      videoUrlLabel: string;
+      countryLabel: string;
+      noCountryOption: string;
+      sourceLegend: string;
+      sourceHelp: string;
+      sourceUrlLabel: string;
+      sourceUrlRequiredError: string;
+      sourceDateLabel: string;
+      sourceDateRequiredError: string;
       saveButton: string;
       publishButton: string;
       cancelButton: string;
