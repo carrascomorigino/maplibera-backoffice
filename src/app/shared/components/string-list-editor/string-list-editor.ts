@@ -52,6 +52,8 @@ export class StringListEditor implements ControlValueAccessor, Validator, AfterV
   protected readonly language = inject(LanguageService);
 
   readonly addButtonLabel = input.required<string>();
+  /** Name of the list for screen readers. Each row is this name and its number. */
+  readonly label = input('');
   readonly urlMode = input(false);
   readonly imageMode = input(false);
   readonly imageRowLabel = input('');

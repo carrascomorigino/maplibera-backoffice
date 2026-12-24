@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "como-leer-sellos-veganos",
+    "images": [],
+    "es": {
+      "title": "Cómo leer los sellos veganos",
+      "description": "Un sello te ahorra tiempo al comprar, pero cada uno promete cosas distintas.\n\n**V-Label.** Es una V verde con una hoja. Hay dos versiones: vegana y vegetariana. La vegetariana puede llevar leche, huevos, miel o cera de abeja. Por eso no basta con ver la V: busca la palabra \"vegan\" junto al sello.\n\n**Vegan Trademark, de The Vegan Society.** Sus reglas piden que el producto y sus ingredientes no usen nada de origen animal, y que la empresa no haga ni encargue pruebas en animales.\n\n**\"No probado en animales\".** Habla de las pruebas, no de los ingredientes. El producto puede no ser vegano.\n\n**¿Y si no hay sello?** Un producto puede ser vegano sin tenerlo. Lee los ingredientes y, si tienes dudas, pregunta a la marca.\n\nUn sello habla del producto. El veganismo es más amplio: busca no usar animales tampoco en la ropa, las pruebas o los espectáculos.",
+      "question": {
+        "text": "Ves la V verde de V-Label en un queso. ¿Qué haces?",
+        "type": "single",
+        "detail": "V-Label tiene una versión vegana y otra vegetariana. La vegetariana puede llevar leche o huevos.",
+        "answers": [
+          {
+            "text": "Lo compro: la V siempre significa vegano",
+            "isCorrect": false
+          },
+          {
+            "text": "Busco la palabra \"vegan\" junto al sello",
+            "isCorrect": true
+          },
+          {
+            "text": "Lo dejo: ese sello nunca es vegano",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "en": {
+      "title": "How to read vegan labels",
+      "description": "A label saves you time when you shop, but each one promises different things.\n\n**V-Label.** It is a green V with a leaf. There are two versions: vegan and vegetarian. The vegetarian one may contain milk, eggs, honey or beeswax. So seeing the V is not enough: look for the word \"vegan\" next to the label.\n\n**Vegan Trademark, from The Vegan Society.** Its rules ask that the product and its ingredients use nothing from animals, and that the company does not do or order tests on animals.\n\n**\"Not tested on animals\".** This is about testing, not about ingredients. The product may not be vegan.\n\n**What if there is no label?** A product can be vegan without one. Read the ingredients and, if in doubt, ask the brand.\n\nA label is about the product. Veganism is wider: it also seeks to avoid using animals for clothes, testing or shows.",
+      "question": {
+        "text": "You see the green V of V-Label on a cheese. What do you do?",
+        "type": "single",
+        "detail": "V-Label has a vegan version and a vegetarian version. The vegetarian one may contain milk or eggs.",
+        "answers": [
+          {
+            "text": "I buy it: the V always means vegan",
+            "isCorrect": false
+          },
+          {
+            "text": "I look for the word \"vegan\" next to the label",
+            "isCorrect": true
+          },
+          {
+            "text": "I leave it: that label is never vegan",
+            "isCorrect": false
+          }
+        ]
+      }
+    },
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.v-label.com/faqs/",
+      "sources": [
+        "https://www.v-label.com/",
+        "https://www.v-label.com/general-information/",
+        "https://www.vegansociety.com/trademark/vegan-trademark-standards",
+        "https://www.vegansociety.com/go-vegan/definition-veganism"
+      ],
+      "nameOnPage": "V-Label",
+      "checkedAt": "2026-12-24",
+      "veganFit": "It helps people tell vegan products from vegetarian ones, and says that veganism is wider than a label.",
+      "claims": [
+        {
+          "claim": "V-Label covers vegan and vegetarian products",
+          "quote": "registered seal for labelling vegan and vegetarian products and services",
+          "source": "https://www.v-label.com/"
+        },
+        {
+          "claim": "The vegetarian version may contain milk, eggs, honey or beeswax",
+          "quote": "Only milk, colostrum, cage-free farmed eggs, honey, beeswax",
+          "source": "https://www.v-label.com/general-information/"
+        },
+        {
+          "claim": "The Vegan Trademark excludes animal ingredients",
+          "quote": "the use of any animal product, by-product or derivative",
+          "source": "https://www.vegansociety.com/trademark/vegan-trademark-standards"
+        },
+        {
+          "claim": "The company must not do or order animal testing",
+          "quote": "do not involve and have not involved testing of any sort",
+          "source": "https://www.vegansociety.com/trademark/vegan-trademark-standards"
+        },
+        {
+          "claim": "The testing rule covers what the company controls",
+          "quote": "conducted at the initiative of the company or on its behalf",
+          "source": "https://www.vegansociety.com/trademark/vegan-trademark-standards"
+        }
+      ],
+      "imageCredits": [],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "No picture: the free V-Label picture found shows an old design with the word \"vegetarian\" in it, which would confuse the lesson"
+      ]
+    }
+  }
+]

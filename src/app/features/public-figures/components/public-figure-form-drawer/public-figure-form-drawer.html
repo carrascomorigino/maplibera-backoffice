@@ -111,7 +111,11 @@
       <label data-testid="bio-label" class="mb-1 block text-sm font-medium text-ink-700">
         {{ language.t().publicFigures.publicFigureForm.bioLabel }}
       </label>
-      <app-markdown-editor formControlName="bio" [maxLength]="bioMaxLength" />
+      <app-markdown-editor
+        formControlName="bio"
+        [maxLength]="bioMaxLength"
+        [label]="language.t().publicFigures.publicFigureForm.bioLabel"
+      />
     </div>
 
     <app-image-gallery-input

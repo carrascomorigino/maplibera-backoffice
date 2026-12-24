@@ -87,6 +87,7 @@
     <textarea
       #textarea
       data-testid="markdown-textarea"
+      [attr.aria-label]="label()"
       class="min-h-32 w-full rounded-lg border border-ink-400 bg-surface-card p-3 font-mono text-sm text-ink-900 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30"
       [value]="value()"
       [disabled]="disabled()"

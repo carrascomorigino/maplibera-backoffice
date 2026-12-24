@@ -70,6 +70,56 @@ describe('ResourceCard', () => {
     expect(img.src).toBe('https://example.com/soup.png');
   });
 
+  describe('move buttons', () => {
+    function button(fixture: ReturnType<typeof createFixture>, name: string) {
+      return fixture.nativeElement.querySelector(
+        `[data-testid="move-${name}-button"]`,
+      ) as HTMLButtonElement;
+    }
+
+    it('asks to move the item to the top, up and down', () => {
+      const fixture = createFixture(nutritionResource());
+      const top = vi.fn();
+      const up = vi.fn();
+      const down = vi.fn();
+      fixture.componentInstance.moveToTopRequested.subscribe(top);
+      fixture.componentInstance.moveUpRequested.subscribe(up);
+      fixture.componentInstance.moveDownRequested.subscribe(down);
+
+      button(fixture, 'to-top').click();
+      button(fixture, 'up').click();
+      button(fixture, 'down').click();
+
+      expect(top).toHaveBeenCalledTimes(1);
+      expect(up).toHaveBeenCalledTimes(1);
+      expect(down).toHaveBeenCalledTimes(1);
+    });
+
+    it('names the item in each button', () => {
+      const item = nutritionResource();
+      const fixture = createFixture(item);
+
+      for (const name of ['to-top', 'up', 'down']) {
+        expect(button(fixture, name).getAttribute('aria-label')).toContain(item.slug);
+      }
+    });
+
+    it('disables the moves that are not possible for the first and the last item', () => {
+      const fixture = createFixture(nutritionResource());
+      const disabled = () =>
+        ['to-top', 'up', 'down'].map((name) => button(fixture, name).disabled);
+
+      fixture.componentRef.setInput('isFirst', true);
+      fixture.detectChanges();
+      expect(disabled()).toEqual([true, true, false]);
+
+      fixture.componentRef.setInput('isFirst', false);
+      fixture.componentRef.setInput('isLast', true);
+      fixture.detectChanges();
+      expect(disabled()).toEqual([false, false, true]);
+    });
+  });
+
   it('shows the status badge', () => {
     const fixture = createFixture(nutritionResource());
 

@@ -52,6 +52,30 @@ describe('ResourcesListPage', () => {
     } as Partial<Resource>);
   }
 
+  it('keeps the keyboard focus on the item after a move', async () => {
+    service.seed(['a', 'b', 'c'].map((slug, i) => resourceFixture('nutrition', slug, i)));
+    const fixture = createFixture();
+    document.body.append(fixture.nativeElement);
+    const find = (name: string, slug: string) =>
+      [
+        ...(fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>(
+          `[data-testid="move-${name}-button"]`,
+        ),
+      ].find((button) => button.getAttribute('aria-label')!.includes(` ${slug} `))!;
+
+    find('up', 'c').focus();
+    find('up', 'c').click();
+    await fixture.whenStable();
+    expect(document.activeElement).toBe(find('up', 'c'));
+
+    // It is the first one now, so "up" is off and the focus goes to the next button that works.
+    find('up', 'c').click();
+    await fixture.whenStable();
+    expect(find('up', 'c').disabled).toBe(true);
+    expect(document.activeElement).toBe(find('down', 'c'));
+    fixture.nativeElement.remove();
+  });
+
   it('shows an empty-category state for each category with no resources', () => {
     const fixture = createFixture();
 
@@ -141,6 +165,27 @@ describe('ResourcesListPage', () => {
     expect(bySlug.get('c')).toBe(1);
     expect(bySlug.get('a')).toBe(2);
     expect(bySlug.get(recipe.slug)).toBe(0);
+  });
+
+  it.each([
+    ['to-top', 'c', ['c', 'a', 'b']],
+    ['up', 'c', ['a', 'c', 'b']],
+    ['down', 'a', ['b', 'a', 'c']],
+  ])('moves an item with the move-%s button, only inside its own group', async (name, slug, order) => {
+    const items = ['a', 'b', 'c'].map((s, i) => resourceFixture('nutrition', s, i));
+    service.seed([...items, resourceFixture('recipes', 'other', 0)]);
+    const fixture = createFixture();
+    const buttons = fixture.nativeElement.querySelectorAll(
+      `[data-testid="move-${name}-button"]`,
+    ) as NodeListOf<HTMLButtonElement>;
+    const button = [...buttons].find((b) => b.getAttribute('aria-label')!.includes(` ${slug} `))!;
+
+    button.click();
+    await new Promise((resolve) => setTimeout(resolve));
+
+    const moved = service.resources().filter((x) => x.slug !== 'other');
+    expect(moved.sort((x, y) => x.order - y.order).map((x) => x.slug)).toEqual(order);
+    expect(service.resources().find((x) => x.slug === 'other')!.order).toBe(0);
   });
 
   it('closes the drawer when the form emits saved', () => {

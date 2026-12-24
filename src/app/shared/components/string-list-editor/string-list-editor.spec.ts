@@ -11,6 +11,7 @@ import { LanguageService } from '../../../core/i18n/language.service';
   template: `<app-string-list-editor
     [formControl]="control"
     [addButtonLabel]="'Add item'"
+    [label]="'Source'"
     [urlMode]="urlMode"
     [rowMaxLength]="rowMaxLength"
   />`,
@@ -47,6 +48,15 @@ describe('StringListEditor', () => {
     fixture.detectChanges();
     return fixture;
   }
+
+  it('gives each row its own name for screen readers', () => {
+    const inputs = [...rows(createFixture(['a', 'b']))] as HTMLElement[];
+
+    expect(inputs.map((input) => input.getAttribute('aria-label'))).toEqual([
+      'Source 1',
+      'Source 2',
+    ]);
+  });
 
   function createImageFixture(initial: ImageValue[] = [], rowMaxLength?: number) {
     TestBed.configureTestingModule({ imports: [ImageHostComponent] });

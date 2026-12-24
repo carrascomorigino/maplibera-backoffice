@@ -39,6 +39,14 @@ describe('App', () => {
     expect(app).toBeTruthy();
   });
 
+  it('should put the page content in one main landmark', () => {
+    const fixture = TestBed.createComponent(App);
+    const mains = (fixture.nativeElement as HTMLElement).querySelectorAll('main');
+
+    expect(mains.length).toBe(1);
+    expect(mains[0].querySelector('router-outlet')).not.toBeNull();
+  });
+
   it('should render a nav link to the dashboard as the first nav item', async () => {
     const fixture = await renderSignedIn();
     const compiled = fixture.nativeElement as HTMLElement;

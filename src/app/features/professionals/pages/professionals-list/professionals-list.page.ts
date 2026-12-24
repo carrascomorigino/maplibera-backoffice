@@ -1,6 +1,7 @@
 import {
   ChangeDetectionStrategy,
   Component,
+  Injector,
   computed,
   inject,
   signal,
@@ -29,6 +30,8 @@ import { LanguageService } from '../../../../core/i18n/language.service';
 import { ConfirmDialog } from '../../../../shared/components/confirm-dialog/confirm-dialog';
 import { SelectionToolbar } from '../../../../shared/components/selection-toolbar/selection-toolbar';
 import { bulkRemove } from '../../../../shared/utils/bulk-remove';
+import { moveDown, moveToTop, moveUp } from '../../../../shared/utils/list-reorder';
+import { rememberFocus } from '../../../../shared/utils/remember-focus';
 import { TrashButton } from '../../../../shared/components/trash-button/trash-button';
 
 type DrawerContext =
@@ -70,6 +73,7 @@ export class ProfessionalsListPage {
   private readonly trashButton = viewChild.required(TrashButton);
   private readonly snackBar = inject(MatSnackBar);
   private readonly dialog = inject(MatDialog);
+  private readonly injector = inject(Injector);
   protected readonly language = inject(LanguageService);
 
   protected readonly specialties = PROFESSIONAL_SPECIALTIES;
@@ -150,7 +154,32 @@ export class ProfessionalsListPage {
   onDrop(specialty: ProfessionalSpecialty, event: CdkDragDrop<Professional[]>): void {
     const ids = event.container.data.map((professional) => professional.id);
     moveItemInArray(ids, event.previousIndex, event.currentIndex);
-    this.professionalService.reorder(specialty, ids).catch(() => {
+    void this.saveOrder(specialty, ids);
+  }
+
+  protected onMoveToTop(specialty: ProfessionalSpecialty, id: string): void {
+    this.saveMove(specialty, moveToTop(this.idsOf(specialty), id));
+  }
+
+  protected onMoveUp(specialty: ProfessionalSpecialty, id: string): void {
+    this.saveMove(specialty, moveUp(this.idsOf(specialty), id));
+  }
+
+  protected onMoveDown(specialty: ProfessionalSpecialty, id: string): void {
+    this.saveMove(specialty, moveDown(this.idsOf(specialty), id));
+  }
+
+  private idsOf(specialty: ProfessionalSpecialty): string[] {
+    return this.professionalsBySpecialty()[specialty].map((professional) => professional.id);
+  }
+
+  private saveMove(specialty: ProfessionalSpecialty, ids: string[]): void {
+    const restoreFocus = rememberFocus(this.injector);
+    void this.saveOrder(specialty, ids).then(restoreFocus);
+  }
+
+  private saveOrder(specialty: ProfessionalSpecialty, ids: string[]): Promise<void> {
+    return this.professionalService.reorder(specialty, ids).catch(() => {
       const form = this.language.t().professionals.professionalForm;
       this.snackBar.open(form.actionFailedNotice, form.actionFailedDismiss);
     });

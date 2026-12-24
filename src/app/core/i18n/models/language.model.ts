@@ -39,6 +39,7 @@ export interface Translations {
   languageTags: {
     untranslatedAria: (languageName: string) => string;
     needsUpdateAria: (languageName: string) => string;
+    removeAria: (languageName: string) => string;
     removeConfirmTitle: string;
     removeConfirmMessage: (languageName: string) => string;
     removeConfirmConfirmButton: string;
@@ -80,6 +81,7 @@ export interface Translations {
     goToImageAria: (index: number) => string;
     previousImageAria: string;
     nextImageAria: string;
+    trackAria: string;
   };
   fieldLimits: {
     charactersRemaining: (count: number) => string;
@@ -236,6 +238,9 @@ export interface Translations {
       publishAction: string;
       pauseAction: string;
       reorderAriaLabel: (title: string) => string;
+      moveToTopAriaLabel: (slug: string) => string;
+      moveUpAriaLabel: (slug: string) => string;
+      moveDownAriaLabel: (slug: string) => string;
     };
     resourceForm: {
       editHeading: (category: string) => string;
@@ -524,6 +529,9 @@ export interface Translations {
       specialtyBadgeCoach: string;
       scopeGlobalLabel: string;
       reorderAriaLabel: (slug: string) => string;
+      moveToTopAriaLabel: (slug: string) => string;
+      moveUpAriaLabel: (slug: string) => string;
+      moveDownAriaLabel: (slug: string) => string;
       photoAlt: (name: string) => string;
       contactLinkWebsiteAria: string;
       contactLinkInstagramAria: string;

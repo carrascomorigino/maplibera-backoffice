@@ -1,6 +1,7 @@
 import {
   ChangeDetectionStrategy,
   Component,
+  Injector,
   computed,
   effect,
   inject,
@@ -35,6 +36,7 @@ import { ConfirmDialog } from '../../../../shared/components/confirm-dialog/conf
 import { SelectionToolbar } from '../../../../shared/components/selection-toolbar/selection-toolbar';
 import { InfiniteScrollDirective } from '../../../../shared/directives/infinite-scroll.directive';
 import { moveDown, moveToTop, moveUp } from '../../../../shared/utils/list-reorder';
+import { rememberFocus } from '../../../../shared/utils/remember-focus';
 
 type DrawerContext =
   | { mode: 'create' }
@@ -76,6 +78,7 @@ export class OrganizationsListPage {
   private readonly trashButton = viewChild.required(TrashButton);
   private readonly snackBar = inject(MatSnackBar);
   private readonly dialog = inject(MatDialog);
+  private readonly injector = inject(Injector);
   protected readonly language = inject(LanguageService);
 
   private readonly PAGE_SIZE = 24;
@@ -190,7 +193,7 @@ export class OrganizationsListPage {
       this.organizationService.organizations().map((org) => org.id),
       id,
     );
-    this.organizationService.reorder(ids).catch(() => this.notifyActionFailed());
+    this.saveMove(ids);
   }
 
   protected onMoveUp(id: string): void {
@@ -198,7 +201,7 @@ export class OrganizationsListPage {
       this.organizationService.organizations().map((org) => org.id),
       id,
     );
-    this.organizationService.reorder(ids).catch(() => this.notifyActionFailed());
+    this.saveMove(ids);
   }
 
   protected onMoveDown(id: string): void {
@@ -206,7 +209,15 @@ export class OrganizationsListPage {
       this.organizationService.organizations().map((org) => org.id),
       id,
     );
-    this.organizationService.reorder(ids).catch(() => this.notifyActionFailed());
+    this.saveMove(ids);
+  }
+
+  private saveMove(ids: string[]): void {
+    const restoreFocus = rememberFocus(this.injector);
+    void this.organizationService
+      .reorder(ids)
+      .catch(() => this.notifyActionFailed())
+      .then(restoreFocus);
   }
 
   protected onNearEnd(): void {

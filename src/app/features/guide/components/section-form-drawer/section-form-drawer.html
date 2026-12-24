@@ -88,7 +88,11 @@
       <label data-testid="description-label" class="mb-1 block text-sm font-medium text-ink-700">{{
         language.t().guide.sectionForm.descriptionLabel
       }}</label>
-      <app-markdown-editor formControlName="description" [maxLength]="descriptionMaxLength" />
+      <app-markdown-editor
+        formControlName="description"
+        [maxLength]="descriptionMaxLength"
+        [label]="language.t().guide.sectionForm.descriptionLabel"
+      />
     </div>
 
     @if (staleSourceLanguage() && descriptionSuggestionDiffers()) {

@@ -12,6 +12,29 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-24 — Draft content for public figures, organizations and games, and AXE fixes
+
+**Content.** 41 new drafts in `docs/seed/` (public figures, organizations, games, books, podcasts, one news
+item, one guide section, health professionals). They were imported to the emulator only, never to the live
+database. The health professionals file is ignored by git on purpose, because this repository is public.
+
+**The rule for a person.** Own words, in a dated source, that name the animals as the reason. If the key
+sentence is the journalist's, or the animals are only a side reason, the person stays out. `sourceUrl` is the page
+that gives the reason, even when a newer page only confirms "vegan". That is why some dates are old.
+
+**AXE.** The lists hid errors while they were empty, and so did the forms: check both with real items.
+`MarkdownEditor` and `StringListEditor` now take a `label`, because a `<label>` next to them does not reach
+their fields. The page has one `<main>`, and a language tag is now two buttons, not a button in a button.
+`aria-hidden-focus` on `.cdk-focus-trap-anchor` can still appear with an open drawer: it comes from the
+CDK, and the Tab key returns to the form.
+
+**Reorder with the keyboard.** The resource and professional cards now have the same move buttons as the other
+lists. A row that changes its place in the DOM loses the focus, so all five lists use `rememberFocus`. The row
+labels promised keys that no code handled; they now only say that a row can be dragged.
+
+**Follow-ups.** No proven event in Peru, nutritionist or
+dentist was found. Image permissions are not confirmed (see `meta`).
+
 ## 2026-12-24 — Trash with restore, and the vegan content is in the live database
 
 **Trash.** The backend moves a removed item to a second collection, so no list needs a filter. Here,

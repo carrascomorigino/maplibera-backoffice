@@ -85,9 +85,15 @@
             style="grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr))"
             (cdkDropListDropped)="onDrop(specialty, $event)"
           >
-            @for (professional of professionalsBySpecialty()[specialty]; track professional.slug) {
+            @for (
+              professional of professionalsBySpecialty()[specialty];
+              track professional.slug;
+              let isFirst = $first;
+              let isLast = $last
+            ) {
               <div
                 cdkDrag
+                role="group"
                 tabindex="0"
                 [attr.aria-label]="
                   language.t().professionals.professionalsList.reorderAriaLabel(professional.slug)
@@ -96,7 +102,12 @@
                 <app-professional-card
                   [professional]="professional"
                   [selected]="isSelected(professional.id)"
+                  [isFirst]="isFirst"
+                  [isLast]="isLast"
                   (selectionToggled)="toggleSelection(professional.id)"
+                  (moveToTopRequested)="onMoveToTop(specialty, professional.id)"
+                  (moveUpRequested)="onMoveUp(specialty, professional.id)"
+                  (moveDownRequested)="onMoveDown(specialty, professional.id)"
                   (editRequested)="openEdit($event)"
                   (translateRequested)="openTranslate($event)"
                 />

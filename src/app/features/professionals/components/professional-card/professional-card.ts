@@ -81,8 +81,14 @@ export class ProfessionalCard {
   );
 
   readonly selected = input<boolean>(false);
+  /** First and last inside its own group, so the moves that do nothing are off. */
+  readonly isFirst = input<boolean>(false);
+  readonly isLast = input<boolean>(false);
 
   readonly selectionToggled = output<void>();
+  readonly moveToTopRequested = output<void>();
+  readonly moveUpRequested = output<void>();
+  readonly moveDownRequested = output<void>();
   readonly editRequested = output<ProfessionalEditRequestedEvent>();
   readonly translateRequested = output<ProfessionalTranslateRequestedEvent>();
 

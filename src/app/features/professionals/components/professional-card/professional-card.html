@@ -1,5 +1,5 @@
-<div class="flex items-center justify-between gap-2">
-  <div class="flex items-center gap-2">
+<div class="flex flex-wrap items-center justify-between gap-2">
+  <div class="flex flex-wrap items-center gap-2">
     <mat-checkbox
       data-testid="select-checkbox"
       [checked]="selected()"
@@ -14,6 +14,36 @@
     >
       <mat-icon>drag_indicator</mat-icon>
     </span>
+    <button
+      mat-icon-button
+      type="button"
+      data-testid="move-to-top-button"
+      [disabled]="isFirst()"
+      [attr.aria-label]="language.t().professionals.professionalsList.moveToTopAriaLabel(professional().slug)"
+      (click)="moveToTopRequested.emit()"
+    >
+      <mat-icon>vertical_align_top</mat-icon>
+    </button>
+    <button
+      mat-icon-button
+      type="button"
+      data-testid="move-up-button"
+      [disabled]="isFirst()"
+      [attr.aria-label]="language.t().professionals.professionalsList.moveUpAriaLabel(professional().slug)"
+      (click)="moveUpRequested.emit()"
+    >
+      <mat-icon>arrow_upward</mat-icon>
+    </button>
+    <button
+      mat-icon-button
+      type="button"
+      data-testid="move-down-button"
+      [disabled]="isLast()"
+      [attr.aria-label]="language.t().professionals.professionalsList.moveDownAriaLabel(professional().slug)"
+      (click)="moveDownRequested.emit()"
+    >
+      <mat-icon>arrow_downward</mat-icon>
+    </button>
   </div>
   <span
     data-testid="specialty-badge"

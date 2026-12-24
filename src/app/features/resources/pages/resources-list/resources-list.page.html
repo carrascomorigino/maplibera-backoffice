@@ -85,9 +85,15 @@
             style="grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr))"
             (cdkDropListDropped)="onDrop(category, $event)"
           >
-            @for (resource of resourcesByCategory()[category]; track resource.slug) {
+            @for (
+              resource of resourcesByCategory()[category];
+              track resource.slug;
+              let isFirst = $first;
+              let isLast = $last
+            ) {
               <div
                 cdkDrag
+                role="group"
                 tabindex="0"
                 [attr.aria-label]="
                   language.t().resources.resourcesList.reorderAriaLabel(resource.slug)
@@ -96,9 +102,14 @@
                 <app-resource-card
                   [resource]="resource"
                   [selected]="isSelected(resource.id)"
+                  [isFirst]="isFirst"
+                  [isLast]="isLast"
                   (editRequested)="openEdit($event)"
                   (translateRequested)="openTranslate($event)"
                   (selectionToggled)="toggleSelection(resource.id)"
+                  (moveToTopRequested)="onMoveToTop(category, resource.id)"
+                  (moveUpRequested)="onMoveUp(category, resource.id)"
+                  (moveDownRequested)="onMoveDown(category, resource.id)"
                 />
               </div>
             }

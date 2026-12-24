@@ -1,6 +1,7 @@
 import {
   ChangeDetectionStrategy,
   Component,
+  Injector,
   computed,
   inject,
   signal,
@@ -23,6 +24,8 @@ import {
 } from '../../components/resource-card/resource-card';
 import { LanguageService } from '../../../../core/i18n/language.service';
 import { bulkRemove } from '../../../../shared/utils/bulk-remove';
+import { moveDown, moveToTop, moveUp } from '../../../../shared/utils/list-reorder';
+import { rememberFocus } from '../../../../shared/utils/remember-focus';
 import { TrashButton } from '../../../../shared/components/trash-button/trash-button';
 import { ConfirmDialog } from '../../../../shared/components/confirm-dialog/confirm-dialog';
 import { SelectionToolbar } from '../../../../shared/components/selection-toolbar/selection-toolbar';
@@ -67,6 +70,7 @@ export class ResourcesListPage {
   private readonly trashButton = viewChild.required(TrashButton);
   private readonly snackBar = inject(MatSnackBar);
   private readonly dialog = inject(MatDialog);
+  private readonly injector = inject(Injector);
   protected readonly language = inject(LanguageService);
 
   protected readonly categories = RESOURCE_CATEGORIES;
@@ -147,7 +151,32 @@ export class ResourcesListPage {
   onDrop(category: ResourceCategory, event: CdkDragDrop<Resource[]>): void {
     const ids = event.container.data.map((resource) => resource.id);
     moveItemInArray(ids, event.previousIndex, event.currentIndex);
-    this.resourceService.reorder(category, ids).catch(() => {
+    void this.saveOrder(category, ids);
+  }
+
+  protected onMoveToTop(category: ResourceCategory, id: string): void {
+    this.saveMove(category, moveToTop(this.idsOf(category), id));
+  }
+
+  protected onMoveUp(category: ResourceCategory, id: string): void {
+    this.saveMove(category, moveUp(this.idsOf(category), id));
+  }
+
+  protected onMoveDown(category: ResourceCategory, id: string): void {
+    this.saveMove(category, moveDown(this.idsOf(category), id));
+  }
+
+  private idsOf(category: ResourceCategory): string[] {
+    return this.resourcesByCategory()[category].map((resource) => resource.id);
+  }
+
+  private saveMove(category: ResourceCategory, ids: string[]): void {
+    const restoreFocus = rememberFocus(this.injector);
+    void this.saveOrder(category, ids).then(restoreFocus);
+  }
+
+  private saveOrder(category: ResourceCategory, ids: string[]): Promise<void> {
+    return this.resourceService.reorder(category, ids).catch(() => {
       const form = this.language.t().resources.resourceForm;
       this.snackBar.open(form.actionFailedNotice, form.actionFailedDismiss);
     });

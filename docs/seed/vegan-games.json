@@ -1,0 +1,123 @@
+[
+  {
+    "category": "games",
+    "slug": "steer-madness",
+    "externalUrl": "https://steer-madness.com/",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS"
+    ],
+    "es": {
+      "title": "Steer Madness",
+      "shortDescription": "Juego de aventura gratis. Eres Bryce, un novillo rescatado del matadero que investiga y rescata animales. Se descarga en Android, iOS, Windows y Mac."
+    },
+    "en": {
+      "title": "Steer Madness",
+      "shortDescription": "Free adventure game. You are Bryce, a steer rescued from the slaughterhouse, who investigates and rescues other animals. Download it for Android, iOS, Windows and Mac."
+    },
+    "images": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2277740/header.jpg?t=1764704756",
+        "description": "Portada del juego Steer Madness: el personaje Bryce, un novillo, con un cartel junto al título"
+      }
+    ],
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://steer-madness.com/",
+      "sources": [
+        "https://steer-madness.com/",
+        "https://steer-madness.com/faq",
+        "https://store.steampowered.com/app/2277740",
+        "https://store.steampowered.com/api/appdetails?appids=2277740",
+        "https://play.google.com/store/apps/details?id=com.steermadness.android&hl=es&gl=PE",
+        "https://apps.apple.com/us/app/steer-madness/id6447632079"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "The maker calls it \"The Vegan Game\"; the missions are about ending animal use in food, clothing, tests and shows.",
+      "claims": [
+        {
+          "claim": "The character vows to end cruelty to animals",
+          "quote": "put an end to animal cruelty",
+          "source": "https://steer-madness.com/"
+        },
+        {
+          "claim": "The game is free",
+          "quote": "Steer Madness is 100% free and contains no advertisements",
+          "source": "https://steer-madness.com/faq"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2277740/header.jpg?t=1764704756",
+          "license": "official, permission not confirmed",
+          "page": "https://store.steampowered.com/app/2277740"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "The game was not installed or played. Availability was checked on the Steam API, the Google Play page (Peru) and the App Store lookup (Peru)."
+      ]
+    }
+  },
+  {
+    "category": "games",
+    "slug": "kitten-squad",
+    "externalUrl": "https://store.steampowered.com/app/547820",
+    "platforms": [
+      "Windows",
+      "Nintendo Switch"
+    ],
+    "es": {
+      "title": "Kitten Squad",
+      "shortDescription": "Juego de acción gratis de PETA. Un equipo de gatitos vence a robots para liberar orcas, ovejas y otros animales. Está en inglés y alemán."
+    },
+    "en": {
+      "title": "Kitten Squad",
+      "shortDescription": "Free action game by PETA. A team of kittens fights robots to free orcas, sheep and other animals. In English and German."
+    },
+    "images": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/547820/header.jpg?t=1483600798",
+        "description": "Portada de Kitten Squad: un gato naranja con un equipo especial junto al nombre del juego"
+      }
+    ],
+    "meta": {
+      "scope": "world",
+      "countries": [],
+      "officialUrl": "https://www.peta.org/features/kitten-squad-peta-game-for-ios/",
+      "sources": [
+        "https://store.steampowered.com/app/547820",
+        "https://store.steampowered.com/api/appdetails?appids=547820",
+        "https://www.nintendo.com/us/store/products/kitten-squad-switch/",
+        "https://www.peta.org/features/kitten-squad-peta-game-for-ios/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "PETA publishes it with an animal liberation message; the store text does not call the game vegan.",
+      "claims": [
+        {
+          "claim": "The goal is to free animals",
+          "quote": "defeat the evil robots and free the animals",
+          "source": "https://store.steampowered.com/app/547820"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/547820/header.jpg?t=1483600798",
+          "license": "official, permission not confirmed",
+          "page": "https://store.steampowered.com/app/547820"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "PETA pages also name iOS, but the App Store lookup returned no result (PE, US, ES, MX, CO), so iOS is not listed.",
+        "PETA pages name Mac, but the Steam API lists Windows only.",
+        "The Nintendo Switch store page is the US one; availability in the Peru eShop was not checked.",
+        "The game dates from 2017; PETA pages also name PlayStation 4, not checked."
+      ],
+      "nameOnPage": "Kitten Squad"
+    }
+  }
+]
