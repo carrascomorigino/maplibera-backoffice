@@ -1,0 +1,610 @@
+[
+  {
+    "slug": "anonymous-for-the-voiceless",
+    "type": "ngo",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://www.anonymousforthevoiceless.org/",
+      "instagram": "https://www.instagram.com/anonymousforthevoiceless/",
+      "volunteerFormUrl": "https://www.anonymousforthevoiceless.org/join"
+    },
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2026-09-06-Anonymous_for_the_Voiceless-062534.jpg/1280px-2026-09-06-Anonymous_for_the_Voiceless-062534.jpg",
+        "description": "Activistas con máscaras sostienen pantallas en un Cubo de la Verdad en la calle, septiembre de 2026. Foto: Superbass, CC BY-SA 4.0"
+      }
+    ],
+    "es": {
+      "name": "Anonymous for the Voiceless",
+      "description": "Organización internacional por los derechos animales que nació en Australia en 2016. Mantiene una postura abolicionista contra toda forma de explotación animal y un mensaje vegano claro y directo. Su acción principal es el Cubo de la Verdad (Cube of Truth): una actividad en la calle, no una organización aparte. Activistas con máscaras forman un cuadrado, en silencio, y sostienen carteles o pantallas con imágenes gráficas de la explotación animal. Otro equipo conversa con quienes se detienen a mirar y les pide pasar al veganismo. Cuenta con grupos locales en distintos países; en su web puedes buscar el más cercano o empezar uno."
+    },
+    "en": {
+      "name": "Anonymous for the Voiceless",
+      "description": "An international animal rights organisation that began in Australia in 2016. It holds an abolitionist stance against all forms of animal exploitation and gives a clear and direct vegan message. Its main action is the Cube of Truth: a street activity, not a separate organisation. Masked activists stand silently in a square and hold signs or screens that show graphic footage of animal exploitation. A second team talks with people who stop to watch and asks them to live vegan. It has local groups in several countries; on its website you can find the nearest one or start one."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [],
+      "officialUrl": "https://www.anonymousforthevoiceless.org/",
+      "sources": [
+        "https://www.anonymousforthevoiceless.org/",
+        "https://www.anonymousforthevoiceless.org/what-is-a-cube-of-truth",
+        "https://www.anonymousforthevoiceless.org/our-founders",
+        "https://au.cubeoftruth.com/",
+        "https://www.anonymousforthevoiceless.org/actions"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Explicit abolitionist and vegan position.",
+      "claims": [
+        {
+          "claim": "Own position.",
+          "quote": "abolitionist stance against all forms of non-human animal exploitation",
+          "source": "https://www.anonymousforthevoiceless.org/"
+        },
+        {
+          "claim": "Vegan message.",
+          "quote": "promote a clear and direct vegan message",
+          "source": "https://www.anonymousforthevoiceless.org/"
+        },
+        {
+          "claim": "What the Cube of Truth is.",
+          "quote": "A Cube of Truth is a peaceful street activism demonstration",
+          "source": "https://www.anonymousforthevoiceless.org/what-is-a-cube-of-truth"
+        },
+        {
+          "claim": "Began in Australia in 2016; 2026 tour.",
+          "quote": "began on the streets of Australia in 2016",
+          "source": "https://au.cubeoftruth.com/"
+        },
+        {
+          "claim": "Active in December 2026.",
+          "quote": "Final Campaign of 2026: AVenice Xmas",
+          "source": "https://www.anonymousforthevoiceless.org/actions"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2026-09-06-Anonymous_for_the_Voiceless-062534.jpg/1280px-2026-09-06-Anonymous_for_the_Voiceless-062534.jpg",
+          "license": "CC BY-SA 4.0, Superbass",
+          "page": "https://commons.wikimedia.org/wiki/File:2026-09-06-Anonymous_for_the_Voiceless-062534.jpg"
+        }
+      ],
+      "imageRightsToConfirm": false,
+      "unverified": [
+        "Criticism for the owner to weigh (Sentient Media, 2020-11-02, https://sentientmedia.org/the-need-for-ethical-consistency-in-animal-advocacy/): in 2020 AV posted a photo of a Black protester holding a bloodied pig head with a caption about hypocrisy; it later deleted that post and apologised for a comment by its social media coordinator. Separately, in a June post co-founder Paul Bashir told vegans who link veganism with human issues to stay out of animal rights.",
+        "A 2019 blog publishes a street exchange in which Bashir dismisses depression as a barrier to going vegan. https://criphumanimal.org/2019/12/13/depression-doesnt-sound-like-a-struggle/",
+        "An advocate who joined a cube (Tobias Leenaert, 2026) criticises its strict approach and says its impact claims are not measured. https://tobiasleenaert.substack.com/p/hello-how-do-you-feel-about-humans",
+        "No Peru chapter was confirmed active in 2026.",
+        "A wiki (Grokipedia, search summary only) repeats claims of bullying and chapter splits; no primary source found."
+      ]
+    }
+  },
+  {
+    "slug": "animal-save-movement",
+    "type": "ngo",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://thesavemovement.org/",
+      "instagram": "https://www.instagram.com/thesavemovement"
+    },
+    "images": [
+      {
+        "url": "https://thesavemovement.org/wp-content/uploads/2019/11/cropped-animal2-270x270.png",
+        "description": "Logo de Animal Save Movement."
+      }
+    ],
+    "es": {
+      "name": "Animal Save Movement",
+      "description": "Red internacional de grupos que comenzó en Toronto, Canadá, en diciembre de 2010, con Toronto Pig Save. Su misión es acompañar a los animales en vigilias frente a mataderos para poner fin a la explotación y el sufrimiento animal. Dar testimonio significa estar presente, mirar a los animales y contar lo que viven. Su visión es un mundo vegano y equitativo, para los animales, el planeta y la salud. Se define como antiespecista, es decir, rechaza discriminar a un ser por su especie, y sigue la no violencia. En su web puedes buscar un grupo local o empezar uno."
+    },
+    "en": {
+      "name": "Animal Save Movement",
+      "description": "An international network of groups that began in Toronto, Canada, in December 2010 with Toronto Pig Save. Its mission is to bear witness at animal vigils outside slaughterhouses to end animal exploitation and suffering. Bearing witness means being there, looking at the animals and telling what they go through. Its vision is an equitable vegan world, for the animals, the planet and health. It takes an anti-speciesist stance, which means it rejects discrimination based on species, and it follows nonviolence. On its website you can find a local group or start one."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [],
+      "officialUrl": "https://thesavemovement.org/",
+      "sources": [
+        "https://thesavemovement.org/about/",
+        "https://thesavemovement.org/animal-save-movement/",
+        "https://thesavemovement.org/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Stated goal and vision is a vegan world.",
+      "claims": [
+        {
+          "claim": "Goal.",
+          "quote": "Our goal is to create a nonviolent, eco-vegan society",
+          "source": "https://thesavemovement.org/animal-save-movement/"
+        },
+        {
+          "claim": "Mission.",
+          "quote": "bear witness at animal vigils outside slaughterhouses to end animal exploitation",
+          "source": "https://thesavemovement.org/about/"
+        },
+        {
+          "claim": "Start.",
+          "quote": "started in December 2010 with the inception of Toronto Pig Save",
+          "source": "https://thesavemovement.org/about/"
+        },
+        {
+          "claim": "Active in 2026.",
+          "quote": "October 14, 2026",
+          "source": "https://thesavemovement.org/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://thesavemovement.org/wp-content/uploads/2019/11/cropped-animal2-270x270.png",
+          "license": "official, permission not confirmed",
+          "page": "https://thesavemovement.org/animal-save-movement/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "The same logo is used by the Lima Animal Save item.",
+        "One controversy search (2026) found no 2026 case; the known older case is the founder's 2015 charge for giving water to pigs, of which she was acquitted in 2017 (seen in a search summary only).",
+        "The site also runs climate and food campaigns, not reviewed here."
+      ]
+    }
+  },
+  {
+    "slug": "ollas-comunes-veganas-peru",
+    "type": "local-group",
+    "scopeType": "city",
+    "countryCode": "PE",
+    "city": "Lima",
+    "contactLinks": {
+      "website": "https://www.instagram.com/ollascomunesveganasperu/"
+    },
+    "images": [
+      {
+        "url": "https://graph.facebook.com/OllasComunesVeganasPeru/picture?type=large",
+        "description": "Logo de Ollas Comunes Veganas Perú: letras verdes con un gorro de cocina y un cucharón."
+      }
+    ],
+    "es": {
+      "name": "Ollas Comunes Veganas Perú",
+      "description": "Colectivo de activistas de Lima que lleva comida 100% vegetal a familias en situación económica vulnerable, junto con ollas comunes (cocinas vecinales donde se cocina para la comunidad). Así ayuda contra el hambre y difunde el veganismo, que es una postura ética contra el uso de animales. Se formó en febrero de 2021, a partir de una Navidad solidaria vegana. En diciembre de 2026 convocó la Navidad Solidaria Vegana: almuerzo o chocolatada sin crueldad animal y donaciones para beneficiarios de ollas comunes. Para saber cómo apoyar, escríbeles por su Instagram."
+    },
+    "en": {
+      "name": "Ollas Comunes Veganas Perú",
+      "description": "A collective of activists in Lima that brings 100% plant food to families in economic hardship, together with ollas comunes (neighbourhood kitchens that cook for the community). This helps against hunger and spreads veganism, which is an ethical position against the use of animals. It formed in February 2021, out of a vegan solidarity Christmas event. In December 2026 it called for a Vegan Solidarity Christmas: lunch or hot chocolate free of animal cruelty, and donations for people who rely on community kitchens. To learn how to help, write to them on Instagram."
+    },
+    "meta": {
+      "scope": "city",
+      "countries": [
+        "PE"
+      ],
+      "officialUrl": "https://www.instagram.com/ollascomunesveganasperu/",
+      "checkedAt": "2026-12-24",
+      "sources": [
+        "https://www.instagram.com/ollascomunesveganasperu/",
+        "https://www.instagram.com/ollascomunesveganasperu/p/DgjKy4MDYKc/",
+        "https://elcomercio.pe/provecho/tendencias/ollas-comunes-veganas-la-iniciativa-que-promueve-la-alimentacion-saludable-en-zonas-vulnerables-noticia/",
+        "https://trome.com/actualidad/proyecto-social-prepara-ollas-comunes-veganas-para-los-vecinos-de-lima-norte-noticia/"
+      ],
+      "openedInBrowser": [
+        "https://www.instagram.com/ollascomunesveganasperu/",
+        "https://www.instagram.com/ollascomunesveganasperu/p/DgjKy4MDYKc/"
+      ],
+      "veganFit": "Vegan activists; founders state an animal ethics position; food is used to spread veganism.",
+      "claims": [
+        {
+          "claim": "Own description.",
+          "quote": "vegans que brindamos alimentos",
+          "source": "https://www.instagram.com/ollascomunesveganasperu/"
+        },
+        {
+          "claim": "Active in 2026 (post of 4 December).",
+          "quote": "almuerzo y/o chocolatada SIN CRUELDAD ANIMAL",
+          "source": "https://www.instagram.com/ollascomunesveganasperu/p/DgjKy4MDYKc/"
+        },
+        {
+          "claim": "Founder states the animal reason (2022).",
+          "quote": "Los animales no son recursos, son seres sintientes",
+          "source": "https://elcomercio.pe/provecho/tendencias/ollas-comunes-veganas-la-iniciativa-que-promueve-la-alimentacion-saludable-en-zonas-vulnerables-noticia/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://graph.facebook.com/OllasComunesVeganasPeru/picture?type=large",
+          "license": "official, permission not confirmed",
+          "page": "https://www.facebook.com/OllasComunesVeganasPeru/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "How often it cooks in 2026 and in which districts; the only 2026 activity read is the Christmas campaign.",
+        "No group was found outside Lima.",
+        "Image URL is the Facebook page picture and redirects to a temporary file.",
+        "Contact is by phone or Instagram; no own website.",
+        "No controversy search was made."
+      ],
+      "nameOnPage": "Ollas Comunes Veganas"
+    }
+  },
+  {
+    "slug": "animal-ethics",
+    "type": "ngo",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://www.animal-ethics.org/es/"
+    },
+    "images": [
+      {
+        "url": "https://www.animal-ethics.org/wp-content/uploads/animal-ethics-logo-300x300.jpg",
+        "description": "Logo de Animal Ethics (Ética Animal)."
+      }
+    ],
+    "es": {
+      "name": "Ética Animal",
+      "description": "Organización internacional (Animal Ethics, en inglés) que difunde información y argumentos para defender a los animales y busca cambiar las actitudes especistas; especismo es discriminar a un animal por su especie. Explica el veganismo como una posición moral que se opone a explotar y dañar a los animales. Publica materiales en español y otros idiomas, documentales y contenidos sobre ética, sufrimiento de los animales salvajes y derecho. Es útil para entender las razones éticas del veganismo."
+    },
+    "en": {
+      "name": "Animal Ethics",
+      "description": "An international organisation that shares information and arguments to defend animals and works to change speciesist attitudes; speciesism means discriminating against an animal because of its species. It explains veganism as a moral position that opposes exploiting and harming animals. It publishes material in Spanish and other languages, documentaries and content on ethics, wild animal suffering and law. It helps you understand the ethical reasons for veganism."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [],
+      "officialUrl": "https://www.animal-ethics.org/es/",
+      "sources": [
+        "https://www.animal-ethics.org/about-us/",
+        "https://www.animal-ethics.org/veganism/",
+        "https://www.animal-ethics.org/es/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Explicit ethical vegan position and antispeciesism.",
+      "claims": [
+        {
+          "claim": "Vegan position.",
+          "quote": "Veganism is a moral position that opposes exploiting",
+          "source": "https://www.animal-ethics.org/veganism/"
+        },
+        {
+          "claim": "Aim.",
+          "quote": "achieving a shift in attitudes towards speciesism",
+          "source": "https://www.animal-ethics.org/about-us/"
+        },
+        {
+          "claim": "Active in 2026.",
+          "quote": "En 2026, nuestros tres documentales han llegado a más público",
+          "source": "https://www.animal-ethics.org/es/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://www.animal-ethics.org/wp-content/uploads/animal-ethics-logo-300x300.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://www.animal-ethics.org/about-us/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "No country of registration was checked.",
+        "No controversy search was made."
+      ]
+    }
+  },
+  {
+    "slug": "viva-vegan-charity",
+    "type": "ngo",
+    "scopeType": "country",
+    "countryCode": "GB",
+    "contactLinks": {
+      "website": "https://viva.org.uk/",
+      "instagram": "https://www.instagram.com/vivacharity"
+    },
+    "images": [
+      {
+        "url": "https://cdn.viva.org.uk/wp-content/uploads/2021/01/homepage-logo.jpg",
+        "description": "Logo de Viva!"
+      }
+    ],
+    "es": {
+      "name": "Viva!",
+      "description": "Organización benéfica británica de campañas veganas, fundada en 1994 por Juliet Gellatley. Se especializa en investigaciones encubiertas en granjas industriales y en campañas por los animales. También ayuda a hacerse vegano con retos de 7 y 30 días, recetas, guías e información de salud. Sus materiales están en inglés."
+    },
+    "en": {
+      "name": "Viva!",
+      "description": "A British vegan campaigning charity founded in 1994 by Juliet Gellatley. It specialises in factory farm exposés and animal campaigns. It also helps people go vegan with 7 and 30 day challenges, recipes, guides and health information. Its materials are in English."
+    },
+    "meta": {
+      "scope": "country",
+      "countries": [
+        "GB"
+      ],
+      "officialUrl": "https://viva.org.uk/",
+      "sources": [
+        "https://viva.org.uk/about-us/who-we-are/",
+        "https://viva.org.uk/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Vegan campaigning charity.",
+      "claims": [
+        {
+          "claim": "Own description.",
+          "quote": "leading vegan campaigning charity, specialising in factory farm",
+          "source": "https://viva.org.uk/about-us/who-we-are/"
+        },
+        {
+          "claim": "Founded.",
+          "quote": "Founded in 1994 by Juliet Gellatley",
+          "source": "https://viva.org.uk/about-us/who-we-are/"
+        },
+        {
+          "claim": "Active in December 2026.",
+          "quote": "18/12/2026",
+          "source": "https://viva.org.uk/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://cdn.viva.org.uk/wp-content/uploads/2021/01/homepage-logo.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://viva.org.uk/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "No controversy search was made."
+      ]
+    }
+  },
+  {
+    "slug": "vegan-outreach",
+    "type": "ngo",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://veganoutreach.org/"
+    },
+    "images": [
+      {
+        "url": "https://veganoutreach.org/wp-content/uploads/2026/09/VO-Site-Preview-Cows.jpg",
+        "description": "Imagen de portada de Vegan Outreach con vacas."
+      }
+    ],
+    "es": {
+      "name": "Vegan Outreach",
+      "description": "Organización sin fines de lucro fundada en 1993, cuya misión es acabar con la violencia contra los animales y que imagina un futuro donde no sean explotados como mercancía. Es conocida por repartir folletos a estudiantes universitarios. Hoy ofrece guías y series por correo para quien quiere cambiar, mentoría vegana y eventos de comida vegana."
+    },
+    "en": {
+      "name": "Vegan Outreach",
+      "description": "A nonprofit founded in 1993 whose mission is to end violence against animals and which envisions a future where they are no longer exploited as commodities. It is known for handing out leaflets to university students. Today it offers guides and email series for people ready to change, vegan mentoring and vegan food events."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [],
+      "officialUrl": "https://veganoutreach.org/",
+      "sources": [
+        "https://veganoutreach.org/about/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Aims to increase the number of vegans for animals; much of its work is about food.",
+      "claims": [
+        {
+          "claim": "Mission.",
+          "quote": "mission is to end violence against animals",
+          "source": "https://veganoutreach.org/about/"
+        },
+        {
+          "claim": "Vegan aim.",
+          "quote": "By steadily increasing the number of vegans",
+          "source": "https://veganoutreach.org/about/"
+        },
+        {
+          "claim": "Active in 2026.",
+          "quote": "In 2026, our Food Events team brought back",
+          "source": "https://veganoutreach.org/about/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://veganoutreach.org/wp-content/uploads/2026/09/VO-Site-Preview-Cows.jpg",
+          "license": "official, permission not confirmed",
+          "page": "https://veganoutreach.org/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "Part of its work is food events and gradual steps; the owner may see it as food focused.",
+        "No controversy search was made."
+      ]
+    }
+  },
+  {
+    "slug": "we-the-free",
+    "type": "ngo",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://activism.wtf/es",
+      "instagram": "https://www.instagram.com/activism.wtf"
+    },
+    "images": [
+      {
+        "url": "https://activism.wtf/apple-touch-icon.png",
+        "description": "Logo de We The Free."
+      }
+    ],
+    "es": {
+      "name": "We The Free",
+      "description": "Organización internacional de derechos animales y activismo vegano en la calle. Busca acabar con la explotación de los animales de granja y construir un mundo vegano. Organiza eventos de difusión en la calle, campañas digitales, herramientas y formación para activistas, además de actividades de comunidad. En su web puedes ver los eventos y sumarte a un equipo."
+    },
+    "en": {
+      "name": "We The Free",
+      "description": "An international animal rights and vegan street outreach organisation. It aims to end farmed animal exploitation and to cultivate a vegan world. It runs street advocacy events, digital campaigns, tools and training for activists, and community activities. On its website you can see events and join a team."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [],
+      "officialUrl": "https://activism.wtf/es",
+      "sources": [
+        "https://activism.wtf/es",
+        "https://activism.wtf/es/about",
+        "https://activism.wtf/es/blog"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Explicit vegan street outreach.",
+      "claims": [
+        {
+          "claim": "Own description.",
+          "quote": "organización de activismo vegano y de calle por los derechos de los animales",
+          "source": "https://activism.wtf/es"
+        },
+        {
+          "claim": "Goal.",
+          "quote": "fomentar un mundo vegano",
+          "source": "https://activism.wtf/es/about"
+        },
+        {
+          "claim": "Active in 2026 (blog).",
+          "quote": "25 nov 2026",
+          "source": "https://activism.wtf/es/blog"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://activism.wtf/apple-touch-icon.png",
+          "license": "official, permission not confirmed",
+          "page": "https://activism.wtf/es"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "A Lima team is mentioned in search results only; not verified.",
+        "Country of registration not checked. No controversy search was made.",
+        "Its own page (https://activism.wtf/blog/origin-story) says that a founding team member was accused of serious misconduct; no name and no outcome."
+      ]
+    }
+  },
+  {
+    "slug": "food-empowerment-project",
+    "type": "ngo",
+    "scopeType": "country",
+    "countryCode": "US",
+    "contactLinks": {
+      "website": "https://foodispower.org/"
+    },
+    "images": [
+      {
+        "url": "https://foodispower.org/wp-content/uploads/2018/01/fep-logo.png",
+        "description": "Logo de Food Empowerment Project."
+      }
+    ],
+    "es": {
+      "name": "Food Empowerment Project",
+      "description": "Organización estadounidense vegana de justicia alimentaria, fundada en 2007 por lauren Ornelas. Une la defensa de los animales con la justicia para las personas: denuncia el maltrato de animales en granjas, las malas condiciones de quienes cosechan y la falta de alimentos saludables en zonas de bajos ingresos. Ofrece información y guías para comer vegano."
+    },
+    "en": {
+      "name": "Food Empowerment Project",
+      "description": "A US vegan food justice organisation founded in 2007 by lauren Ornelas. It links animal advocacy with justice for people: it exposes the abuse of animals on farms, unfair conditions for produce workers and the lack of healthy food in low-income areas. It offers information and guides for eating vegan."
+    },
+    "meta": {
+      "scope": "country",
+      "countries": [
+        "US"
+      ],
+      "officialUrl": "https://foodispower.org/",
+      "sources": [
+        "https://foodispower.org/about-f-e-p/",
+        "https://foodispower.org/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Calls itself a vegan organisation; sees animals as individuals, not food.",
+      "claims": [
+        {
+          "claim": "Own description.",
+          "quote": "Food Empowerment Project is a vegan food justice organization",
+          "source": "https://foodispower.org/about-f-e-p/"
+        },
+        {
+          "claim": "Animals.",
+          "quote": "non-human animals are not seen as food but as individuals",
+          "source": "https://foodispower.org/about-f-e-p/"
+        },
+        {
+          "claim": "Active in 2026.",
+          "quote": "School Supply Drive 2026 Recap",
+          "source": "https://foodispower.org/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://foodispower.org/wp-content/uploads/2018/01/fep-logo.png",
+          "license": "official, permission not confirmed",
+          "page": "https://foodispower.org/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "Its focus is food justice. No controversy search was made."
+      ]
+    }
+  },
+  {
+    "slug": "vegan-action-certified-vegan",
+    "type": "certification",
+    "scopeType": "global",
+    "contactLinks": {
+      "website": "https://vegan.org/",
+      "instagram": "https://www.instagram.com/veganorg"
+    },
+    "images": [
+      {
+        "url": "https://vegan.org/wp-content/uploads/2017/07/cropped-img_0440-180x180.png",
+        "description": "Logo de Vegan Action (Vegan.org)."
+      }
+    ],
+    "es": {
+      "name": "Vegan Action (Certified Vegan)",
+      "description": "Organización sin fines de lucro de Estados Unidos que otorga el sello Certified Vegan. Su fin es eliminar el sufrimiento animal, reducir el impacto ambiental y mejorar la salud con una alimentación vegana. El sello marca productos sin ingredientes ni derivados animales y no probados en animales."
+    },
+    "en": {
+      "name": "Vegan Action (Certified Vegan)",
+      "description": "A US nonprofit that awards the Certified Vegan logo. It works to eliminate animal suffering, reduce environmental impact and improve health through a vegan diet. The logo marks products with no animal ingredients or byproducts and not tested on animals."
+    },
+    "meta": {
+      "scope": "global",
+      "countries": [],
+      "officialUrl": "https://vegan.org/",
+      "sources": [
+        "https://vegan.org/about",
+        "https://vegan.org/"
+      ],
+      "checkedAt": "2026-12-24",
+      "veganFit": "Vegan certification run by a nonprofit with an animal aim.",
+      "claims": [
+        {
+          "claim": "Own description.",
+          "quote": "working to eliminate animal suffering, reduce environmental impacts",
+          "source": "https://vegan.org/about"
+        },
+        {
+          "claim": "What the logo means.",
+          "quote": "do not contain animal products or byproducts",
+          "source": "https://vegan.org/about"
+        },
+        {
+          "claim": "Page updated in 2026.",
+          "quote": "2026-11-18",
+          "source": "https://vegan.org/"
+        }
+      ],
+      "imageCredits": [
+        {
+          "url": "https://vegan.org/wp-content/uploads/2017/07/cropped-img_0440-180x180.png",
+          "license": "official, permission not confirmed",
+          "page": "https://vegan.org/"
+        }
+      ],
+      "imageRightsToConfirm": true,
+      "unverified": [
+        "No controversy search was made.",
+        "2026 activity is seen in product logos uploaded in September 2026; the newest blog post is from 2025-11-13."
+      ],
+      "nameOnPage": "Vegan Action"
+    }
+  }
+]

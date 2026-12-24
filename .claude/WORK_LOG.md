@@ -12,6 +12,20 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-24 — Second round of content: 35 new drafts, not live yet
+
+**A second rule for a person.** Besides the rule below: no controversy, and in doubt the person stays out. So a
+person can have perfect vegan proof and still be left out (Patrik Baboumian, Peter Egan). The rule names
+only people. Anonymous for the Voiceless stays as a draft, with its dispute in `meta.unverified`; the owner decides
+before it is published.
+
+**An organization needs an image.** The backend refuses one with an empty gallery. The other types accept it.
+
+**Anime has no type of its own.** It uses `series` or `movie`, and the text says that it is anime.
+
+**Follow-ups.** The four new seed files (`vegan-*-2.json`, `vegan-resources-3.json`) are not imported to the live
+database. No new creator, no celebrity and no Peruvian nutritionist passed. No license number was checked in a register.
+
 ## 2026-12-24 — Backend deployed and the 41 drafts are in the live database
 
 **Deploy.** Cloud Run revision `maplibera-backend-00015-gkd` has the same source as backend commit `4eb177a`
