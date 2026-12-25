@@ -36,13 +36,25 @@
           [formControl]="row.controls.description"
           [maxlength]="descriptionMaxLength() ?? null"
           (blur)="onBlur()"
+          [aria-describedby]="otherCaption(row) ? 'gallery-other-caption-' + $index : ''"
         ></textarea>
         @if (descriptionMaxLength(); as maxLength) {
           <mat-hint align="end">{{
-            language.t().fieldLimits.charactersRemaining(maxLength - row.controls.description.value.length)
+            language
+              .t()
+              .fieldLimits.charactersRemaining(maxLength - row.controls.description.value.length)
           }}</mat-hint>
         }
       </mat-form-field>
+      @if (otherCaption(row); as caption) {
+        <p
+          class="text-sm text-ink-500"
+          data-testid="gallery-other-caption"
+          [id]="'gallery-other-caption-' + $index"
+        >
+          {{ language.t().imageGalleryInput.otherCaptionHint(caption) }}
+        </p>
+      }
     </div>
   }
 

@@ -73,6 +73,7 @@ export interface Translations {
   imageGalleryInput: {
     removeRowAria: string;
     imageCountLabel: (current: number, max: number) => string;
+    otherCaptionHint: (caption: string) => string;
   };
   busyOverlay: {
     label: string;
@@ -573,6 +574,7 @@ export interface Translations {
       suggestionFailedNotice: string;
       suggestionFailedDismiss: string;
       previewButton: string;
+      otherTextHint: (text: string) => string;
       acceptTranslationButton: string;
       previewLoadingText: string;
       actionFailedNotice: string;

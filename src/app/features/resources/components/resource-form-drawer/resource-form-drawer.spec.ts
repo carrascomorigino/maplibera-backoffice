@@ -218,7 +218,11 @@ describe('ResourceFormDrawer', () => {
       const component = fixture.componentInstance;
 
       expect(component.form.controls.images.value).toEqual([
-        { image: { kind: 'url', url: 'https://example.com/soup.png' }, description: undefined },
+        {
+          image: { kind: 'url', url: 'https://example.com/soup.png' },
+          description: undefined,
+          saved: { url: 'https://example.com/soup.png' },
+        },
       ]);
     });
 

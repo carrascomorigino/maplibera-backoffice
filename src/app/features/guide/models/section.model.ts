@@ -1,3 +1,4 @@
+import { GalleryImage } from '../../../shared/models/gallery-image.model';
 import { ContentLanguage } from './content-language.model';
 
 export type SectionStatus = 'draft' | 'published' | 'paused';
@@ -34,7 +35,7 @@ export interface Section {
   id: string;
   slug: string;
   /** Absent on documents saved before the multi-image gallery was introduced. */
-  images?: { url: string; description?: string }[];
+  images?: GalleryImage[];
   videoUrl?: string;
   status: SectionStatus;
   order: number;
