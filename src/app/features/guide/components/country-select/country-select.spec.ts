@@ -121,6 +121,22 @@ describe('CountrySelect', () => {
     expect(filterInput(fixture).value).toBe('');
   });
 
+  it('keeps Escape to itself while the list is open, so the form panel stays open', () => {
+    const fixture = createFixture();
+    const onPanelKeydown = vi.fn();
+    fixture.nativeElement.addEventListener('keydown', onPanelKeydown);
+    focusAndType(fixture, 'Argentin');
+
+    keydown(fixture, 'Escape');
+
+    expect(onPanelKeydown).not.toHaveBeenCalled();
+    expect(fixture.nativeElement.querySelector('[role="listbox"]')).toBeNull();
+
+    keydown(fixture, 'Escape');
+
+    expect(onPanelKeydown).toHaveBeenCalledTimes(1);
+  });
+
   it('removes a selected country immediately when its chip remove button is clicked, without confirmation', () => {
     const fixture = createFixture();
     const onChange = vi.fn();

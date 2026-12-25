@@ -1,3 +1,4 @@
+import { GalleryImage } from '../../../shared/models/gallery-image.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
 export type PublicFigureGroup = 'creator' | 'streamer' | 'celebrity' | 'athlete' | 'activist';
@@ -23,7 +24,7 @@ export interface PublicFigure {
   group: PublicFigureGroup;
   status: PublicFigureStatus;
   order: number;
-  images?: { url: string; description?: string }[];
+  images?: GalleryImage[];
   videoUrl?: string;
   /** ISO 3166-1 alpha-2 code. */
   countryCode?: string;

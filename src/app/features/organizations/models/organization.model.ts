@@ -1,3 +1,4 @@
+import { GalleryImage } from '../../../shared/models/gallery-image.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
 export type OrganizationType =
@@ -26,7 +27,7 @@ export interface Organization {
   status: OrganizationStatus;
   order: number;
   /** Absent on documents saved before the multi-image gallery was introduced. */
-  images?: { url: string; description?: string }[];
+  images?: GalleryImage[];
   videoUrl?: string;
   scopeType: OrganizationScopeType;
   /** ISO 3166-1 alpha-2 code. Only meaningful when scopeType === 'country'. */

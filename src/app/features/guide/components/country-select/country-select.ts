@@ -85,6 +85,7 @@ export class CountrySelect implements ControlValueAccessor {
   }
 
   protected onFilterInput(value: string): void {
+    this.isOpen.set(true);
     this.filterText.set(value);
     this.highlightedIndex.set(0);
   }
@@ -104,6 +105,12 @@ export class CountrySelect implements ControlValueAccessor {
         this.select(option.code);
       }
     } else if (event.key === 'Escape') {
+      // The form panel closes on Escape too, and drops what was typed. While the list is open,
+      // Escape closes only the list.
+      if (this.isOpen()) {
+        event.stopPropagation();
+        this.isOpen.set(false);
+      }
       this.filterText.set('');
     }
   }

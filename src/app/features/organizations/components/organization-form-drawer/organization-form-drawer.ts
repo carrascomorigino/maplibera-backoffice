@@ -36,8 +36,7 @@ import { MarkdownEditor } from '../../../../shared/components/markdown-editor/ma
 import { ImageGalleryInput } from '../../../../shared/components/image-gallery-input/image-gallery-input';
 import { slugify } from '../../../../shared/utils/slugify';
 import { URL_PATTERN, SLUG_PATTERN } from '../../../../shared/utils/patterns';
-import { resolveImagePayload } from '../../../../shared/utils/image-payload';
-import { ImageValue } from '../../../../shared/models/image-value.model';
+import { toGalleryPayload, toGalleryValues } from '../../../../shared/utils/gallery-captions';
 import { GalleryImageValue } from '../../../../shared/models/gallery-image-value.model';
 import { atLeastOneGalleryImage } from '../../../../shared/utils/gallery-validators';
 import { GALLERY_IMAGE_DESCRIPTION_MAX_LENGTH } from '../../../../shared/utils/gallery-limits';
@@ -204,10 +203,7 @@ export class OrganizationFormDrawer {
           name: existing?.name ?? '',
           slug: organization?.slug ?? '',
           description: existing?.description ?? '',
-          images: (organization?.images ?? []).map((image) => ({
-            image: { kind: 'url', url: image.url } as ImageValue,
-            description: image.description,
-          })),
+          images: toGalleryValues(organization?.images, targetLanguage),
           videoUrl: organization?.videoUrl ?? '',
           scopeType: organization?.scopeType ?? 'global',
           countryCode: organization?.countryCode ?? null,
@@ -410,14 +406,7 @@ export class OrganizationFormDrawer {
     } = this.form.getRawValue();
 
     const translation: OrganizationTranslation = { name, description };
-    const imagesPayload = await Promise.all(
-      images
-        .filter((row): row is GalleryImageValue & { image: ImageValue } => row.image !== undefined)
-        .map(async (row) => ({
-          ...(await resolveImagePayload(row.image)),
-          description: row.description,
-        })),
-    );
+    const imagesPayload = await toGalleryPayload(images, this.targetLanguage());
     const sharedFields: OrganizationSharedFields = {
       images: imagesPayload,
       videoUrl: videoUrl || undefined,

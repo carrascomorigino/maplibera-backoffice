@@ -1,3 +1,4 @@
+import { GalleryImagePayload } from '../../../shared/models/gallery-image.model';
 import { computed, signal } from '@angular/core';
 import { FakeTrash } from '../../../shared/testing/fake-trash';
 import {
@@ -135,7 +136,7 @@ export class FakeProfessionalService {
         throw new Error(`Unknown professional id: ${id}`);
       }
       const { images, ...restSharedFields } = sharedFields as {
-        images?: { url?: string; data?: string; description?: string }[];
+        images?: GalleryImagePayload[];
         [key: string]: unknown;
       };
       const updated = {

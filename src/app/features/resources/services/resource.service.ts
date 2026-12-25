@@ -1,3 +1,4 @@
+import { GalleryImagePayload } from '../../../shared/models/gallery-image.model';
 import { Injectable, computed, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { API_BASE_URL } from '../../../core/http/api-base-url.token';
@@ -19,12 +20,6 @@ import {
 } from '../models/resource.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
-export interface ResourceImageInput {
-  url?: string;
-  data?: string;
-  description?: string;
-}
-
 export type ResourceCreateInput =
   | {
       category: 'nutrition';
@@ -32,7 +27,7 @@ export type ResourceCreateInput =
       sharedFields: {
         sourceLinks: string[];
         pdfUrls: string[];
-        images?: ResourceImageInput[];
+        images?: GalleryImagePayload[];
         videoUrl?: string;
       };
       language: ContentLanguage;
@@ -43,7 +38,7 @@ export type ResourceCreateInput =
       slug: string;
       sharedFields: {
         preparationMinutes: number;
-        images?: ResourceImageInput[];
+        images?: GalleryImagePayload[];
         videoUrl?: string;
       };
       language: ContentLanguage;
@@ -55,7 +50,7 @@ export type ResourceCreateInput =
       sharedFields: {
         mediaType: MultimediaType;
         externalUrl: string;
-        images?: ResourceImageInput[];
+        images?: GalleryImagePayload[];
         videoUrl?: string;
       };
       language: ContentLanguage;
@@ -67,7 +62,7 @@ export type ResourceCreateInput =
       sharedFields: {
         appStoreUrl?: string;
         playStoreUrl?: string;
-        images?: ResourceImageInput[];
+        images?: GalleryImagePayload[];
         videoUrl?: string;
       };
       language: ContentLanguage;
@@ -79,7 +74,7 @@ export type ResourceCreateInput =
       sharedFields: {
         externalUrl: string;
         platforms: string[];
-        images?: ResourceImageInput[];
+        images?: GalleryImagePayload[];
         videoUrl?: string;
       };
       language: ContentLanguage;

@@ -38,10 +38,21 @@ import { DoctorFieldsForm } from '../specialty-fields/doctor-fields-form/doctor-
 import { DentistFieldsForm } from '../specialty-fields/dentist-fields-form/dentist-fields-form';
 import { CoachFieldsForm } from '../specialty-fields/coach-fields-form/coach-fields-form';
 import { ImageGalleryInput } from '../../../../shared/components/image-gallery-input/image-gallery-input';
-import { ImageValue } from '../../../../shared/models/image-value.model';
 import { GalleryImageValue } from '../../../../shared/models/gallery-image-value.model';
-import { resolveImagePayload } from '../../../../shared/utils/image-payload';
+import { toGalleryPayload, toGalleryValues } from '../../../../shared/utils/gallery-captions';
 import { slugify } from '../../../../shared/utils/slugify';
+import {
+  otherText,
+  ProfessionalTextKey,
+  storedText,
+  isFilled,
+  textToSave,
+  TextValue,
+  TEXT_KEYS,
+  textIn,
+  textsToTranslate,
+  updatesStoredText,
+} from '../../utils/professional-texts';
 import { URL_PATTERN, SLUG_PATTERN } from '../../../../shared/utils/patterns';
 import { GALLERY_IMAGE_DESCRIPTION_MAX_LENGTH } from '../../../../shared/utils/gallery-limits';
 import {
@@ -52,11 +63,12 @@ import {
 import { BusyOverlay } from '../../../../shared/components/busy-overlay/busy-overlay';
 import { LanguageService } from '../../../../core/i18n/language.service';
 
+/** The fields of a specialty with one value for every language. The others are in `TEXT_KEYS`. */
 const SHARED_FIELD_KEYS: Record<ProfessionalSpecialty, readonly string[]> = {
-  nutritionist: ['licenseNumber', 'dietarySpecialties'],
-  doctor: ['medicalLicenseNumber', 'medicalSpecialty'],
+  nutritionist: ['licenseNumber'],
+  doctor: ['medicalLicenseNumber'],
   dentist: ['licenseNumber', 'acceptsChildren'],
-  coach: ['certifications', 'coachingAreas'],
+  coach: [],
 };
 
 const DEFAULT_SPECIALTY_FIELDS: Record<ProfessionalSpecialty, Record<string, unknown>> = {
@@ -232,6 +244,12 @@ export class ProfessionalFormDrawer {
         for (const key of SHARED_FIELD_KEYS[specialty]) {
           sharedValues[key] = (professional as unknown as Record<string, unknown>)[key];
         }
+        for (const key of TEXT_KEYS[specialty]) {
+          const text = textIn(professional, key, targetLanguage);
+          if (text !== undefined) {
+            sharedValues[key] = text;
+          }
+        }
       }
 
       this.form.reset(
@@ -240,10 +258,7 @@ export class ProfessionalFormDrawer {
           slug: professional?.slug ?? '',
           credentialsTitle: existing?.credentialsTitle ?? '',
           bio: existing?.bio ?? '',
-          images: (professional?.images ?? []).map((image) => ({
-            image: { kind: 'url', url: image.url } as ImageValue,
-            description: image.description,
-          })),
+          images: toGalleryValues(professional?.images, targetLanguage),
           videoUrl: professional?.videoUrl ?? '',
           scopeType: professional?.scopeType ?? 'global',
           countryCode: professional?.countryCode ?? null,
@@ -262,7 +277,10 @@ export class ProfessionalFormDrawer {
         const sourceTranslation = professional.translations[sourceLanguage];
         if (sourceTranslation) {
           this.suggestionRequested = true;
-          this.requestSuggestion(targetLanguage, sourceLanguage, sourceTranslation);
+          this.requestSuggestion(targetLanguage, sourceLanguage, {
+            ...sourceTranslation,
+            ...textsToTranslate(professional, sourceLanguage),
+          });
         }
       }
 
@@ -275,6 +293,7 @@ export class ProfessionalFormDrawer {
             targetLanguage,
             staleSource,
             sourceTranslation,
+            { ...sourceTranslation, ...textsToTranslate(professional, staleSource) },
           );
         }
       }
@@ -293,23 +312,55 @@ export class ProfessionalFormDrawer {
     return (
       suggestion['name'] !== this.form.controls.name.value ||
       suggestion['credentialsTitle'] !== this.form.controls.credentialsTitle.value ||
-      suggestion['bio'] !== this.form.controls.bio.value
+      suggestion['bio'] !== this.form.controls.bio.value ||
+      this.textsOf(suggestion).some(
+        ([key, text]) =>
+          JSON.stringify(text) !==
+          JSON.stringify(this.form.controls.specialtyFields.value[key] ?? undefined),
+      )
     );
+  }
+
+  /** Per text of the specialty: what the app shows while this language has none. */
+  protected missingTexts(): { label: string; text: string }[] {
+    const professional = this.professional();
+    if (!professional) {
+      return [];
+    }
+    return TEXT_KEYS[this.specialty()].flatMap((key) => {
+      const own = this.form.controls.specialtyFields.value[key] as string | string[] | undefined;
+      const text = own?.length ? undefined : otherText(professional, key, this.targetLanguage());
+      return text ? [{ label: this.textLabel(key), text }] : [];
+    });
+  }
+
+  private textLabel(key: ProfessionalTextKey): string {
+    const { nutritionist, doctor, coach } = this.language.t().professionals.specialtyFields;
+    return {
+      dietarySpecialties: nutritionist.dietarySpecialtiesLabel,
+      medicalSpecialty: doctor.medicalSpecialtyLabel,
+      certifications: coach.certificationsLabel,
+      coachingAreas: coach.coachingAreasLabel,
+    }[key];
+  }
+
+  /** Only where a save also writes the value of the professional itself, which cannot be empty. */
+  protected isMedicalSpecialtyRequired(): boolean {
+    return updatesStoredText(this.professional(), this.targetLanguage());
+  }
+
+  /** The filled texts of a suggestion: an empty one must not erase the text in the form. */
+  private textsOf(suggestion: Record<string, unknown>): [string, unknown][] {
+    return TEXT_KEYS[this.specialty()]
+      .filter((key) => isFilled(suggestion[key] as TextValue | undefined))
+      .map((key) => [key, suggestion[key]]);
   }
 
   protected acceptSuggestion(): void {
     const suggestion = this.staleSuggestion();
-    if (!suggestion) {
-      return;
+    if (suggestion) {
+      this.applySuggestionToForm(suggestion);
     }
-    this.form.patchValue(
-      {
-        name: (suggestion['name'] as string) ?? '',
-        credentialsTitle: (suggestion['credentialsTitle'] as string) ?? '',
-        bio: (suggestion['bio'] as string) ?? '',
-      },
-      { emitEvent: false },
-    );
   }
 
   protected async save(): Promise<void> {
@@ -389,6 +440,7 @@ export class ProfessionalFormDrawer {
     targetLanguage: ContentLanguage,
     sourceLanguage: ContentLanguage,
     sourceTranslation: ProfessionalTranslation,
+    fields: ProfessionalTranslation,
   ): void {
     const cached = this.staleSuggestionCache.get<ProfessionalTranslation, Record<string, unknown>>(
       slug,
@@ -402,7 +454,7 @@ export class ProfessionalFormDrawer {
 
     this.staleSuggestionLoading.set(true);
     this.translationSuggestionService
-      .suggest({ language: sourceLanguage, fields: { ...sourceTranslation } }, targetLanguage)
+      .suggest({ language: sourceLanguage, fields: { ...fields } }, targetLanguage)
       .then((result) => {
         this.staleSuggestionCache.set(slug, targetLanguage, sourceTranslation, result);
         this.staleSuggestion.set(result);
@@ -425,6 +477,10 @@ export class ProfessionalFormDrawer {
         name: (result['name'] as string) ?? '',
         credentialsTitle: (result['credentialsTitle'] as string) ?? '',
         bio: (result['bio'] as string) ?? '',
+        specialtyFields: {
+          ...this.form.controls.specialtyFields.value,
+          ...Object.fromEntries(this.textsOf(result)),
+        },
       },
       { emitEvent: false },
     );
@@ -450,16 +506,24 @@ export class ProfessionalFormDrawer {
     } = this.form.getRawValue();
     const specialty = this.specialty();
 
-    const imagesPayload = await Promise.all(
-      images
-        .filter((row): row is GalleryImageValue & { image: ImageValue } => row.image !== undefined)
-        .map(async (row) => ({
-          ...(await resolveImagePayload(row.image)),
-          description: row.description,
-        })),
-    );
+    const imagesPayload = await toGalleryPayload(images, this.targetLanguage());
 
-    const translation: ProfessionalTranslation = { name, credentialsTitle, bio };
+    const existing = this.professional();
+    const specialtyValues = { ...specialtyFields };
+    const texts: Record<string, unknown> = {};
+    for (const key of TEXT_KEYS[specialty]) {
+      texts[key] = textToSave(
+        existing,
+        key,
+        this.targetLanguage(),
+        specialtyValues[key] as TextValue | undefined,
+      );
+      if (existing && !updatesStoredText(existing, this.targetLanguage())) {
+        specialtyValues[key] = storedText(existing, key);
+      }
+    }
+
+    const translation: ProfessionalTranslation = { name, credentialsTitle, bio, ...texts };
     const sharedFields: Record<string, unknown> = {
       images: imagesPayload,
       videoUrl: videoUrl || undefined,
@@ -473,10 +537,9 @@ export class ProfessionalFormDrawer {
         whatsapp: whatsapp || undefined,
         bookingUrl: bookingUrl || undefined,
       },
-      ...specialtyFields,
+      ...specialtyValues,
     };
 
-    const existing = this.professional();
     if (existing) {
       await this.professionalService.updateSharedFields(existing.id, sharedFields);
       return this.professionalService.saveTranslation(
