@@ -1,3 +1,4 @@
+import { GalleryImage } from '../../../shared/models/gallery-image.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
 export type NewsCategory = 'news' | 'event';
@@ -16,7 +17,7 @@ export interface NewsItem {
   category: NewsCategory;
   status: NewsStatus;
   /** Absent on documents saved before the multi-image gallery was introduced. */
-  images?: { url: string; description?: string }[];
+  images?: GalleryImage[];
   videoUrl?: string;
   publishedAt: string;
   eventDate?: string;

@@ -1,3 +1,4 @@
+import { GalleryImagePayload } from '../../../shared/models/gallery-image.model';
 import { Injectable, computed, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { API_BASE_URL } from '../../../core/http/api-base-url.token';
@@ -16,7 +17,7 @@ import {
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
 interface ProfessionalSharedFieldsBase {
-  images: { url?: string; data?: string; description?: string }[];
+  images: GalleryImagePayload[];
   videoUrl?: string;
   scopeType: ProfessionalScopeType;
   countryCode?: string;

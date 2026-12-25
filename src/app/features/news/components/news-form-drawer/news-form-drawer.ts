@@ -29,9 +29,8 @@ import { StaleTranslationSuggestionCache } from '../../../../shared/services/sta
 import { MarkdownEditor } from '../../../../shared/components/markdown-editor/markdown-editor';
 import { StringListEditor } from '../../../../shared/components/string-list-editor/string-list-editor';
 import { ImageGalleryInput } from '../../../../shared/components/image-gallery-input/image-gallery-input';
-import { ImageValue } from '../../../../shared/models/image-value.model';
 import { GalleryImageValue } from '../../../../shared/models/gallery-image-value.model';
-import { resolveImagePayload } from '../../../../shared/utils/image-payload';
+import { toGalleryPayload, toGalleryValues } from '../../../../shared/utils/gallery-captions';
 import { atLeastOneGalleryImage } from '../../../../shared/utils/gallery-validators';
 import { slugify } from '../../../../shared/utils/slugify';
 import { SLUG_PATTERN, URL_PATTERN } from '../../../../shared/utils/patterns';
@@ -206,10 +205,7 @@ export class NewsFormDrawer {
           slug: item?.slug ?? '',
           subtitle: existing?.subtitle ?? '',
           description: existing?.description ?? '',
-          images: (item?.images ?? []).map((image) => ({
-            image: { kind: 'url', url: image.url } as ImageValue,
-            description: image.description,
-          })),
+          images: toGalleryValues(item?.images, targetLanguage),
           videoUrl: item?.videoUrl ?? '',
           publishedAt: item?.publishedAt ?? this.today(),
           eventDate: item?.eventDate ?? null,
@@ -409,14 +405,7 @@ export class NewsFormDrawer {
       countries,
     } = this.form.getRawValue();
     const translation: NewsTranslation = { title, subtitle, description };
-    const imagesPayload = await Promise.all(
-      images
-        .filter((row): row is GalleryImageValue & { image: ImageValue } => row.image !== undefined)
-        .map(async (row) => ({
-          ...(await resolveImagePayload(row.image)),
-          description: row.description,
-        })),
-    );
+    const imagesPayload = await toGalleryPayload(images, this.targetLanguage());
     const sharedFields = {
       images: imagesPayload,
       videoUrl: videoUrl || undefined,

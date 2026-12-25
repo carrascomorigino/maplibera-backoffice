@@ -1,3 +1,4 @@
+import { GalleryImage } from '../../../shared/models/gallery-image.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
 export type ProfessionalSpecialty = 'nutritionist' | 'doctor' | 'dentist' | 'coach';
@@ -16,6 +17,12 @@ export interface ProfessionalTranslation {
   name: string;
   credentialsTitle: string;
   bio: string;
+  // The texts of one specialty. The fields with the same names on the professional came first and have
+  // no language: see `professional-texts.ts`.
+  dietarySpecialties?: string[];
+  medicalSpecialty?: string;
+  certifications?: string[];
+  coachingAreas?: string[];
 }
 
 interface ProfessionalBase {
@@ -26,7 +33,7 @@ interface ProfessionalBase {
   status: ProfessionalStatus;
   order: number;
   /** Absent on documents saved before the multi-image gallery was introduced. */
-  images?: { url: string; description?: string }[];
+  images?: GalleryImage[];
   videoUrl?: string;
   scopeType: ProfessionalScopeType;
   /** ISO 3166-1 alpha-2 code. Only meaningful when scopeType === 'country'. */

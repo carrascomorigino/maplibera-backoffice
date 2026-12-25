@@ -1,3 +1,4 @@
+import { GalleryImage } from '../../../shared/models/gallery-image.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
 export type ResourceCategory = 'nutrition' | 'recipes' | 'multimedia' | 'apps' | 'games';
@@ -16,11 +17,6 @@ interface ResourceBase {
   staleLanguages?: Partial<Record<ContentLanguage, ContentLanguage>>;
 }
 
-export interface ResourceImage {
-  url: string;
-  description?: string;
-}
-
 export interface NutritionTranslation {
   title: string;
   shortDescription: string;
@@ -31,7 +27,7 @@ export interface NutritionResource extends ResourceBase {
   sourceLinks: string[];
   pdfUrls: string[];
   /** Absent on documents saved before the multi-image gallery was introduced. */
-  images?: ResourceImage[];
+  images?: GalleryImage[];
   videoUrl?: string;
   translations: Partial<Record<ContentLanguage, NutritionTranslation>>;
 }
@@ -47,7 +43,7 @@ export interface RecipeResource extends ResourceBase {
   category: 'recipes';
   preparationMinutes: number;
   /** Absent on documents saved before the multi-image gallery was introduced. */
-  images?: ResourceImage[];
+  images?: GalleryImage[];
   videoUrl?: string;
   translations: Partial<Record<ContentLanguage, RecipeTranslation>>;
 }
@@ -62,7 +58,7 @@ export interface MultimediaResource extends ResourceBase {
   mediaType: MultimediaType;
   externalUrl: string;
   /** Absent on documents saved before the multi-image gallery was introduced. */
-  images?: ResourceImage[];
+  images?: GalleryImage[];
   /** Trailer or preview. */
   videoUrl?: string;
   translations: Partial<Record<ContentLanguage, MultimediaTranslation>>;
@@ -78,7 +74,7 @@ export interface AppResource extends ResourceBase {
   appStoreUrl?: string;
   playStoreUrl?: string;
   /** Absent on documents saved before the multi-image gallery was introduced. */
-  images?: ResourceImage[];
+  images?: GalleryImage[];
   videoUrl?: string;
   translations: Partial<Record<ContentLanguage, AppTranslation>>;
 }
@@ -93,7 +89,7 @@ export interface GameResource extends ResourceBase {
   /** Page where people can get or play the game today. */
   externalUrl: string;
   platforms: string[];
-  images?: ResourceImage[];
+  images?: GalleryImage[];
   /** Trailer or gameplay. */
   videoUrl?: string;
   translations: Partial<Record<ContentLanguage, GameTranslation>>;

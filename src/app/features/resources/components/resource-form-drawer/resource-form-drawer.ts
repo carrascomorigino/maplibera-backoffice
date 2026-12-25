@@ -34,8 +34,7 @@ import { AppFieldsForm } from '../category-fields/app-fields-form/app-fields-for
 import { GameFieldsForm } from '../category-fields/game-fields-form/game-fields-form';
 import { ImageGalleryInput } from '../../../../shared/components/image-gallery-input/image-gallery-input';
 import { GalleryImageValue } from '../../../../shared/models/gallery-image-value.model';
-import { ImageValue } from '../../../../shared/models/image-value.model';
-import { resolveImagePayload } from '../../../../shared/utils/image-payload';
+import { toGalleryPayload, toGalleryValues } from '../../../../shared/utils/gallery-captions';
 import { slugify } from '../../../../shared/utils/slugify';
 import { SLUG_PATTERN, URL_PATTERN } from '../../../../shared/utils/patterns';
 import { GALLERY_IMAGE_DESCRIPTION_MAX_LENGTH } from '../../../../shared/utils/gallery-limits';
@@ -207,10 +206,7 @@ export class ResourceFormDrawer {
           title: (existing?.['title'] as string) ?? '',
           slug: resource?.slug ?? '',
           shortDescription: (existing?.['shortDescription'] as string) ?? '',
-          images: (resource?.images ?? []).map((image) => ({
-            image: { kind: 'url', url: image.url } as ImageValue,
-            description: image.description,
-          })),
+          images: toGalleryValues(resource?.images, targetLanguage),
           videoUrl: (resource as unknown as { videoUrl?: string } | undefined)?.videoUrl ?? '',
           categoryFields: {
             ...DEFAULT_CATEGORY_FIELDS[category],
@@ -450,14 +446,7 @@ export class ResourceFormDrawer {
       }
     }
 
-    const imagesPayload = await Promise.all(
-      images
-        .filter((row): row is GalleryImageValue & { image: ImageValue } => row.image !== undefined)
-        .map(async (row) => ({
-          ...(await resolveImagePayload(row.image)),
-          description: row.description,
-        })),
-    );
+    const imagesPayload = await toGalleryPayload(images, this.targetLanguage());
     sharedFields['images'] = imagesPayload;
     sharedFields['videoUrl'] = videoUrl || undefined;
 

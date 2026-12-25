@@ -1,4 +1,11 @@
-import { ChangeDetectionStrategy, Component, forwardRef, inject } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  effect,
+  forwardRef,
+  inject,
+  input,
+} from '@angular/core';
 import {
   AbstractControl,
   ControlValueAccessor,
@@ -33,6 +40,8 @@ export interface DoctorFieldsValue {
 export class DoctorFieldsForm implements ControlValueAccessor, Validator {
   protected readonly language = inject(LanguageService);
 
+  readonly medicalSpecialtyRequired = input(true);
+
   readonly form = new FormGroup({
     medicalLicenseNumber: new FormControl('', {
       nonNullable: true,
@@ -48,6 +57,12 @@ export class DoctorFieldsForm implements ControlValueAccessor, Validator {
   constructor() {
     this.form.valueChanges.subscribe(() => this.onChange(this.form.getRawValue()));
     this.form.statusChanges.subscribe(() => this.onValidatorChange());
+    effect(() => {
+      const { medicalSpecialty } = this.form.controls;
+      medicalSpecialty.setValidators(this.medicalSpecialtyRequired() ? Validators.required : null);
+      medicalSpecialty.updateValueAndValidity({ emitEvent: false });
+      this.onValidatorChange();
+    });
   }
 
   writeValue(value: DoctorFieldsValue | undefined): void {

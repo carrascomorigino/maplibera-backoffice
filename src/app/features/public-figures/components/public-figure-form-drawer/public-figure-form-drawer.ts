@@ -39,8 +39,7 @@ import { MarkdownEditor } from '../../../../shared/components/markdown-editor/ma
 import { ImageGalleryInput } from '../../../../shared/components/image-gallery-input/image-gallery-input';
 import { slugify } from '../../../../shared/utils/slugify';
 import { URL_PATTERN, SLUG_PATTERN } from '../../../../shared/utils/patterns';
-import { resolveImagePayload } from '../../../../shared/utils/image-payload';
-import { ImageValue } from '../../../../shared/models/image-value.model';
+import { toGalleryPayload, toGalleryValues } from '../../../../shared/utils/gallery-captions';
 import { GalleryImageValue } from '../../../../shared/models/gallery-image-value.model';
 import { GALLERY_IMAGE_DESCRIPTION_MAX_LENGTH } from '../../../../shared/utils/gallery-limits';
 import { BIO_MAX_LENGTH, NAME_MAX_LENGTH } from '../../utils/field-limits';
@@ -184,10 +183,7 @@ export class PublicFigureFormDrawer {
           name: existing?.name ?? '',
           slug: publicFigure?.slug ?? '',
           bio: existing?.bio ?? '',
-          images: (publicFigure?.images ?? []).map((image) => ({
-            image: { kind: 'url', url: image.url } as ImageValue,
-            description: image.description,
-          })),
+          images: toGalleryValues(publicFigure?.images, targetLanguage),
           videoUrl: publicFigure?.videoUrl ?? '',
           countryCode: publicFigure?.countryCode ?? null,
           sourceUrl: publicFigure?.sourceUrl ?? '',
@@ -384,14 +380,7 @@ export class PublicFigureFormDrawer {
     } = this.form.getRawValue();
 
     const translation: PublicFigureTranslation = { name, bio };
-    const imagesPayload = await Promise.all(
-      images
-        .filter((row): row is GalleryImageValue & { image: ImageValue } => row.image !== undefined)
-        .map(async (row) => ({
-          ...(await resolveImagePayload(row.image)),
-          description: row.description,
-        })),
-    );
+    const imagesPayload = await toGalleryPayload(images, this.targetLanguage());
     const sharedFields: PublicFigureSharedFields = {
       images: imagesPayload,
       videoUrl: videoUrl || undefined,
