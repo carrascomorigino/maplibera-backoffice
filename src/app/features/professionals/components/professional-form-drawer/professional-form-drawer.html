@@ -237,7 +237,10 @@
         <app-nutritionist-fields-form formControlName="specialtyFields" />
       }
       @case ('doctor') {
-        <app-doctor-fields-form formControlName="specialtyFields" />
+        <app-doctor-fields-form
+          formControlName="specialtyFields"
+          [medicalSpecialtyRequired]="isMedicalSpecialtyRequired()"
+        />
       }
       @case ('dentist') {
         <app-dentist-fields-form formControlName="specialtyFields" />
@@ -245,6 +248,12 @@
       @case ('coach') {
         <app-coach-fields-form formControlName="specialtyFields" />
       }
+    }
+    @for (missing of missingTexts(); track missing.label) {
+      <p class="text-sm text-ink-500" data-testid="other-text-hint">
+        {{ missing.label }}:
+        {{ language.t().professionals.professionalForm.otherTextHint(missing.text) }}
+      </p>
     }
   </div>
 

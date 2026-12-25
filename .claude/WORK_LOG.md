@@ -12,6 +12,22 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-25 — The three apps tested together on one PC, before the deploy
+
+Back office, local backend (Firebase emulators) and the app on `Pixel_7`, with test data only. Passed: translated
+specialties, coaching areas, certifications and captions; a section for Peru only; a `multiple` quiz with answer
+pictures (`single` was not seen with pictures); old records without the new fields (open, save, show). On save, an old
+record only gains `descriptions.es`, an empty `staleLanguages` and a new `updatedAt`. Adding English to an old record
+is covered by unit specs only.
+
+**One fix.** Escape in the country search closed the whole drawer and lost the typed text (`country-select.ts`).
+
+**Not fixed, older than this work.** On a narrow window the "translation failed" message covers Save and Cancel. The
+status chip says "published" in the Spanish interface.
+
+**Set up for the next test.** The emulators need Java 25. Start Metro on port 8091 with
+`NODE_OPTIONS=--dns-result-order=ipv4first`, and run `adb reverse tcp:9199 tcp:9199` for the pictures.
+
 ## 2026-12-24 — Second round of content: 35 new drafts in the live database
 
 **A second rule for a person.** Besides the rule below: no controversy, and in doubt the person stays out. So a

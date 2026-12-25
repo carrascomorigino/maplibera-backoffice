@@ -29,6 +29,7 @@ import { CountrySelect } from '../country-select/country-select';
 import { ImageGalleryInput } from '../../../../shared/components/image-gallery-input/image-gallery-input';
 import { ImageValue } from '../../../../shared/models/image-value.model';
 import { GalleryImageValue } from '../../../../shared/models/gallery-image-value.model';
+import { toGalleryPayload, toGalleryValues } from '../../../../shared/utils/gallery-captions';
 import { resolveImagePayload } from '../../../../shared/utils/image-payload';
 import { slugify } from '../../../../shared/utils/slugify';
 import { SLUG_PATTERN, URL_PATTERN } from '../../../../shared/utils/patterns';
@@ -167,10 +168,7 @@ export class SectionFormDrawer {
           title: existing?.title ?? '',
           slug: section?.slug ?? '',
           description: existing?.description ?? '',
-          images: (section?.images ?? []).map((image) => ({
-            image: { kind: 'url', url: image.url } as ImageValue,
-            description: image.description,
-          })),
+          images: toGalleryValues(section?.images, targetLanguage),
           videoUrl: section?.videoUrl ?? '',
           question: this.toQuestionDraft(existing?.question),
           countryScope: section?.availableCountries?.length ? 'specific' : 'all',
@@ -408,14 +406,7 @@ export class SectionFormDrawer {
   private async persist(): Promise<Section> {
     const { title, slug, description, images, videoUrl, question, countryScope, countries } =
       this.form.getRawValue();
-    const imagesPayload = await Promise.all(
-      images
-        .filter((row): row is GalleryImageValue & { image: ImageValue } => row.image !== undefined)
-        .map(async (row) => ({
-          ...(await resolveImagePayload(row.image)),
-          description: row.description,
-        })),
-    );
+    const imagesPayload = await toGalleryPayload(images, this.targetLanguage());
     const questionValue = question ? await this.resolveQuestionDraft(question) : undefined;
     const existing = this.section();
     const translation: SectionTranslation = { title, description, question: questionValue };

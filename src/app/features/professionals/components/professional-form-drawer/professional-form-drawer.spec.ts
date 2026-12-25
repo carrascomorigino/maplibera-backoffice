@@ -2,6 +2,7 @@ import { TestBed } from '@angular/core/testing';
 import { provideNoopAnimations } from '@angular/platform-browser/animations';
 import { MatSnackBar } from '@angular/material/snack-bar';
 import { ProfessionalFormDrawer } from './professional-form-drawer';
+import { Professional } from '../../models/professional.model';
 import { ProfessionalService } from '../../services/professional.service';
 import { TranslationSuggestionService } from '../../../../shared/services/translation-suggestion.service';
 import { LanguageService } from '../../../../core/i18n/language.service';
@@ -331,6 +332,177 @@ describe('ProfessionalFormDrawer', () => {
       fixture.detectChanges();
 
       expect(suggestionService.suggest).not.toHaveBeenCalled();
+    });
+  });
+
+  describe('texts of the specialty', () => {
+    const texts = { name: 'N', credentialsTitle: 'C', bio: 'B' };
+
+    /** Saved before these texts had languages, so the Spanish text is on the professional itself. */
+    function oldCoach(translations: Record<string, object> = { es: texts, en: texts }) {
+      const coach = makeProfessional({
+        slug: 'coach',
+        specialty: 'coach',
+        certifications: ['Educación Física'],
+        coachingAreas: ['Carrera'],
+        images: [{ url: 'https://example.com/a.png', description: 'Retrato' }],
+        translations,
+      } as Partial<Professional>);
+      service.seed([coach]);
+      return coach;
+    }
+
+    function open(
+      professional: Professional,
+      targetLanguage: 'es' | 'en',
+      inputs: Record<string, string> = {},
+    ) {
+      const fixture = TestBed.createComponent(ProfessionalFormDrawer);
+      fixture.componentRef.setInput('specialty', professional.specialty);
+      fixture.componentRef.setInput('professional', professional);
+      fixture.componentRef.setInput('targetLanguage', targetLanguage);
+      Object.entries(inputs).forEach(([key, value]) => fixture.componentRef.setInput(key, value));
+      fixture.detectChanges();
+      return fixture;
+    }
+
+    const hints = (fixture: ReturnType<typeof open>) =>
+      [...fixture.nativeElement.querySelectorAll('[data-testid="other-text-hint"]')].map(
+        (hint: HTMLElement) => hint.textContent,
+      );
+
+    it('shows an old text in the Spanish form, and only as a hint in the English one', () => {
+      const coach = oldCoach();
+      const spanish = open(coach, 'es');
+      expect(spanish.componentInstance.form.controls.specialtyFields.value).toEqual({
+        certifications: ['Educación Física'],
+        coachingAreas: ['Carrera'],
+      });
+      expect(hints(spanish)).toEqual([]);
+
+      const english = open(coach, 'en');
+      expect(english.componentInstance.form.controls.specialtyFields.value).toEqual({
+        certifications: [],
+        coachingAreas: [],
+      });
+      expect(hints(english)).toHaveLength(2);
+      expect(hints(english)[1]).toContain('Carrera');
+    });
+
+    it('saves the English texts without a change to the Spanish ones', async () => {
+      const fixture = open(oldCoach(), 'en');
+      fixture.componentInstance.form.controls.specialtyFields.setValue({
+        certifications: [],
+        coachingAreas: ['Running'],
+      });
+      fixture.detectChanges();
+      buttons(fixture).save.click();
+      await settle();
+
+      expect(service.updateSharedFields).toHaveBeenCalledWith(
+        expect.any(String),
+        expect.objectContaining({
+          certifications: ['Educación Física'],
+          coachingAreas: ['Carrera'],
+          images: [
+            {
+              url: 'https://example.com/a.png',
+              description: 'Retrato',
+              descriptions: { es: 'Retrato' },
+            },
+          ],
+        }),
+      );
+      const { en } = service.professionals()[0].translations;
+      expect(en?.coachingAreas).toEqual(['Running']);
+      expect(en?.certifications).toBeUndefined();
+    });
+
+    it('renews the value for old app versions when the Spanish text changes', async () => {
+      const fixture = open(oldCoach(), 'es');
+      fixture.componentInstance.form.controls.specialtyFields.setValue({
+        certifications: ['Educación Física'],
+        coachingAreas: ['Carrera', 'Calistenia'],
+      });
+      fixture.detectChanges();
+      buttons(fixture).save.click();
+      await settle();
+
+      expect(service.professionals()[0]).toMatchObject({
+        coachingAreas: ['Carrera', 'Calistenia'],
+        translations: { es: { coachingAreas: ['Carrera', 'Calistenia'] } },
+      });
+    });
+
+    it('does not add texts to the translation when the user did not touch them', async () => {
+      const fixture = open(oldCoach(), 'es');
+      fixture.componentInstance.form.controls.videoUrl.setValue('https://example.com/v');
+      fixture.detectChanges();
+      buttons(fixture).save.click();
+      await settle();
+
+      expect(service.professionals()[0]).toMatchObject({ coachingAreas: ['Carrera'] });
+      expect(service.professionals()[0].translations.es?.coachingAreas).toBeUndefined();
+    });
+
+    it('never erases a text with an empty one from an accepted suggestion', async () => {
+      const coach = oldCoach({ es: texts, en: { ...texts, bio: 'New', coachingAreas: [] } });
+      suggestionService.suggest.mockResolvedValue({ ...texts, bio: 'Nueva', coachingAreas: [] });
+      const fixture = open(coach, 'es', { staleSourceLanguage: 'en' });
+      await settle();
+      fixture.detectChanges();
+      fixture.nativeElement.querySelector('[data-testid="preview-button"]').click();
+      fixture.detectChanges();
+      fixture.nativeElement.querySelector('[data-testid="accept-suggestion-button"]').click();
+
+      expect(fixture.componentInstance.form.controls.bio.value).toBe('Nueva');
+      expect(fixture.componentInstance.form.controls.specialtyFields.value).toMatchObject({
+        coachingAreas: ['Carrera'],
+      });
+    });
+
+    it('lets an editor save an English doctor without the English specialty', () => {
+      const doctor = makeProfessional({
+        specialty: 'doctor',
+        medicalLicenseNumber: 'M1',
+        medicalSpecialty: 'Pediatría',
+        translations: { es: texts, en: texts },
+      } as Partial<Professional>);
+      service.seed([doctor]);
+
+      const english = open(doctor, 'en');
+      english.detectChanges();
+      expect(buttons(english).save.disabled).toBe(false);
+
+      const spanish = open(doctor, 'es');
+      spanish.componentInstance.form.controls.specialtyFields.setValue({
+        medicalLicenseNumber: 'M1',
+        medicalSpecialty: '',
+      });
+      spanish.detectChanges();
+      expect(buttons(spanish).save.disabled).toBe(true);
+    });
+
+    it('asks for a translation of the texts too, and puts the result in the form', async () => {
+      suggestionService.suggest.mockResolvedValue({
+        ...texts,
+        certifications: ['Physical Education'],
+        coachingAreas: ['Running'],
+      });
+      const fixture = open(oldCoach({ es: texts }), 'en', { sourceLanguage: 'es' });
+      await settle();
+
+      expect(suggestionService.suggest).toHaveBeenCalledWith(
+        {
+          language: 'es',
+          fields: { ...texts, certifications: ['Educación Física'], coachingAreas: ['Carrera'] },
+        },
+        'en',
+      );
+      expect(fixture.componentInstance.form.controls.specialtyFields.value).toEqual({
+        certifications: ['Physical Education'],
+        coachingAreas: ['Running'],
+      });
     });
   });
 

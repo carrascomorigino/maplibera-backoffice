@@ -71,6 +71,7 @@ export const es: Translations = {
   imageGalleryInput: {
     removeRowAria: 'Quitar imagen',
     imageCountLabel: (current, max) => `${current}/${max} imágenes`,
+    otherCaptionHint: (caption) => `Sin descripción en este idioma. La app muestra: «${caption}»`,
   },
   busyOverlay: {
     label: 'Guardando cambios',
@@ -603,6 +604,7 @@ export const es: Translations = {
         'Falló la traducción automática. Se muestra el texto original para que lo traduzcas manualmente.',
       suggestionFailedDismiss: 'Descartar',
       previewButton: 'Previsualizar',
+      otherTextHint: (text) => `Sin texto en este idioma. La app muestra: «${text}»`,
       acceptTranslationButton: 'Aceptar traducción',
       previewLoadingText: 'Generando sugerencia…',
       actionFailedNotice: 'Algo salió mal. Intentá de nuevo.',

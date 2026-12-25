@@ -76,6 +76,26 @@ describe('ImageGalleryInput', () => {
     expect(descriptionInput(rendered[1]).value).toBe('');
   });
 
+  it('keeps the stored captions of a row, and shows one while this language has none', () => {
+    const saved = { url: 'https://example.com/a.jpg', description: 'Un cerdo' };
+    const fixture = createFixture([{ image: { kind: 'url', url: saved.url }, saved }]);
+    const hint = () =>
+      fixture.nativeElement.querySelector('[data-testid="gallery-other-caption"]') as HTMLElement;
+    const textarea = descriptionInput(rows(fixture)[0]);
+
+    expect(hint().textContent).toContain('Un cerdo');
+    expect(textarea.getAttribute('aria-describedby')).toContain(hint().id);
+
+    textarea.value = 'A pig';
+    textarea.dispatchEvent(new Event('input'));
+    fixture.detectChanges();
+
+    expect(hint()).toBeNull();
+    expect(fixture.componentInstance.control.value).toEqual([
+      { image: { kind: 'url', url: saved.url }, description: 'A pig', saved },
+    ]);
+  });
+
   it('adds a new empty row when the add button is clicked', () => {
     const fixture = createFixture([{ image: { kind: 'url', url: 'https://example.com/a.jpg' } }]);
 

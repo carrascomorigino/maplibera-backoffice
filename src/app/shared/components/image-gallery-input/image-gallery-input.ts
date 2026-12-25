@@ -28,13 +28,16 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatInputModule } from '@angular/material/input';
 import { ImageInput } from '../image-input/image-input';
 import { ImageValue } from '../../models/image-value.model';
+import { GalleryImage } from '../../models/gallery-image.model';
 import { GalleryImageValue } from '../../models/gallery-image-value.model';
+import { fallbackCaption, savedImageOf } from '../../utils/gallery-captions';
 import { MAX_GALLERY_IMAGES } from '../../utils/gallery-limits';
 import { LanguageService } from '../../../core/i18n/language.service';
 
 type GalleryRowGroup = FormGroup<{
   image: FormControl<ImageValue | undefined>;
   description: FormControl<string>;
+  saved: FormControl<GalleryImage | undefined>;
 }>;
 
 @Component({
@@ -76,10 +79,10 @@ export class ImageGalleryInput implements ControlValueAccessor, Validator, After
   constructor() {
     this.rows.valueChanges.subscribe((values) => {
       const galleryValues = values
-        .filter((row): row is { image: ImageValue; description: string } => row.image !== undefined)
-        .map((row) => {
-          const description = row.description.trim();
-          return description ? { image: row.image, description } : { image: row.image };
+        .filter((row) => row.image !== undefined)
+        .map(({ image, description, saved }): GalleryImageValue => {
+          const caption = description?.trim();
+          return { image, ...(caption && { description: caption }), ...(saved && { saved }) };
         });
       this.onChange(galleryValues);
     });
@@ -136,6 +139,13 @@ export class ImageGalleryInput implements ControlValueAccessor, Validator, After
     return `${this.imageRowLabel()} (${index + 1}/${this.maxImages()})`;
   }
 
+  /** The caption in another language, while this language has none. */
+  otherCaption(row: GalleryRowGroup): string | undefined {
+    const value = row.getRawValue();
+    const saved = savedImageOf(value);
+    return saved && !value.description.trim() ? fallbackCaption(saved) : undefined;
+  }
+
   addRow(): void {
     if (this.rows.length >= this.maxImages()) {
       return;
@@ -165,6 +175,10 @@ export class ImageGalleryInput implements ControlValueAccessor, Validator, After
         { nonNullable: true },
       ),
       description: new FormControl(item?.description ?? '', { nonNullable: true }),
+      saved: new FormControl<GalleryImage | undefined>(
+        { value: item?.saved, disabled: false },
+        { nonNullable: true },
+      ),
     });
   }
 }
