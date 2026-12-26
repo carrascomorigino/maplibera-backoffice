@@ -72,7 +72,7 @@ describe('NewsCard', () => {
 
     expect(
       fixture.nativeElement.querySelector('[data-testid="status-badge"]')?.textContent?.trim(),
-    ).toBe('draft');
+    ).toBe('Draft');
   });
 
   it('shows the category badge for news', () => {
@@ -283,5 +283,15 @@ describe('NewsCard', () => {
       expect(fixture.nativeElement.hasAttribute('inert')).toBe(true);
       expect(fixture.nativeElement.getAttribute('aria-busy')).toBe('true');
     });
+  });
+
+  it('shows the status in the interface language', () => {
+    language.setLanguage('es');
+
+    const fixture = createFixture({ ...newsItem(), status: 'published' });
+
+    expect(
+      fixture.nativeElement.querySelector('[data-testid="status-badge"]')?.textContent?.trim(),
+    ).toBe('Publicado');
   });
 });

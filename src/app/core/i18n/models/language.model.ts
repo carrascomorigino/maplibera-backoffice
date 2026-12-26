@@ -100,13 +100,13 @@ export interface Translations {
     actionFailedNotice: string;
     actionFailedDismiss: string;
   };
+  statusLabels: Record<'draft' | 'published' | 'paused', string>;
   trash: {
     openButton: string;
     title: string;
     help: string;
     loadingLabel: string;
     emptyState: string;
-    statusLabels: Record<'draft' | 'published' | 'paused', string>;
     removedOn: (date: string) => string;
     restoreButton: string;
     restoreAria: (itemTitle: string) => string;
