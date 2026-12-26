@@ -10,6 +10,7 @@ import {
 import { MatButtonModule } from '@angular/material/button';
 import { MatCheckboxModule } from '@angular/material/checkbox';
 import { MatDialog } from '@angular/material/dialog';
+import { MatIconModule } from '@angular/material/icon';
 import { MatSnackBar } from '@angular/material/snack-bar';
 import { NewsItem, NewsStatus } from '../../models/news-item.model';
 import {
@@ -40,7 +41,7 @@ export interface NewsTranslateRequestedEvent {
 
 @Component({
   selector: 'app-news-card',
-  imports: [BusyOverlay, MatButtonModule, MatCheckboxModule, LanguageTags],
+  imports: [BusyOverlay, MatButtonModule, MatCheckboxModule, MatIconModule, LanguageTags],
   templateUrl: './news-card.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {

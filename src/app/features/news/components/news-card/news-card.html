@@ -41,6 +41,13 @@
     class="aspect-[4/3] w-full rounded-xl object-cover"
     [class.grayscale]="pastEvent()"
   />
+} @else {
+  <div
+    data-testid="image-placeholder"
+    class="flex aspect-[4/3] w-full items-center justify-center rounded-xl bg-surface-sunken text-ink-300"
+  >
+    <mat-icon>{{ item().category === 'event' ? 'event' : 'newspaper' }}</mat-icon>
+  </div>
 }
 
 <p

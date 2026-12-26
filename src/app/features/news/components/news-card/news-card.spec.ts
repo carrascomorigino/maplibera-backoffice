@@ -294,4 +294,12 @@ describe('NewsCard', () => {
       fixture.nativeElement.querySelector('[data-testid="status-badge"]')?.textContent?.trim(),
     ).toBe('Publicado');
   });
+
+  it('shows an icon in place of a picture when there is none', () => {
+    const fixture = createFixture({ ...newsItem(), images: [] });
+    const placeholder = fixture.nativeElement.querySelector('[data-testid="image-placeholder"]');
+
+    expect(placeholder?.textContent?.trim()).toBe('newspaper');
+    expect(fixture.nativeElement.querySelector('img')).toBeNull();
+  });
 });

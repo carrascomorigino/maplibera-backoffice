@@ -355,7 +355,7 @@ describe('NewsFormDrawer', () => {
   });
 
   describe('image gallery', () => {
-    it('requires at least one image and blocks submission until one is added', () => {
+    it('lets an item be saved with no picture', () => {
       const fixture = createFixture();
       const component = fixture.componentInstance;
 
@@ -364,18 +364,7 @@ describe('NewsFormDrawer', () => {
       component.form.controls.description.setValue('A description');
       fixture.detectChanges();
 
-      expect(component.form.controls.images.hasError('galleryRequired')).toBe(true);
-      expect(buttons(fixture).save.disabled).toBe(true);
-      expect(fixture.nativeElement.querySelector('mat-error')?.textContent?.trim()).toBe(
-        language.t().news.newsForm.imagesRequiredError,
-      );
-
-      component.form.controls.images.setValue([
-        { image: { kind: 'url', url: 'https://example.com/banner.jpg' } },
-      ]);
-      fixture.detectChanges();
-
-      expect(component.form.controls.images.hasError('galleryRequired')).toBe(false);
+      expect(component.form.controls.images.valid).toBe(true);
       expect(buttons(fixture).save.disabled).toBe(false);
     });
 
