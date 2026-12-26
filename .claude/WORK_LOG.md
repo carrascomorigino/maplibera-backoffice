@@ -22,8 +22,10 @@ Organizations and news may now be saved with no picture, here and in the backend
 `Documents/Development/maplibera-backups/2026-12-26/` (they hold a private name). The backup is the
 list to put a picture back. On 2026-12-26 it removed 116 links from 115
 documents, 105 of them published; a second run found none. The put-back path had a test run only.
-**Open:** deploy the backend and backoffice. Until then, 29 organizations and news items with no
-picture cannot be saved.
+**Deploy.** Backend revision `maplibera-backend-00018-ldp` (2026-12-26) has this change. A read
+with no App Check token and a write with no login answer 401, and the log had no errors. A
+signed-in read was not checked. To go back: `update-traffic` to `maplibera-backend-00017-xm2`.
+The backoffice has no deploy: it runs on the local PC until the owner says otherwise.
 A new import of `docs/seed/` brings the old links back.
 
 **Not checked.** 18 section pictures in Storage are in no permission list.
