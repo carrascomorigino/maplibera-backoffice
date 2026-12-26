@@ -12,6 +12,22 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-26 — Pictures with no permission: items may have no picture
+
+Owners gave no permission, so their picture links come out of the live data. There are no
+placeholder files: the phone app draws an icon and text (queued in the app repo's `CLAUDE.md`).
+Organizations and news may now be saved with no picture, here and in the backend.
+
+**Write.** The script `apply.js` and the live backup are outside the repo, in
+`Documents/Development/maplibera-backups/2026-12-26/` (they hold a private name). The backup is the
+list to put a picture back. On 2026-12-26 it removed 116 links from 115
+documents, 105 of them published; a second run found none. The put-back path had a test run only.
+**Open:** deploy the backend and backoffice. Until then, 29 organizations and news items with no
+picture cannot be saved.
+A new import of `docs/seed/` brings the old links back.
+
+**Not checked.** 18 section pictures in Storage are in no permission list.
+
 ## 2026-12-25 — Messages at the top, and status names in the interface language
 
 The two older problems from the three-app test. All snackbars now show at the top (`app.config.ts`): at the bottom they

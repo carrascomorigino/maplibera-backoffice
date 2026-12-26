@@ -336,7 +336,6 @@ export interface Translations {
       imageRowLabel: string;
       addImageButton: string;
       imageDescriptionLabel: string;
-      imagesRequiredError: string;
       videoUrlLabel: string;
       publishedAtLabel: string;
       eventDateLabel: string;
@@ -413,7 +412,6 @@ export interface Translations {
       imageRowLabel: string;
       addImageButton: string;
       imageDescriptionLabel: string;
-      imagesRequiredError: string;
       videoUrlLabel: string;
       scopeLabel: string;
       scopeGlobalOption: string;

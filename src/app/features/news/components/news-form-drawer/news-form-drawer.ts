@@ -31,7 +31,6 @@ import { StringListEditor } from '../../../../shared/components/string-list-edit
 import { ImageGalleryInput } from '../../../../shared/components/image-gallery-input/image-gallery-input';
 import { GalleryImageValue } from '../../../../shared/models/gallery-image-value.model';
 import { toGalleryPayload, toGalleryValues } from '../../../../shared/utils/gallery-captions';
-import { atLeastOneGalleryImage } from '../../../../shared/utils/gallery-validators';
 import { slugify } from '../../../../shared/utils/slugify';
 import { SLUG_PATTERN, URL_PATTERN } from '../../../../shared/utils/patterns';
 import { GALLERY_IMAGE_DESCRIPTION_MAX_LENGTH } from '../../../../shared/utils/gallery-limits';
@@ -147,7 +146,6 @@ export class NewsFormDrawer {
     }),
     images: new FormControl<GalleryImageValue[]>([], {
       nonNullable: true,
-      validators: atLeastOneGalleryImage,
     }),
     videoUrl: new FormControl('', {
       nonNullable: true,

@@ -38,7 +38,6 @@ import { slugify } from '../../../../shared/utils/slugify';
 import { URL_PATTERN, SLUG_PATTERN } from '../../../../shared/utils/patterns';
 import { toGalleryPayload, toGalleryValues } from '../../../../shared/utils/gallery-captions';
 import { GalleryImageValue } from '../../../../shared/models/gallery-image-value.model';
-import { atLeastOneGalleryImage } from '../../../../shared/utils/gallery-validators';
 import { GALLERY_IMAGE_DESCRIPTION_MAX_LENGTH } from '../../../../shared/utils/gallery-limits';
 import { DESCRIPTION_MAX_LENGTH, NAME_MAX_LENGTH } from '../../utils/field-limits';
 import { BusyOverlay } from '../../../../shared/components/busy-overlay/busy-overlay';
@@ -131,7 +130,6 @@ export class OrganizationFormDrawer {
     description: new FormControl('', { nonNullable: true, validators: Validators.required }),
     images: new FormControl<GalleryImageValue[]>([], {
       nonNullable: true,
-      validators: atLeastOneGalleryImage,
     }),
     videoUrl: new FormControl('', {
       nonNullable: true,

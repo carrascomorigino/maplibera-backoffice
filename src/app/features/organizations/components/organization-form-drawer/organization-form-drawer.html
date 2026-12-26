@@ -167,10 +167,6 @@
       [descriptionLabel]="language.t().organizations.organizationForm.imageDescriptionLabel"
       [descriptionMaxLength]="galleryDescriptionMaxLength"
     />
-    @if (form.controls.images.hasError('galleryRequired')) {
-      <mat-error>{{ language.t().organizations.organizationForm.imagesRequiredError }}</mat-error>
-    }
-
     <mat-form-field class="min-w-0">
       <mat-label>{{ language.t().organizations.organizationForm.videoUrlLabel }}</mat-label>
       <input matInput formControlName="videoUrl" />
