@@ -12,6 +12,13 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-25 — Messages at the top, and status names in the interface language
+
+The two older problems from the three-app test. All snackbars now show at the top (`app.config.ts`): at the bottom they
+covered Save and Cancel of the side panel on a narrow window. A global default, so no call site can forget it. Status
+chips on the six cards use `statusLabels`, moved from `trash` to the top level of the translations. Covered by specs;
+not looked at on screen.
+
 ## 2026-12-25 — The three apps tested together on one PC, before the deploy
 
 Back office, local backend (Firebase emulators) and the app on `Pixel_7`, with test data only. Passed: translated

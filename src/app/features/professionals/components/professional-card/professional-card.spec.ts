@@ -128,7 +128,7 @@ describe('ProfessionalCard', () => {
 
     expect(
       fixture.nativeElement.querySelector('[data-testid="status-badge"]')?.textContent?.trim(),
-    ).toBe('draft');
+    ).toBe('Draft');
   });
 
   it.each([
@@ -256,5 +256,15 @@ describe('ProfessionalCard', () => {
     await Promise.resolve();
 
     expect(service.removeTranslation).toHaveBeenCalledWith(professional.id, 'es');
+  });
+
+  it('shows the status in the interface language', () => {
+    language.setLanguage('es');
+
+    const fixture = createFixture({ ...professionalWith(), status: 'published' });
+
+    expect(
+      fixture.nativeElement.querySelector('[data-testid="status-badge"]')?.textContent?.trim(),
+    ).toBe('Publicado');
   });
 });

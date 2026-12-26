@@ -140,4 +140,14 @@ describe('OrganizationListItem', () => {
         .disabled,
     ).toBe(true);
   });
+
+  it('shows the status in the interface language', () => {
+    language.setLanguage('es');
+
+    const fixture = createFixture(makeOrganization({ slug: 'group', status: 'published' }));
+
+    expect(
+      fixture.nativeElement.querySelector('[data-testid="status-badge"]')?.textContent?.trim(),
+    ).toBe('Publicado');
+  });
 });

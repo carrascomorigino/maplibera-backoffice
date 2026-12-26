@@ -62,7 +62,7 @@
     class="rounded-full px-2 py-1 text-xs font-medium"
     [class]="statusBadgeClass(publicFigure().status)"
   >
-    {{ publicFigure().status }}
+    {{ language.t().statusLabels[publicFigure().status] }}
   </span>
 </div>
 

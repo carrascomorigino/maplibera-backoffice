@@ -180,4 +180,14 @@ describe('PublicFigureListItem', () => {
     ).map((el) => (el as HTMLElement).getAttribute('aria-label'));
     expect(links).toEqual(['YouTube', 'Twitch']);
   });
+
+  it('shows the status in the interface language', () => {
+    language.setLanguage('es');
+
+    const fixture = createFixture(makePublicFigure({ slug: 'group', status: 'published' }));
+
+    expect(
+      fixture.nativeElement.querySelector('[data-testid="status-badge"]')?.textContent?.trim(),
+    ).toBe('Publicado');
+  });
 });
