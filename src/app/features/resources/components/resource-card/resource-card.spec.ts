@@ -125,7 +125,7 @@ describe('ResourceCard', () => {
 
     expect(
       fixture.nativeElement.querySelector('[data-testid="status-badge"]')?.textContent?.trim(),
-    ).toBe('draft');
+    ).toBe('Draft');
   });
 
   it('toggles publish/pause via the service', async () => {
@@ -208,5 +208,15 @@ describe('ResourceCard', () => {
     ).click();
 
     expect(selectionToggled).toHaveBeenCalled();
+  });
+
+  it('shows the status in the interface language', () => {
+    language.setLanguage('es');
+
+    const fixture = createFixture({ ...nutritionResource(), status: 'published' });
+
+    expect(
+      fixture.nativeElement.querySelector('[data-testid="status-badge"]')?.textContent?.trim(),
+    ).toBe('Publicado');
   });
 });
