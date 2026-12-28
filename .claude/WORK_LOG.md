@@ -12,6 +12,13 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-28 — Pictures that need no credit in the live database
+
+- 12 live items now use a CC0 or public domain picture instead of one that needs credit.
+- Backup from before the write: `Documents/Development/maplibera-backups/2026-12-26/before-new-pictures.json`.
+- Then the credit pictures of 8 more items were removed (backup: `before-remove-pictures.json`, same folder).
+- `docs/seed/` still has the old links: a new import brings them back.
+
 ## 2026-12-26 — Five more drafts in the live database
 
 Two films or series, one person and two groups. They are
@@ -32,8 +39,8 @@ Organizations and news may now be saved with no picture, here and in the backend
 list to put a picture back. On 2026-12-26 it removed 116 links from 115
 documents, 105 of them published; a second run found none. The put-back path had a test run only.
 **Deploy.** Backend revision `maplibera-backend-00018-ldp` (2026-12-26) has this change. A read
-with no App Check token and a write with no login answer 401, and the log had no errors. A
-signed-in read was not checked. To go back: `update-traffic` to `maplibera-backend-00017-xm2`.
+with no App Check token and a write with no login answer 401, and the log had no errors. Signed-in reads from the phone app answered
+200 and 304 (server log, checked 2026-12-28). To go back: `update-traffic` to `maplibera-backend-00017-xm2`.
 The backoffice has no deploy: it runs on the local PC until the owner says otherwise.
 A new import of `docs/seed/` brings the old links back.
 
