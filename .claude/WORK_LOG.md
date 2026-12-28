@@ -12,6 +12,15 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-26 — Five more drafts in the live database
+
+Two films or series, one person and two groups. They are
+drafts `seed-<slug>`; compares of backups showed 5 new documents and no other change. The two groups waited
+only for a picture, which is now optional. They came from `held-drafts-2026-12-24.json` in the backups folder:
+do not import them again.
+A lack of Spanish is not a reason to leave an item out. Earthlings links the official YouTube video; Spanish
+exists only as automatic translation.
+
 ## 2026-12-26 — Pictures with no permission: items may have no picture
 
 Owners gave no permission, so their picture links come out of the live data. There are no
