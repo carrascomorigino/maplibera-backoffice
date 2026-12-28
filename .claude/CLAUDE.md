@@ -30,6 +30,10 @@ long-term, the resume file can't do that on its own.
 - Naming convention: all identifiers, files, folders, and route paths are in English regardless of the product's language (e.g. `guide`/`section`, never `guia`/`seccion`); user-facing UI copy may be localized separately.
 - New features are built test-first (spec alongside implementation, written before the implementation) per the convention established in the guide-sections design doc above.
 
+## Content pictures
+
+- Use only pictures that need no credit: CC0, public domain, or our own. If there is none, the item gets no picture.
+
 ## Code Conventions
 
 You are an expert in TypeScript, Angular, and scalable web application development. You write functional, maintainable, performant, and accessible code following Angular and TypeScript best practices.
