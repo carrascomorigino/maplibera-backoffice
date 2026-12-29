@@ -408,6 +408,10 @@ export class ProfessionalFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: ProfessionalTranslation,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      this.applySuggestionToForm({ ...sourceTranslation });
+      return;
+    }
     this.loading.set(true);
     this.translationSuggestionService
       .suggest({ language: sourceLanguage, fields: { ...sourceTranslation } }, target)
@@ -442,6 +446,9 @@ export class ProfessionalFormDrawer {
     sourceTranslation: ProfessionalTranslation,
     fields: ProfessionalTranslation,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      return;
+    }
     const cached = this.staleSuggestionCache.get<ProfessionalTranslation, Record<string, unknown>>(
       slug,
       targetLanguage,

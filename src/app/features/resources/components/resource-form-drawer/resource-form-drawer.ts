@@ -326,6 +326,10 @@ export class ResourceFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: Record<string, unknown>,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      this.applySuggestionToForm(category, sourceTranslation);
+      return;
+    }
     this.loading.set(true);
     this.translationSuggestionService
       .suggest(
@@ -363,6 +367,9 @@ export class ResourceFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: Record<string, unknown>,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      return;
+    }
     const cached = this.staleSuggestionCache.get<Record<string, unknown>, Record<string, unknown>>(
       slug,
       targetLanguage,

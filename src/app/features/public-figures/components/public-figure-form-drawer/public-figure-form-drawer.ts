@@ -294,6 +294,10 @@ export class PublicFigureFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: PublicFigureTranslation,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      this.applySuggestionToForm(sourceTranslation);
+      return;
+    }
     this.loading.set(true);
     this.translationSuggestionService
       .suggest({ language: sourceLanguage, fields: { ...sourceTranslation } }, target)
@@ -327,6 +331,9 @@ export class PublicFigureFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: PublicFigureTranslation,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      return;
+    }
     const cached = this.staleSuggestionCache.get<PublicFigureTranslation, PublicFigureTranslation>(
       slug,
       targetLanguage,

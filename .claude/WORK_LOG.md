@@ -12,6 +12,13 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-29 — Automatic translation is off
+
+- Two switches, both off: `autoTranslate` in `src/environments/` (forms) and `AUTO_TRANSLATE` in `.env` (server).
+- Why: on a free Gemini key Google can read the texts, and profiles hold personal data. The code stays:
+  turn both on only with a paid key. The privacy policy draft (mapagino repo) names Gemini: keep them in step.
+- While off, a new language starts with the source text, to translate by hand.
+
 ## 2026-12-28 — Marks on form fields
 
 - Required fields show `*`. Forms show no `(opcional)` text (owner decision, after a try with it).

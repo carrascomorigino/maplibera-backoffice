@@ -3,6 +3,10 @@ import { GoogleGenAI } from '@google/genai';
 import { translateFields } from './translate-fields';
 
 export function registerTranslateRoute(app: Express): void {
+  // Off unless asked for: on a free Gemini key Google can read the texts (see `.env.example`).
+  if (process.env['AUTO_TRANSLATE'] !== 'true') {
+    return;
+  }
   const geminiClient = new GoogleGenAI({ apiKey: process.env['GEMINI_API_KEY'] });
 
   app.post('/api/translate', async (req, res) => {

@@ -4,6 +4,8 @@
  * a test here cannot change live data.
  */
 export const environment = {
+  /** Off: on a free Gemini key Google can read the texts, and profiles hold personal data. */
+  autoTranslate: false,
   production: false,
   apiBaseUrl: '/backend',
   firebase: {

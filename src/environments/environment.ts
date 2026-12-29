@@ -12,6 +12,8 @@
  * `role: 'admin'` claim, not by hiding these values.
  */
 export const environment = {
+  /** Off: on a free Gemini key Google can read the texts, and profiles hold personal data. */
+  autoTranslate: false,
   production: false,
   apiBaseUrl: 'https://maplibera-backend-853674363885.us-central1.run.app',
   firebase: {

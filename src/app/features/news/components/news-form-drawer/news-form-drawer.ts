@@ -319,6 +319,10 @@ export class NewsFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: NewsTranslation,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      this.applySuggestionToForm(sourceTranslation);
+      return;
+    }
     this.loading.set(true);
     this.translationSuggestionService
       .suggest({ language: sourceLanguage, fields: { ...sourceTranslation } }, target)
@@ -349,6 +353,9 @@ export class NewsFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: NewsTranslation,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      return;
+    }
     const cached = this.staleSuggestionCache.get<NewsTranslation, NewsTranslation>(
       slug,
       targetLanguage,

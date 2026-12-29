@@ -48,6 +48,8 @@ cp .env.example .env
 | `PORT` | No | Port for the production SSR server. Defaults to `4000`. |
 
 > [!NOTE]
+> **Automatic translation is off** (`autoTranslate` in `src/environments/` and `AUTO_TRANSLATE` in `.env`), because on a free Gemini key Google can read the texts. Turn both on only with a paid key. While it is off, a new language starts with the untranslated source text.
+>
 > Without these variables the app still runs — the AI-suggestion feature simply degrades to showing the untranslated source text instead of a generated draft.
 
 #### Backend URL and Firebase
