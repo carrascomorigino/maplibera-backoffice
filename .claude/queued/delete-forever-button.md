@@ -12,6 +12,14 @@ Not started. The owner starts it in its own session. When it is done, delete thi
   It works only on items in the trash, and only for an admin.
 - Tested with invented data on the PC (`node docs/seed/test-people.cjs`).
 
+**Also: a reminder for old data** (owner request of 2026-12-29)
+- The privacy policy says that drafts, paused entries, deleted entries and copies are kept 6 months at
+  most.
+- When the back office loads, show a banner if such items are 5 months old or more. It lets the owner open
+  them and delete them forever. Nothing is deleted without a confirm step.
+- First check that each draft, paused entry and trash item has a date to count from.
+- The banner does not cover database backups or PC copies. The owner still deletes those by hand.
+
 **Decisions**
 - `WORK_LOG.md` says there is no "delete forever" on purpose. The owner changed this on 2026-12-29: a person
   can ask for a real deletion of their data. All six types get it, because the others can also hold

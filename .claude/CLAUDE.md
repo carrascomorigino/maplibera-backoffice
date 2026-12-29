@@ -32,7 +32,7 @@ long-term, the resume file can't do that on its own.
 
 ## Queued
 
-- QUEUED: "Delete forever" button in the trash (back office and backend). See [the task](queued/delete-forever-button.md).
+- QUEUED: "Delete forever" button in the trash, and a 6-month reminder banner (back office and backend). See [the task](queued/delete-forever-button.md).
 
 ## Content pictures
 
