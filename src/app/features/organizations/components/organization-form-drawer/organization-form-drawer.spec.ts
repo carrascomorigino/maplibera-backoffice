@@ -433,4 +433,29 @@ describe('OrganizationFormDrawer', () => {
     expect(service.organizations()).toHaveLength(0);
     expect(cancelled).toBe(true);
   });
+
+  describe('required marks', () => {
+    function chooseScope(scope: 'country' | 'city') {
+      const fixture = createFixture();
+      const el = fixture.nativeElement as HTMLElement;
+      el.querySelector(`[data-testid="scope-${scope}"]`)!.dispatchEvent(new Event('change'));
+      fixture.detectChanges();
+      return el;
+    }
+
+    it('shows one asterisk on the country', () => {
+      const el = chooseScope('country');
+
+      const label = el.querySelector('label[for="country-select"]')!;
+      expect(label.textContent!.split('*')).toHaveLength(2);
+    });
+
+    it('shows one asterisk on the city', () => {
+      const el = chooseScope('city');
+
+      const field = el.querySelector('[data-testid="city-input"]')!.closest('mat-form-field')!;
+      expect(field.querySelector('mat-label')!.textContent!.split('*')).toHaveLength(2);
+      expect(field.querySelector('.mat-mdc-form-field-required-marker')).toBeNull();
+    });
+  });
 });

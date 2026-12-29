@@ -574,4 +574,33 @@ describe('NewsFormDrawer', () => {
       expect(form.hasAttribute('inert')).toBe(false);
     });
   });
+
+  describe('required marks', () => {
+    function render() {
+      const fixture = createFixture();
+      return { fixture, el: fixture.nativeElement as HTMLElement };
+    }
+
+    it('shows no asterisk on the publish date, which has a default value', () => {
+      const { el } = render();
+
+      const field = el
+        .querySelector('input[formcontrolname="publishedAt"]')!
+        .closest('mat-form-field')!;
+      expect(field.querySelector('.mat-mdc-form-field-required-marker')).toBeNull();
+    });
+
+    it('shows one asterisk on the event date', () => {
+      const { fixture, el } = render();
+
+      el.querySelector('[data-testid="category-event"]')!.dispatchEvent(new Event('change'));
+      fixture.detectChanges();
+
+      const field = el
+        .querySelector('input[formcontrolname="eventDate"]')!
+        .closest('mat-form-field')!;
+      expect(field.querySelector('mat-label')!.textContent!.split('*')).toHaveLength(2);
+      expect(field.querySelector('.mat-mdc-form-field-required-marker')).toBeNull();
+    });
+  });
 });
