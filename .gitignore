@@ -67,3 +67,9 @@ Thumbs.db
 # Permitir subir configuraciones y skills
 !.claude/skills/
 !.claude/agents/
+
+# Real content and data: never in git. Keep it local or in the cloud database.
+/docs/seed/
+/docs/image-permissions-*.md
+/docs/new-pictures-*.html
+/docs/vegan-candidates-*.md
