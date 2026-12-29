@@ -70,6 +70,12 @@ backend verifying the ID token, not by hiding these values.
 In the Firebase console, enable the **Google** provider (the only sign-in method), and add every
 deployment domain under *Authentication → Settings → Authorized domains*.
 
+#### Deploy
+
+`firebase deploy --only hosting` builds the app and puts it at https://maplibera-backoffice.web.app as
+static files. The Express server is not deployed: every route renders in the browser. The backend must
+list that address in `CORS_ALLOWED_ORIGINS`.
+
 #### How the frontend talks to the backend
 
 `core/http/auth.interceptor.ts` sends `Authorization: Bearer <Firebase ID token>` on every call to
