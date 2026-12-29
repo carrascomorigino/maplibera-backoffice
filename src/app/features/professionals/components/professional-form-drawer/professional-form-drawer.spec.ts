@@ -294,6 +294,22 @@ describe('ProfessionalFormDrawer', () => {
   });
 
   describe('AI-suggested translation', () => {
+    it('turned off: starts with the source text and sends nothing', () => {
+      Object.assign(suggestionService, { disabled: true });
+      const existing = existingProfessional();
+      const fixture = TestBed.createComponent(ProfessionalFormDrawer);
+      fixture.componentRef.setInput('specialty', 'nutritionist');
+      fixture.componentRef.setInput('professional', existing);
+      fixture.componentRef.setInput('targetLanguage', 'es');
+      fixture.componentRef.setInput('sourceLanguage', 'en');
+      fixture.detectChanges();
+
+      expect(suggestionService.suggest).not.toHaveBeenCalled();
+      expect(fixture.componentInstance.loading()).toBe(false);
+      expect(fixture.componentInstance.form.controls.name.value).not.toBe('');
+      expect(snackBarOpen).not.toHaveBeenCalled();
+    });
+
     it('requests a suggestion when adding a new language and pre-fills on success', async () => {
       let resolveSuggest!: (value: Record<string, unknown>) => void;
       suggestionService.suggest.mockReturnValue(

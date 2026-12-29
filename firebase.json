@@ -1,0 +1,26 @@
+{
+  "hosting": {
+    "site": "maplibera-backoffice",
+    "public": "dist/maplibera-backoffice/browser",
+    "ignore": ["firebase.json", "**/.*", "**/*.map"],
+    "predeploy": ["npm run build"],
+    "rewrites": [{ "source": "!**/*.@(js|css|ico|png)", "destination": "/index.csr.html" }],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          { "key": "Cache-Control", "value": "no-cache" },
+          { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+          { "key": "X-Content-Type-Options", "value": "nosniff" },
+          { "key": "X-Frame-Options", "value": "DENY" },
+          { "key": "Content-Security-Policy", "value": "frame-ancestors 'none'" },
+          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        ]
+      },
+      {
+        "source": "**/*-@(????????).@(js|css)",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      }
+    ]
+  }
+}

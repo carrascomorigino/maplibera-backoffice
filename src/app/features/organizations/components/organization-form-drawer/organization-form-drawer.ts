@@ -315,6 +315,10 @@ export class OrganizationFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: OrganizationTranslation,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      this.applySuggestionToForm(sourceTranslation);
+      return;
+    }
     this.loading.set(true);
     this.translationSuggestionService
       .suggest({ language: sourceLanguage, fields: { ...sourceTranslation } }, target)
@@ -348,6 +352,9 @@ export class OrganizationFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: OrganizationTranslation,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      return;
+    }
     const cached = this.staleSuggestionCache.get<OrganizationTranslation, OrganizationTranslation>(
       slug,
       targetLanguage,

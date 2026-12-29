@@ -12,6 +12,23 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-29 — The back office is online
+
+- https://maplibera-backoffice.web.app (Firebase Hosting, static files). It changes live data: test with
+  `npm run start:local`. The owner logged in there with success.
+- Deploy: `firebase deploy --only hosting`. If it says "Failed to authenticate", unset
+  `GOOGLE_APPLICATION_CREDENTIALS`: on the owner's PC it points to a file that is not in this folder.
+- The live database has no professionals and no public figures (owner decision): a person goes in only with
+  written consent. Do not import the old people files of `docs/seed/`. Invented people for local tests:
+  `node docs/seed/test-people.cjs` (git-ignored, writes only to the emulator).
+
+## 2026-12-29 — Automatic translation is off
+
+- Two switches, both off: `autoTranslate` in `src/environments/` (forms) and `AUTO_TRANSLATE` in `.env` (server).
+- Why: on a free Gemini key Google can read the texts, and profiles hold personal data. The code stays:
+  turn both on only with a paid key. The privacy policy draft (mapagino repo) names Gemini: keep them in step.
+- While off, a new language starts with the source text, to translate by hand.
+
 ## 2026-12-28 — Marks on form fields
 
 - Required fields show `*`. Forms show no `(opcional)` text (owner decision, after a try with it).

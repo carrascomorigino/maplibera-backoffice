@@ -561,6 +561,21 @@ describe('SectionFormDrawer', () => {
       return section;
     }
 
+    it('turned off: starts with the source text and sends nothing', () => {
+      Object.assign(suggestionService, { disabled: true });
+      const existing = sectionWithEnglish();
+      const fixture = TestBed.createComponent(SectionFormDrawer);
+      fixture.componentRef.setInput('section', existing);
+      fixture.componentRef.setInput('targetLanguage', 'es');
+      fixture.componentRef.setInput('sourceLanguage', 'en');
+      fixture.detectChanges();
+
+      expect(suggestionService.suggest).not.toHaveBeenCalled();
+      expect(fixture.componentInstance.loading()).toBe(false);
+      expect(fixture.componentInstance.form.controls.title.value).not.toBe('');
+      expect(snackBarOpen).not.toHaveBeenCalled();
+    });
+
     it('requests a suggestion when adding a new language, shows loading, and pre-fills on success', async () => {
       let resolveSuggest!: (value: { title: string; description: string }) => void;
       suggestionService.suggest.mockReturnValue(

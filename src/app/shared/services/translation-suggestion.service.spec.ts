@@ -1,6 +1,8 @@
 import { TestBed } from '@angular/core/testing';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { provideHttpClient } from '@angular/common/http';
+import { environment } from '../../../environments/environment';
+import { AUTO_TRANSLATE_ENABLED } from './auto-translate-enabled.token';
 import { TranslationSuggestionService } from './translation-suggestion.service';
 
 describe('TranslationSuggestionService', () => {
@@ -9,7 +11,11 @@ describe('TranslationSuggestionService', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        { provide: AUTO_TRANSLATE_ENABLED, useValue: true },
+      ],
     });
     service = TestBed.inject(TranslationSuggestionService);
     httpMock = TestBed.inject(HttpTestingController);
@@ -35,6 +41,22 @@ describe('TranslationSuggestionService', () => {
     req.flush({ title: 'Título', description: 'Descripción' });
 
     await expect(promise).resolves.toEqual({ title: 'Título', description: 'Descripción' });
+  });
+
+  it('is off in this app, and sends nothing when off', async () => {
+    TestBed.resetTestingModule();
+    TestBed.configureTestingModule({
+      providers: [provideHttpClient(), provideHttpClientTesting()],
+    });
+    service = TestBed.inject(TranslationSuggestionService);
+    httpMock = TestBed.inject(HttpTestingController);
+
+    expect(environment.autoTranslate).toBe(false);
+    expect(service.disabled).toBe(true);
+    await expect(
+      service.suggest({ language: 'en', fields: { title: 'Title' } }, 'es'),
+    ).rejects.toThrow('turned off');
+    httpMock.expectNone('/api/translate');
   });
 
   it('rejects when the backend responds with an error', async () => {

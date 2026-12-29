@@ -48,6 +48,8 @@ cp .env.example .env
 | `PORT` | No | Port for the production SSR server. Defaults to `4000`. |
 
 > [!NOTE]
+> **Automatic translation is off** (`autoTranslate` in `src/environments/` and `AUTO_TRANSLATE` in `.env`), because on a free Gemini key Google can read the texts. Turn both on only with a paid key. While it is off, a new language starts with the untranslated source text.
+>
 > Without these variables the app still runs — the AI-suggestion feature simply degrades to showing the untranslated source text instead of a generated draft.
 
 #### Backend URL and Firebase
@@ -67,6 +69,12 @@ backend verifying the ID token, not by hiding these values.
 
 In the Firebase console, enable the **Google** provider (the only sign-in method), and add every
 deployment domain under *Authentication → Settings → Authorized domains*.
+
+#### Deploy
+
+`firebase deploy --only hosting` builds the app and puts it at https://maplibera-backoffice.web.app as
+static files. The Express server is not deployed: every route renders in the browser. The backend must
+list that address in `CORS_ALLOWED_ORIGINS`.
 
 #### How the frontend talks to the backend
 

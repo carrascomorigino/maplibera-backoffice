@@ -1,5 +1,7 @@
 /** Production environment. Swapped in for `environment.ts` by `angular.json`'s `fileReplacements`. */
 export const environment = {
+  /** Off: on a free Gemini key Google can read the texts, and profiles hold personal data. */
+  autoTranslate: false,
   production: true,
   apiBaseUrl: 'https://maplibera-backend-853674363885.us-central1.run.app',
   firebase: {

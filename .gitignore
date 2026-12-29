@@ -73,3 +73,6 @@ Thumbs.db
 /docs/image-permissions-*.md
 /docs/new-pictures-*.html
 /docs/vegan-candidates-*.md
+
+# Firebase Hosting cache
+/.firebase/

@@ -249,6 +249,9 @@ export class SectionFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: SectionTranslation,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      return;
+    }
     const cached = this.staleSuggestionCache.get<SectionTranslation, SectionTranslation>(
       slug,
       targetLanguage,
@@ -354,6 +357,17 @@ export class SectionFormDrawer {
     sourceLanguage: ContentLanguage,
     sourceTranslation: SectionTranslation,
   ): void {
+    if (this.translationSuggestionService.disabled) {
+      this.form.patchValue(
+        {
+          title: sourceTranslation.title,
+          description: sourceTranslation.description,
+          question: this.toQuestionDraft(sourceTranslation.question),
+        },
+        { emitEvent: false },
+      );
+      return;
+    }
     this.loading.set(true);
     this.translationSuggestionService
       .suggest(
