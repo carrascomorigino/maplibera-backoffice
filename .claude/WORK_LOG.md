@@ -23,8 +23,14 @@ creation, a paused item from the pause, a published item from its removal. The t
 time again for a draft or a paused item. An item with no date counts as old. A deletion that did not
 finish shows too.
 
-**Deploy.** Backend first. With an old backend the button answers 404. Not covered by the banner: database
-backups, PC copies, and photos that were replaced in an earlier edit.
+**Deploy.** Both live on 2026-12-29: backend revision `maplibera-backend-00019-j5k`, then the back office. To
+go back: first the back office (Firebase console, Hosting, roll back), then `update-traffic` to
+`maplibera-backend-00018-ldp`. With an old backend the button answers 404. No deletion ran on live data.
+
+**Not covered.** Database backups, PC copies, and photos that were replaced in an earlier edit. The bucket
+keeps a deleted photo for 7 more days (soft delete), not public.
+
+**Tests.** The full suite can time out on this PC. `VITEST_MAX_WORKERS=4` prevents that.
 
 ## 2026-12-29 — The back office is online
 
