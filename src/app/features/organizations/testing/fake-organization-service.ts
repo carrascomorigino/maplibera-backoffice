@@ -29,6 +29,7 @@ export function makeOrganization(overrides: Partial<Organization> = {}): Organiz
 /** Component-level test double for OrganizationService — see FakeSectionService for rationale. */
 export class FakeOrganizationService {
   readonly trash = new FakeTrash();
+  refresh = vi.fn(async (): Promise<void> => undefined);
 
   /** Ids the test marks as having a write in flight; drives `isPending`. */
   readonly pendingIds = signal<ReadonlySet<string>>(new Set());

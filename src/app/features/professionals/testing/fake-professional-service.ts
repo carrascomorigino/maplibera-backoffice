@@ -34,6 +34,7 @@ export function makeProfessional(overrides: Partial<Professional> = {}): Profess
 /** Component-level test double for ProfessionalService — see FakeSectionService for rationale. */
 export class FakeProfessionalService {
   readonly trash = new FakeTrash();
+  refresh = vi.fn(async (): Promise<void> => undefined);
 
   /** Ids the test marks as having a write in flight; drives `isPending`. */
   readonly pendingIds = signal<ReadonlySet<string>>(new Set());

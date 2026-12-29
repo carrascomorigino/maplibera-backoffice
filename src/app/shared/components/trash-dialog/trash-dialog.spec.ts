@@ -1,7 +1,8 @@
 import { HttpErrorResponse } from '@angular/common/http';
 import { TestBed } from '@angular/core/testing';
-import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog';
+import { MAT_DIALOG_DATA, MatDialog, MatDialogRef } from '@angular/material/dialog';
 import { MatSnackBar } from '@angular/material/snack-bar';
+import { of } from 'rxjs';
 import { LanguageService } from '../../../core/i18n/language.service';
 import { FakeTrash, makeTrashedItem } from '../../testing/fake-trash';
 import { TrashDialog } from './trash-dialog';
@@ -9,10 +10,15 @@ import { TrashDialog } from './trash-dialog';
 describe('TrashDialog', () => {
   let store: FakeTrash;
   let snackBarOpen: ReturnType<typeof vi.fn>;
+  /** What the user answers in the confirm step. */
+  let answer: boolean | undefined;
+  let openConfirm: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
     store = new FakeTrash();
     snackBarOpen = vi.fn();
+    answer = true;
+    openConfirm = vi.fn(() => ({ afterClosed: () => of(answer) }));
     TestBed.configureTestingModule({
       providers: [
         { provide: MAT_DIALOG_DATA, useValue: { store } },
@@ -20,7 +26,11 @@ describe('TrashDialog', () => {
         { provide: MatDialogRef, useValue: { close: vi.fn() } },
       ],
     });
+    // On the prototype: the dialog module that the component imports brings its own MatDialog.
+    vi.spyOn(MatDialog.prototype, 'open').mockImplementation(openConfirm as never);
   });
+
+  afterEach(() => vi.restoreAllMocks());
 
   async function createFixture() {
     const fixture = TestBed.createComponent(TrashDialog);
@@ -105,6 +115,7 @@ describe('TrashDialog', () => {
   it.each([
     [409, () => labels().slugTakenError('item-a')],
     [404, () => labels().notInTrashError],
+    [423, () => labels().deletionStartedError],
     [500, () => labels().restoreFailedError],
   ])('explains a restore that fails with %i', async (status, message) => {
     store.stored = [makeTrashedItem()];
@@ -129,6 +140,80 @@ describe('TrashDialog', () => {
 
     expect(store.restore).not.toHaveBeenCalled();
   });
+
+  const deleteButtons = (root: HTMLElement) =>
+    root.querySelectorAll<HTMLButtonElement>('[data-testid="trash-delete-forever"]');
+
+  it('deletes an item forever after a confirm step that says it cannot be undone', async () => {
+    store.stored = [makeTrashedItem({ id: 'a' }), makeTrashedItem({ id: 'b' })];
+    store.deleteForever.mockImplementationOnce(async () => {
+      store.items.update((items) => items.slice(1));
+      return { deletedPhotos: 1, keptPhotos: 2 };
+    });
+    const fixture = await createFixture();
+    const root = fixture.nativeElement as HTMLElement;
+
+    deleteButtons(root)[0].click();
+    await fixture.whenStable();
+
+    const message = openConfirm.mock.calls[0][1].data.message;
+    expect(message).toBe(labels().deleteForeverConfirmMessage('Item A'));
+    expect(message).toMatch(/cannot be undone|no se puede deshacer/);
+    expect(store.deleteForever).toHaveBeenCalledWith('a');
+    expect(query(root, 'trash-notice')?.textContent?.trim()).toBe(
+      labels().deletedForeverNotice('Item A', 2),
+    );
+    // On Restore, never on the next "Delete forever".
+    expect(document.activeElement).toBe(restoreButtons(root)[0]);
+  });
+
+  it.each([false, undefined])('deletes nothing when the confirm step gives %s', async (given) => {
+    answer = given;
+    store.stored = [makeTrashedItem()];
+    const fixture = await createFixture();
+
+    deleteButtons(fixture.nativeElement)[0].click();
+    await fixture.whenStable();
+
+    expect(store.deleteForever).not.toHaveBeenCalled();
+  });
+
+  it('explains a deletion that did not finish, and offers only to run it again', async () => {
+    store.stored = [makeTrashedItem()];
+    store.deleteForever.mockImplementationOnce(async () => {
+      store.items.set([makeTrashedItem({ deletionStartedAt: '2026-12-02T00:00:00.000Z' })]);
+      throw new HttpErrorResponse({ status: 502 });
+    });
+    const fixture = await createFixture();
+    const root = fixture.nativeElement as HTMLElement;
+
+    deleteButtons(root)[0].click();
+    await fixture.whenStable();
+
+    expect(query(root, 'trash-error')?.textContent?.trim()).toBe(labels().deleteForeverFailedError);
+    expect(query(root, 'trash-unfinished')).not.toBeNull();
+    expect(restoreButtons(root)).toHaveLength(0);
+    expect(deleteButtons(root)).toHaveLength(1);
+  });
+
+  it.each(['restore', 'deleteForever'] as const)(
+    'reports no error when %s succeeds after the dialog is closed',
+    async (action) => {
+      store.stored = [makeTrashedItem()];
+      let finish!: (value: never) => void;
+      store[action].mockReturnValueOnce(new Promise<never>((resolve) => (finish = resolve)));
+      const fixture = await createFixture();
+      const root = fixture.nativeElement as HTMLElement;
+
+      (action === 'restore' ? restoreButtons(root) : deleteButtons(root))[0].click();
+      await vi.waitFor(() => expect(store[action]).toHaveBeenCalled());
+      fixture.destroy();
+      finish({ deletedPhotos: 0, keptPhotos: 0 } as never);
+      await new Promise((resolve) => setTimeout(resolve));
+
+      expect(snackBarOpen).not.toHaveBeenCalled();
+    },
+  );
 
   it('shows the error in a snackbar when the dialog is already closed', async () => {
     store.stored = [makeTrashedItem()];

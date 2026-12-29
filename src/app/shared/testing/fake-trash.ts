@@ -1,5 +1,5 @@
 import { signal } from '@angular/core';
-import { TrashStore, TrashedItem } from '../utils/trash-bin';
+import { DeletedForever, TrashStore, TrashedItem } from '../utils/trash-bin';
 
 export function makeTrashedItem(overrides: Partial<TrashedItem> = {}): TrashedItem {
   return {
@@ -26,5 +26,10 @@ export class FakeTrash implements TrashStore {
 
   restore = vi.fn(async (id: string): Promise<void> => {
     this.items.update((items) => items.filter((item) => item.id !== id));
+  });
+
+  deleteForever = vi.fn(async (id: string): Promise<DeletedForever> => {
+    this.items.update((items) => items.filter((item) => item.id !== id));
+    return { deletedPhotos: 0, keptPhotos: 0 };
   });
 }

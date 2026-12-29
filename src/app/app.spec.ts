@@ -1,4 +1,4 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { ComponentFixture, DeferBlockBehavior, TestBed } from '@angular/core/testing';
 import { Router, provideRouter } from '@angular/router';
 import { App } from './app';
 import { AuthService } from './core/auth/auth.service';
@@ -18,6 +18,8 @@ describe('App', () => {
     client = new FakeFirebaseAuthClient();
     await TestBed.configureTestingModule({
       imports: [App],
+      // The old items banner reads all content; its own specs cover it.
+      deferBlockBehavior: DeferBlockBehavior.Manual,
       providers: [provideRouter([]), { provide: FIREBASE_AUTH_CLIENT, useValue: client }],
     }).compileComponents();
     TestBed.inject(AuthService);
@@ -99,9 +101,23 @@ describe('App', () => {
       expect(compiled.querySelector('a[href="/guide/sections"]')).toBeNull();
       expect(compiled.querySelector('[data-testid="sign-out"]')).toBeNull();
     });
+
+    it('does not check for old items', async () => {
+      client.emit(null);
+      const fixture = TestBed.createComponent(App);
+      await fixture.whenStable();
+
+      expect(await fixture.getDeferBlocks()).toHaveLength(0);
+    });
   });
 
   describe('signed in', () => {
+    it('has the banner for old items', async () => {
+      const fixture = await renderSignedIn();
+
+      expect(await fixture.getDeferBlocks()).toHaveLength(1);
+    });
+
     it('shows who is signed in', async () => {
       const fixture = await renderSignedIn();
 

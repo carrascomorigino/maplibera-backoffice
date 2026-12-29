@@ -28,6 +28,7 @@ export function makeSection(overrides: Partial<Section> = {}): Section {
  */
 export class FakeSectionService {
   readonly trash = new FakeTrash();
+  refresh = vi.fn(async (): Promise<void> => undefined);
 
   /** Ids the test marks as having a write in flight; drives `isPending`. */
   readonly pendingIds = signal<ReadonlySet<string>>(new Set());

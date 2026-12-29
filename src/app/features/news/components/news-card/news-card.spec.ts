@@ -15,6 +15,7 @@ describe('NewsCard', () => {
   let snackBarOpen: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakeNewsItemService();
     snackBarOpen = vi.fn();
     TestBed.configureTestingModule({

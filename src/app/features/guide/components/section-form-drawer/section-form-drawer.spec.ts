@@ -23,6 +23,7 @@ describe('SectionFormDrawer', () => {
   let snackBarOpen: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakeSectionService();
     suggestionService = { suggest: vi.fn() };
     snackBarOpen = vi.fn();

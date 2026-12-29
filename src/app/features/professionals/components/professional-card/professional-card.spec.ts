@@ -14,6 +14,7 @@ describe('ProfessionalCard', () => {
   let snackBarOpen: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakeProfessionalService();
     snackBarOpen = vi.fn();
     TestBed.configureTestingModule({

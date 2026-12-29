@@ -14,6 +14,8 @@ interface ResourceBase {
   order: number;
   createdAt: string;
   updatedAt: string;
+  /** Since when it is paused. Absent on items paused before the backend wrote this date. */
+  pausedAt?: string;
   staleLanguages?: Partial<Record<ContentLanguage, ContentLanguage>>;
 }
 

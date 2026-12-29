@@ -119,10 +119,42 @@ export const es: Translations = {
     notInTrashError: 'Este elemento ya no está en la papelera. Las listas ya están al día.',
     slugTakenError: (slug) =>
       `Otro elemento usa ahora el slug "${slug}". Hay que cambiar ese slug antes de restaurar este elemento.`,
+    deletionStartedError:
+      'La eliminación de este elemento ya empezó, así que no se puede restaurar.',
     restoreFailedError: 'No se pudo restaurar el elemento. Intentá de nuevo.',
+    deleteForeverButton: 'Eliminar para siempre',
+    deleteForeverAria: (itemTitle) => `Eliminar para siempre: ${itemTitle}`,
+    deleteForeverConfirmTitle: '¿Eliminar para siempre?',
+    deleteForeverConfirmMessage: (itemTitle) =>
+      `Se van a eliminar "${itemTitle}" y sus fotos subidas. Esto no se puede deshacer.`,
+    deleteForeverCancelButton: 'Cancelar',
+    deletedForeverNotice: (itemTitle, keptPhotos) =>
+      keptPhotos === 0
+        ? `"${itemTitle}" se eliminó para siempre.`
+        : `"${itemTitle}" se eliminó para siempre. Fotos que quedan porque otro elemento las usa: ${keptPhotos}.`,
+    deleteForeverFailedError:
+      'La eliminación no terminó. Puede que algunas fotos ya no estén. Intentá de nuevo.',
+    deletionUnfinishedLabel: 'Eliminación sin terminar. Hay que eliminarlo para siempre otra vez.',
     loadFailedError: 'No se pudo cargar la papelera.',
     retryButton: 'Reintentar',
     closeButton: 'Cerrar',
+  },
+  oldItems: {
+    regionLabel: 'Elementos antiguos',
+    bannerMessage: (count) =>
+      `${count === 1 ? '1 elemento que la app no muestra necesita' : `${count} elementos que la app no muestra necesitan`} una decisión. La política de privacidad permite guardarlos 6 meses como máximo.`,
+    checkFailedMessage: 'La búsqueda de elementos antiguos no terminó.',
+    retryButton: 'Reintentar',
+    reviewButton: 'Revisar',
+    title: 'Elementos antiguos',
+    help: 'Estos borradores, elementos en pausa y elementos de la papelera tienen 5 meses o más, o su eliminación no terminó. Hay que publicarlos o eliminarlos para siempre. Las copias de seguridad de la base de datos y las copias en una PC no están en esta lista.',
+    inTrashLabel: 'En la papelera',
+    hiddenSince: (date) => `Fuera de la app desde el ${date}`,
+    noDateLabel: 'No hay fecha guardada',
+    openLink: (typeLabel) => `Ir a ${typeLabel}`,
+    openTrashButton: (typeLabel) => `Abrir la papelera: ${typeLabel}`,
+    nothingDeletedError: 'No se eliminó nada. Intentá de nuevo.',
+    emptyState: 'No hay elementos antiguos.',
   },
   dashboard: {
     heading: 'Panel',

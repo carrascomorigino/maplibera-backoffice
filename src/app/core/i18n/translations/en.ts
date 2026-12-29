@@ -117,10 +117,41 @@ export const en: Translations = {
     notInTrashError: 'This item is no longer in the trash. The lists are up to date now.',
     slugTakenError: (slug) =>
       `Another item uses the slug "${slug}" now. Change that slug, then restore this item.`,
+    deletionStartedError: 'The deletion of this item has started, so it cannot be restored.',
     restoreFailedError: 'The item could not be restored. Please try again.',
+    deleteForeverButton: 'Delete forever',
+    deleteForeverAria: (itemTitle) => `Delete forever: ${itemTitle}`,
+    deleteForeverConfirmTitle: 'Delete forever?',
+    deleteForeverConfirmMessage: (itemTitle) =>
+      `"${itemTitle}" and its uploaded photos will be deleted. This cannot be undone.`,
+    deleteForeverCancelButton: 'Cancel',
+    deletedForeverNotice: (itemTitle, keptPhotos) =>
+      keptPhotos === 0
+        ? `"${itemTitle}" is deleted forever.`
+        : `"${itemTitle}" is deleted forever. Photos that stay, because another item uses them: ${keptPhotos}.`,
+    deleteForeverFailedError:
+      'The deletion did not finish. Some photos can be gone already. Please try again.',
+    deletionUnfinishedLabel: 'Deletion not finished. Delete it forever again.',
     loadFailedError: 'The trash could not be loaded.',
     retryButton: 'Try again',
     closeButton: 'Close',
+  },
+  oldItems: {
+    regionLabel: 'Old items',
+    bannerMessage: (count) =>
+      `${count === 1 ? '1 item that the app does not show needs' : `${count} items that the app does not show need`} a decision. The privacy policy lets us keep them for 6 months at most.`,
+    checkFailedMessage: 'The check for old items did not finish.',
+    retryButton: 'Try again',
+    reviewButton: 'Review',
+    title: 'Old items',
+    help: 'These drafts, paused items and items in the trash are 5 months old or more, or their deletion did not finish. Publish them or delete them forever. Database backups and copies on a PC are not in this list.',
+    inTrashLabel: 'In the trash',
+    hiddenSince: (date) => `Not in the app since ${date}`,
+    noDateLabel: 'No date is stored',
+    openLink: (typeLabel) => `Go to ${typeLabel}`,
+    openTrashButton: (typeLabel) => `Open the trash: ${typeLabel}`,
+    nothingDeletedError: 'Nothing was deleted. Please try again.',
+    emptyState: 'There are no old items.',
   },
   dashboard: {
     heading: 'Dashboard',

@@ -21,6 +21,7 @@ describe('ProfessionalFormDrawer', () => {
   let snackBarOpen: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakeProfessionalService();
     suggestionService = { suggest: vi.fn() };
     snackBarOpen = vi.fn();

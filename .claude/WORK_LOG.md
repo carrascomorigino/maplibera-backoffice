@@ -12,6 +12,20 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-29 — Delete forever, and a banner for old items
+
+**Button.** Every item in the trash has "Delete forever" with a confirm step. This changes the decision of
+2026-12-24. The server deletes the uploaded photos too, and keeps one that another item uses.
+
+**Banner** (`features/old-items`). It shows after login when something the app does not show is 5 months
+old or more. The policy allows 6. The date to count from (`shared/utils/hidden-since.ts`): a draft from its
+creation, a paused item from the pause, a published item from its removal. The trash does not start the
+time again for a draft or a paused item. An item with no date counts as old. A deletion that did not
+finish shows too.
+
+**Deploy.** Backend first. With an old backend the button answers 404. Not covered by the banner: database
+backups, PC copies, and photos that were replaced in an earlier edit.
+
 ## 2026-12-29 — The back office is online
 
 - https://maplibera-backoffice.web.app (Firebase Hosting, static files). It changes live data: test with

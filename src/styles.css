@@ -116,6 +116,12 @@ body {
   color: var(--color-ink-900);
 }
 
+/* A text button for an action that cannot be undone. */
+@utility delete-forever-button {
+  --mat-button-text-label-text-color: var(--color-red-700);
+  --mat-button-text-state-layer-color: var(--color-red-700);
+}
+
 @utility nav-pill {
   display: inline-flex;
   flex-shrink: 0;
