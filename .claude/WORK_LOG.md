@@ -12,6 +12,12 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-28 — Marks on form fields
+
+- Required fields show `*`. Forms show no `(opcional)` text (owner decision, after a try with it).
+- Fields with a default value (choice groups, publish date, media type) show no `*`.
+- Rejected: new colors or colored field backgrounds.
+
 ## 2026-12-28 — Pictures that need no credit in the live database
 
 - 12 live items now use a CC0 or public domain picture instead of one that needs credit.
