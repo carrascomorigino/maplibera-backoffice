@@ -1,15 +1,25 @@
 import { HttpClient, HttpErrorResponse } from '@angular/common/http';
 import { Signal, signal } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
+import { DatedItem } from './hidden-since';
+import { TitledItem } from './item-title';
 import { PendingIds } from './pending-ids';
 
-/** The fields that every kind of content has while it is in the trash. */
-export interface TrashedItem {
+/** The fields that every kind of content has. */
+export interface ContentItem extends TitledItem, DatedItem {
   id: string;
-  slug: string;
-  status: 'draft' | 'published' | 'paused';
+}
+
+export interface TrashedItem extends ContentItem {
   trashedAt: string;
-  translations: Partial<Record<string, { title?: string; name?: string }>>;
+  /** A "delete forever" began and did not finish. The item cannot be restored any more. */
+  deletionStartedAt?: string;
+}
+
+export interface DeletedForever {
+  deletedPhotos: number;
+  /** Photos that another item shows too, so they were not deleted. */
+  keptPhotos: number;
 }
 
 /** What the trash dialog needs. Every feature service exposes one as `trash`. */
@@ -18,6 +28,7 @@ export interface TrashStore {
   isPending(id: string): boolean;
   load(): Promise<void>;
   restore(id: string): Promise<void>;
+  deleteForever(id: string): Promise<DeletedForever>;
 }
 
 /**
@@ -59,7 +70,27 @@ export class TrashBin<T extends { id: string }> implements TrashStore {
       }
       throw error;
     }
-    this.state.update((items) => items.filter((item) => item.id !== id));
+    this.remove(id);
     this.onRestored(restored);
+  }
+
+  /** Deletes the item and its uploaded photos on the server. There is no way back. */
+  async deleteForever(id: string): Promise<DeletedForever> {
+    try {
+      const result = await this.pending.track(id, () =>
+        firstValueFrom(this.http.delete<DeletedForever>(`${this.baseUrl}/trash/${id}`)),
+      );
+      this.remove(id);
+      return result;
+    } catch (error) {
+      // The server can have started: read what is true now. The first error is the one to show.
+      const gone = error instanceof HttpErrorResponse && error.status === 404;
+      await Promise.allSettled([this.load(), ...(gone ? [this.refreshList()] : [])]);
+      throw error;
+    }
+  }
+
+  private remove(id: string): void {
+    this.state.update((items) => items.filter((item) => item.id !== id));
   }
 }

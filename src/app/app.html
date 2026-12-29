@@ -1,4 +1,6 @@
-<header class="sticky top-0 z-20 shrink-0 border-b border-ink-900/12 bg-surface/92 backdrop-blur-[10px]">
+<header
+  class="sticky top-0 z-20 shrink-0 border-b border-ink-900/12 bg-surface/92 backdrop-blur-[10px]"
+>
   <nav class="flex flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3 sm:px-6">
     <div class="contents">
       <div class="flex items-center gap-2">
@@ -15,7 +17,9 @@
         </span>
       </div>
       @if (auth.isAuthenticated()) {
-        <div class="scrollbar-hide order-last -mx-4 flex w-[calc(100%+2rem)] items-center gap-1 overflow-x-auto px-4 xl:order-none xl:mx-0 xl:w-auto xl:px-0">
+        <div
+          class="scrollbar-hide order-last -mx-4 flex w-[calc(100%+2rem)] items-center gap-1 overflow-x-auto px-4 xl:order-none xl:mx-0 xl:w-auto xl:px-0"
+        >
           <a
             routerLink="/"
             routerLinkActive="nav-pill-active"
@@ -96,6 +100,14 @@
   </nav>
 </header>
 
-<main class="min-h-0 flex-1 overflow-y-auto">
+@if (auth.isAuthenticated()) {
+  <!-- Deferred: it brings the six content services, and nobody needs them on the login page. -->
+  @defer {
+    <app-old-items-banner class="block shrink-0" />
+  }
+}
+
+<!-- Focusable, so the focus has a place to go when the banner goes away. -->
+<main tabindex="-1" class="min-h-0 flex-1 overflow-y-auto outline-none">
   <router-outlet />
 </main>

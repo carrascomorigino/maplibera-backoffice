@@ -1,0 +1,30 @@
+<!-- Always here and filled later, so that screen readers read it out. -->
+<p data-testid="old-items-status" role="status" class="sr-only">{{ announcement() }}</p>
+@if (oldItems.items().length > 0 || oldItems.checkFailed()) {
+  <section
+    data-testid="old-items-banner"
+    [attr.aria-label]="language.t().oldItems.regionLabel"
+    class="flex flex-col gap-2 border-b border-ink-900/12 bg-gold-100 px-4 py-3 text-sm text-ink-900 sm:px-6"
+  >
+    @if (oldItems.items().length; as count) {
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <p data-testid="old-items-message" class="min-w-0 flex-1 basis-64">
+          {{ language.t().oldItems.bannerMessage(count) }}
+        </p>
+        <button mat-flat-button type="button" data-testid="old-items-review" (click)="review()">
+          {{ language.t().oldItems.reviewButton }}
+        </button>
+      </div>
+    }
+    @if (oldItems.checkFailed()) {
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <p data-testid="old-items-check-failed" class="min-w-0 flex-1 basis-64">
+          {{ language.t().oldItems.checkFailedMessage }}
+        </p>
+        <button mat-stroked-button type="button" data-testid="old-items-retry" (click)="retry()">
+          {{ language.t().oldItems.retryButton }}
+        </button>
+      </div>
+    }
+  </section>
+}

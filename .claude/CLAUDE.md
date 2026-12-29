@@ -30,10 +30,6 @@ long-term, the resume file can't do that on its own.
 - Naming convention: all identifiers, files, folders, and route paths are in English regardless of the product's language (e.g. `guide`/`section`, never `guia`/`seccion`); user-facing UI copy may be localized separately.
 - New features are built test-first (spec alongside implementation, written before the implementation) per the convention established in the guide-sections design doc above.
 
-## Queued
-
-- QUEUED: "Delete forever" button in the trash, and a 6-month reminder banner (back office and backend). See [the task](queued/delete-forever-button.md).
-
 ## Content pictures
 
 - Use only pictures that need no credit: CC0, public domain, or our own. If there is none, the item gets no picture.

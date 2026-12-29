@@ -113,10 +113,35 @@ export interface Translations {
     restoredNotice: (itemTitle: string) => string;
     notInTrashError: string;
     slugTakenError: (slug: string) => string;
+    deletionStartedError: string;
     restoreFailedError: string;
+    deleteForeverButton: string;
+    deleteForeverAria: (itemTitle: string) => string;
+    deleteForeverConfirmTitle: string;
+    deleteForeverConfirmMessage: (itemTitle: string) => string;
+    deleteForeverCancelButton: string;
+    deletedForeverNotice: (itemTitle: string, keptPhotos: number) => string;
+    deleteForeverFailedError: string;
+    deletionUnfinishedLabel: string;
     loadFailedError: string;
     retryButton: string;
     closeButton: string;
+  };
+  oldItems: {
+    regionLabel: string;
+    bannerMessage: (count: number) => string;
+    checkFailedMessage: string;
+    retryButton: string;
+    reviewButton: string;
+    title: string;
+    help: string;
+    inTrashLabel: string;
+    hiddenSince: (date: string) => string;
+    noDateLabel: string;
+    openLink: (typeLabel: string) => string;
+    openTrashButton: (typeLabel: string) => string;
+    nothingDeletedError: string;
+    emptyState: string;
   };
   dashboard: {
     heading: string;

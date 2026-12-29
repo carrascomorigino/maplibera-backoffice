@@ -31,6 +31,7 @@ export function makeResource(overrides: Partial<Resource> = {}): Resource {
 /** Component-level test double for ResourceService — see FakeSectionService for rationale. */
 export class FakeResourceService {
   readonly trash = new FakeTrash();
+  refresh = vi.fn(async (): Promise<void> => undefined);
 
   /** Ids the test marks as having a write in flight; drives `isPending`. */
   readonly pendingIds = signal<ReadonlySet<string>>(new Set());

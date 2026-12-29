@@ -1,0 +1,75 @@
+<h2 mat-dialog-title class="uppercase">{{ language.t().oldItems.title }}</h2>
+<!-- Outside the scrolling content, so a result is visible from any row. -->
+<div class="px-6 pt-4 text-sm">
+  <p class="mb-3 text-ink-600">{{ language.t().oldItems.help }}</p>
+  <p data-testid="old-items-notice" role="status" class="text-emerald-700" [class.mb-3]="notice()">
+    {{ notice() }}
+  </p>
+  @if (error()) {
+    <p data-testid="old-items-error" role="alert" class="mb-3 text-red-700">{{ error() }}</p>
+  }
+</div>
+<mat-dialog-content>
+  <ul class="divide-y divide-ink-100">
+    @for (entry of oldItems.items(); track entry.item.id) {
+      <li
+        data-testid="old-item"
+        class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3"
+      >
+        <div class="min-w-0 flex-1 basis-56">
+          <p class="break-words font-medium text-ink-900">{{ titleOf(entry) }}</p>
+          <p class="text-xs text-ink-600">{{ detailsOf(entry) }}</p>
+          @if (isUnfinished(entry)) {
+            <p class="text-xs font-medium text-red-700">
+              {{ language.t().trash.deletionUnfinishedLabel }}
+            </p>
+          }
+        </div>
+        <div class="flex flex-wrap gap-2">
+          @if (entry.inTrash) {
+            <button
+              mat-stroked-button
+              type="button"
+              data-testid="old-item-open-trash"
+              (click)="openTrash(entry)"
+            >
+              {{
+                language.t().oldItems.openTrashButton(entry.source.label(language.t().dashboard))
+              }}
+            </button>
+          } @else {
+            <a
+              mat-stroked-button
+              data-testid="old-item-open"
+              mat-dialog-close
+              [routerLink]="entry.source.routerLink"
+            >
+              {{ language.t().oldItems.openLink(entry.source.label(language.t().dashboard)) }}
+            </a>
+          }
+          <button
+            mat-button
+            type="button"
+            class="delete-forever-button"
+            data-testid="old-item-delete"
+            [disabled]="oldItems.isPending(entry)"
+            disabledInteractive
+            [attr.aria-label]="language.t().trash.deleteForeverAria(titleOf(entry))"
+            (click)="deleteForever(entry)"
+          >
+            {{ language.t().trash.deleteForeverButton }}
+          </button>
+        </div>
+      </li>
+    } @empty {
+      <li data-testid="old-items-empty" class="py-6 text-center text-ink-600">
+        {{ language.t().oldItems.emptyState }}
+      </li>
+    }
+  </ul>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-flat-button type="button" data-testid="old-items-close" mat-dialog-close>
+    {{ language.t().trash.closeButton }}
+  </button>
+</mat-dialog-actions>

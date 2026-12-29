@@ -4,7 +4,7 @@ import { MatDialog } from '@angular/material/dialog';
 import { MatIconModule } from '@angular/material/icon';
 import { LanguageService } from '../../../core/i18n/language.service';
 import { TrashStore } from '../../utils/trash-bin';
-import { TrashDialog, TrashDialogData } from '../trash-dialog/trash-dialog';
+import { openTrashDialog } from '../trash-dialog/trash-dialog';
 
 /** Opens the trash of one content type. */
 @Component({
@@ -31,11 +31,6 @@ export class TrashButton {
   }
 
   protected open(): void {
-    this.dialog.open<TrashDialog, TrashDialogData>(TrashDialog, {
-      data: { store: this.store() },
-      width: '560px',
-      maxWidth: '95vw',
-      autoFocus: 'first-heading',
-    });
+    openTrashDialog(this.dialog, this.store());
   }
 }

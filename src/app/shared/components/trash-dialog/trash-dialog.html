@@ -30,25 +30,48 @@
     @case ('ready') {
       <ul class="divide-y divide-ink-100">
         @for (item of store.items(); track item.id) {
-          <li data-testid="trash-item" class="flex items-center justify-between gap-4 py-3">
-            <div class="min-w-0">
+          <li
+            data-testid="trash-item"
+            class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3"
+          >
+            <div class="min-w-0 flex-1 basis-48">
               <p class="break-words font-medium text-ink-900">{{ titleOf(item) }}</p>
               <p class="text-xs text-ink-600">
                 {{ language.t().statusLabels[item.status] }} · {{ removedOn(item) }}
               </p>
+              @if (item.deletionStartedAt) {
+                <p data-testid="trash-unfinished" class="text-xs font-medium text-red-700">
+                  {{ language.t().trash.deletionUnfinishedLabel }}
+                </p>
+              }
             </div>
-            <button
-              mat-stroked-button
-              type="button"
-              class="shrink-0"
-              data-testid="trash-restore"
-              [disabled]="store.isPending(item.id)"
-              disabledInteractive
-              [attr.aria-label]="language.t().trash.restoreAria(titleOf(item))"
-              (click)="restore(item)"
-            >
-              {{ language.t().trash.restoreButton }}
-            </button>
+            <div class="flex flex-wrap gap-2">
+              @if (!item.deletionStartedAt) {
+                <button
+                  mat-stroked-button
+                  type="button"
+                  data-testid="trash-restore"
+                  [disabled]="store.isPending(item.id)"
+                  disabledInteractive
+                  [attr.aria-label]="language.t().trash.restoreAria(titleOf(item))"
+                  (click)="restore(item)"
+                >
+                  {{ language.t().trash.restoreButton }}
+                </button>
+              }
+              <button
+                mat-button
+                type="button"
+                class="delete-forever-button"
+                data-testid="trash-delete-forever"
+                [disabled]="store.isPending(item.id)"
+                disabledInteractive
+                [attr.aria-label]="language.t().trash.deleteForeverAria(titleOf(item))"
+                (click)="deleteForever(item)"
+              >
+                {{ language.t().trash.deleteForeverButton }}
+              </button>
+            </div>
           </li>
         } @empty {
           <li data-testid="trash-empty" class="py-6 text-center text-ink-600">

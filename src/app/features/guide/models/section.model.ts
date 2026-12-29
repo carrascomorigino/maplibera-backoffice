@@ -41,6 +41,8 @@ export interface Section {
   order: number;
   createdAt: string;
   updatedAt: string;
+  /** Since when it is paused. Absent on items paused before the backend wrote this date. */
+  pausedAt?: string;
   translations: Partial<Record<ContentLanguage, SectionTranslation>>;
   /** Maps a language that needs re-syncing to the language it should translate from. */
   staleLanguages?: Partial<Record<ContentLanguage, ContentLanguage>>;

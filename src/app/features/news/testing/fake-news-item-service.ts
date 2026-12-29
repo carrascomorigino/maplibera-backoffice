@@ -25,6 +25,7 @@ export function makeNewsItem(overrides: Partial<NewsItem> = {}): NewsItem {
 /** Component-level test double for NewsItemService — see FakeSectionService for rationale. */
 export class FakeNewsItemService {
   readonly trash = new FakeTrash();
+  refresh = vi.fn(async (): Promise<void> => undefined);
 
   /** Ids the test marks as having a write in flight; drives `isPending`. */
   readonly pendingIds = signal<ReadonlySet<string>>(new Set());
