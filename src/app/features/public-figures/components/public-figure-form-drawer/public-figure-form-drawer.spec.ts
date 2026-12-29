@@ -25,6 +25,7 @@ describe('PublicFigureFormDrawer', () => {
   let snackBarOpen: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakePublicFigureService();
     suggestionService = { suggest: vi.fn() };
     snackBarOpen = vi.fn();

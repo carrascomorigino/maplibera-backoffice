@@ -30,6 +30,7 @@ describe('NewsFormDrawer', () => {
   let snackBarOpen: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakeNewsItemService();
     suggestionService = { suggest: vi.fn() };
     snackBarOpen = vi.fn();

@@ -6,6 +6,7 @@ describe('SelectionToolbar', () => {
   let language: LanguageService;
 
   beforeEach(() => {
+    localStorage.clear();
     TestBed.configureTestingModule({});
     language = TestBed.inject(LanguageService);
     language.setLanguage('en');

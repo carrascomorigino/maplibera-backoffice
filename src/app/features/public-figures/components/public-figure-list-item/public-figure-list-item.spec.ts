@@ -14,6 +14,7 @@ describe('PublicFigureListItem', () => {
   let language: LanguageService;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakePublicFigureService();
     TestBed.configureTestingModule({
       providers: [

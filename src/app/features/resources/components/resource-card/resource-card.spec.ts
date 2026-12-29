@@ -14,6 +14,7 @@ describe('ResourceCard', () => {
   let snackBarOpen: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakeResourceService();
     snackBarOpen = vi.fn();
     TestBed.configureTestingModule({

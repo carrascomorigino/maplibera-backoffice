@@ -36,6 +36,7 @@ describe('OrganizationsListPage', () => {
   let language: LanguageService;
 
   beforeEach(() => {
+    localStorage.clear();
     global.IntersectionObserver =
       FakeIntersectionObserver as unknown as typeof IntersectionObserver;
     service = new FakeOrganizationService();

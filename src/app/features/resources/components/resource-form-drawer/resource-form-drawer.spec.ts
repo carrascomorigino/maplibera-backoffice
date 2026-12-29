@@ -29,6 +29,7 @@ describe('ResourceFormDrawer', () => {
   let snackBarOpen: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakeResourceService();
     suggestionService = { suggest: vi.fn() };
     snackBarOpen = vi.fn();

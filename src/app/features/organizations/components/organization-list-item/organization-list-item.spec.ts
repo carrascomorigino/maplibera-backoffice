@@ -11,6 +11,7 @@ describe('OrganizationListItem', () => {
   let language: LanguageService;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakeOrganizationService();
     TestBed.configureTestingModule({
       providers: [

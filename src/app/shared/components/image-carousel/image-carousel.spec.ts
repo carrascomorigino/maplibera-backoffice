@@ -26,6 +26,7 @@ describe('ImageCarousel', () => {
   let language: LanguageService;
 
   beforeEach(() => {
+    localStorage.clear();
     FakeIntersectionObserver.instances = [];
     global.IntersectionObserver =
       FakeIntersectionObserver as unknown as typeof IntersectionObserver;

@@ -34,6 +34,7 @@ describe('SectionListItem', () => {
   let snackBarOpen: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
+    localStorage.clear();
     FakeIntersectionObserver.instances = [];
     global.IntersectionObserver =
       FakeIntersectionObserver as unknown as typeof IntersectionObserver;

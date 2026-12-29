@@ -22,6 +22,7 @@ describe('OrganizationFormDrawer', () => {
   let snackBarOpen: ReturnType<typeof vi.fn>;
 
   beforeEach(() => {
+    localStorage.clear();
     service = new FakeOrganizationService();
     suggestionService = { suggest: vi.fn() };
     snackBarOpen = vi.fn();
