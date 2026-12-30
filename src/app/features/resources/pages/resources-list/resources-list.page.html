@@ -33,7 +33,7 @@
         <mat-button-toggle value="all" data-testid="filter-all">
           {{ language.t().resources.resourcesList.filterAllLabel }}
         </mat-button-toggle>
-        @for (category of categories; track category) {
+        @for (category of categories(); track category) {
           <mat-button-toggle [value]="category" [attr.data-testid]="'filter-' + category">
             {{ filterLabel(category) }}
           </mat-button-toggle>
@@ -41,7 +41,7 @@
       </mat-button-toggle-group>
 
       <div class="flex flex-wrap gap-2">
-        @for (category of categories; track category) {
+        @for (category of addCategories; track category) {
           <button
             mat-flat-button
             type="button"

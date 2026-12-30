@@ -1,9 +1,16 @@
 import { GalleryImage } from '../../../shared/models/gallery-image.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
 
-export type ResourceCategory = 'nutrition' | 'recipes' | 'multimedia' | 'apps' | 'games';
+/** `recipes` is legacy: a recipe is now a `multimedia` item of type `recipe`. Old ones can still be edited. */
+export type ResourceCategory = 'nutrition' | 'books' | 'multimedia' | 'apps' | 'games' | 'recipes';
 export type ResourceStatus = 'draft' | 'published' | 'paused';
-export type MultimediaType = 'documentary' | 'movie' | 'series' | 'cartoon' | 'book' | 'podcast';
+/** `book` is legacy: printed books are now the category `books`. */
+export type MultimediaType =
+  'documentary' | 'movie' | 'series' | 'cartoon' | 'podcast' | 'recipe' | 'ebook' | 'book';
+export type BookType = 'ethics' | 'guide' | 'recipes' | 'health' | 'children' | 'stories';
+/** `vegan`: it presents itself as vegan or is made for vegans. `vegan-friendly`: it only touches the
+ * subject, or is useful to a vegan. */
+export type VeganLabel = 'vegan' | 'vegan-friendly';
 
 interface ResourceBase {
   /** Stable backend identifier — unlike slug, this never changes on rename. */
@@ -16,6 +23,10 @@ interface ResourceBase {
   updatedAt: string;
   /** Since when it is paused. Absent on items paused before the backend wrote this date. */
   pausedAt?: string;
+  /** Absent when nobody has decided yet. */
+  veganLabel?: VeganLabel;
+  /** The page that shows why it has that label. */
+  veganSourceUrl?: string;
   staleLanguages?: Partial<Record<ContentLanguage, ContentLanguage>>;
 }
 
@@ -48,6 +59,21 @@ export interface RecipeResource extends ResourceBase {
   images?: GalleryImage[];
   videoUrl?: string;
   translations: Partial<Record<ContentLanguage, RecipeTranslation>>;
+}
+
+export interface BookTranslation {
+  title: string;
+  shortDescription: string;
+}
+
+export interface BookResource extends ResourceBase {
+  category: 'books';
+  bookType: BookType;
+  /** The page of the book: publisher, shop or library. */
+  externalUrl: string;
+  images?: GalleryImage[];
+  videoUrl?: string;
+  translations: Partial<Record<ContentLanguage, BookTranslation>>;
 }
 
 export interface MultimediaTranslation {
@@ -98,19 +124,31 @@ export interface GameResource extends ResourceBase {
 }
 
 export type Resource =
-  NutritionResource | RecipeResource | MultimediaResource | AppResource | GameResource;
+  | NutritionResource
+  | RecipeResource
+  | BookResource
+  | MultimediaResource
+  | AppResource
+  | GameResource;
 
 export type ResourceTranslation =
   | NutritionTranslation
   | RecipeTranslation
+  | BookTranslation
   | MultimediaTranslation
   | AppTranslation
   | GameTranslation;
 
 export const RESOURCE_CATEGORIES: readonly ResourceCategory[] = [
   'nutrition',
-  'recipes',
+  'books',
   'multimedia',
   'apps',
   'games',
+  'recipes',
 ];
+
+/** The categories that new items can have. */
+export const CURRENT_CATEGORIES: readonly ResourceCategory[] = RESOURCE_CATEGORIES.filter(
+  (category) => category !== 'recipes',
+);

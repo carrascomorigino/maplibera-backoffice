@@ -7,6 +7,8 @@ import { PendingIds } from '../../../shared/utils/pending-ids';
 import { TrashBin } from '../../../shared/utils/trash-bin';
 import {
   AppTranslation,
+  BookTranslation,
+  BookType,
   GameTranslation,
   MultimediaTranslation,
   MultimediaType,
@@ -17,14 +19,20 @@ import {
   ResourceCategory,
   ResourceStatus,
   ResourceTranslation,
+  VeganLabel,
 } from '../models/resource.model';
 import { ContentLanguage } from '../../guide/models/content-language.model';
+
+interface VeganLabelFields {
+  veganLabel?: VeganLabel;
+  veganSourceUrl?: string;
+}
 
 export type ResourceCreateInput =
   | {
       category: 'nutrition';
       slug: string;
-      sharedFields: {
+      sharedFields: VeganLabelFields & {
         sourceLinks: string[];
         pdfUrls: string[];
         images?: GalleryImagePayload[];
@@ -36,7 +44,7 @@ export type ResourceCreateInput =
   | {
       category: 'recipes';
       slug: string;
-      sharedFields: {
+      sharedFields: VeganLabelFields & {
         preparationMinutes: number;
         images?: GalleryImagePayload[];
         videoUrl?: string;
@@ -45,9 +53,21 @@ export type ResourceCreateInput =
       translation: RecipeTranslation;
     }
   | {
+      category: 'books';
+      slug: string;
+      sharedFields: VeganLabelFields & {
+        bookType: BookType;
+        externalUrl: string;
+        images?: GalleryImagePayload[];
+        videoUrl?: string;
+      };
+      language: ContentLanguage;
+      translation: BookTranslation;
+    }
+  | {
       category: 'multimedia';
       slug: string;
-      sharedFields: {
+      sharedFields: VeganLabelFields & {
         mediaType: MultimediaType;
         externalUrl: string;
         images?: GalleryImagePayload[];
@@ -59,7 +79,7 @@ export type ResourceCreateInput =
   | {
       category: 'apps';
       slug: string;
-      sharedFields: {
+      sharedFields: VeganLabelFields & {
         appStoreUrl?: string;
         playStoreUrl?: string;
         images?: GalleryImagePayload[];
@@ -71,7 +91,7 @@ export type ResourceCreateInput =
   | {
       category: 'games';
       slug: string;
-      sharedFields: {
+      sharedFields: VeganLabelFields & {
         externalUrl: string;
         platforms: string[];
         images?: GalleryImagePayload[];
@@ -113,13 +133,15 @@ export class ResourceService {
   readonly resourcesByCategory = computed<Record<ResourceCategory, Resource[]>>(() => {
     const groups: Record<ResourceCategory, Resource[]> = {
       nutrition: [],
-      recipes: [],
+      books: [],
       multimedia: [],
       apps: [],
       games: [],
+      recipes: [],
     };
     for (const resource of this.resources()) {
-      groups[resource.category].push(resource);
+      // An unknown category (a newer backend) must not break the whole page.
+      groups[resource.category]?.push(resource);
     }
     return groups;
   });

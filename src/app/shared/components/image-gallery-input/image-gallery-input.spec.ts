@@ -96,6 +96,54 @@ describe('ImageGalleryInput', () => {
     ]);
   });
 
+  describe('credit', () => {
+    const image = { kind: 'url', url: 'https://example.com/a.jpg' } as const;
+    const credit = 'Ana, CC BY 4.0';
+    const creditUrl = 'https://example.com/license';
+    const saved = { url: image.url, credit, creditUrl };
+
+    function field(fixture: ReturnType<typeof createFixture>, name: string) {
+      return fixture.nativeElement.querySelector(
+        `[data-testid="gallery-${name}-input"]`,
+      ) as HTMLInputElement;
+    }
+
+    function type(input: HTMLInputElement, value: string) {
+      input.value = value;
+      input.dispatchEvent(new Event('input'));
+    }
+
+    it('shows the stored credit, and the editor can clear it', () => {
+      const fixture = createFixture([{ image, credit, creditUrl, saved }]);
+      expect(field(fixture, 'credit').value).toBe(credit);
+      expect(field(fixture, 'credit-url').value).toBe(creditUrl);
+
+      type(field(fixture, 'credit'), '');
+      type(field(fixture, 'credit-url'), '');
+
+      expect(fixture.componentInstance.control.value).toEqual([{ image, saved }]);
+    });
+
+    it('drops the stored credit when the row gets another picture, but keeps a new one', () => {
+      const fixture = createFixture([{ image, credit, creditUrl, saved }]);
+      type(field(fixture, 'credit'), 'Luis, CC0');
+
+      type(nestedUrlInput(rows(fixture)[0]), 'https://example.com/b.jpg');
+
+      expect(fixture.componentInstance.control.value).toEqual([
+        { image: { kind: 'url', url: 'https://example.com/b.jpg' }, credit: 'Luis, CC0', saved },
+      ]);
+    });
+
+    it('does not accept a license link that is not a web address', () => {
+      const fixture = createFixture([{ image }]);
+
+      type(field(fixture, 'credit-url'), 'my license');
+
+      expect(fixture.componentInstance.control.valid).toBe(false);
+    });
+  });
+
   it('adds a new empty row when the add button is clicked', () => {
     const fixture = createFixture([{ image: { kind: 'url', url: 'https://example.com/a.jpg' } }]);
 
@@ -196,7 +244,7 @@ describe('ImageGalleryInput', () => {
 
       const textarea = descriptionInput(rows(fixture)[0]);
       expect(textarea.hasAttribute('maxlength')).toBe(false);
-      expect(fixture.nativeElement.querySelector('mat-hint')).toBeNull();
+      expect(textarea.closest('mat-form-field')?.querySelector('mat-hint')).toBeNull();
     });
 
     it('caps the description and shows how many characters remain when set', () => {

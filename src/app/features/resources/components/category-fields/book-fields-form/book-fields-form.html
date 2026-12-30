@@ -1,0 +1,33 @@
+<div [formGroup]="form" class="flex flex-col gap-4">
+  <mat-form-field class="min-w-0" hideRequiredMarker>
+    <mat-label>{{ language.t().resources.categoryFields.books.bookTypeLabel }}</mat-label>
+    <mat-select formControlName="bookType" data-testid="book-type-select">
+      <mat-option value="ethics">{{
+        language.t().resources.categoryFields.books.bookTypeEthics
+      }}</mat-option>
+      <mat-option value="guide">{{
+        language.t().resources.categoryFields.books.bookTypeGuide
+      }}</mat-option>
+      <mat-option value="recipes">{{
+        language.t().resources.categoryFields.books.bookTypeRecipes
+      }}</mat-option>
+      <mat-option value="health">{{
+        language.t().resources.categoryFields.books.bookTypeHealth
+      }}</mat-option>
+      <mat-option value="children">{{
+        language.t().resources.categoryFields.books.bookTypeChildren
+      }}</mat-option>
+      <mat-option value="stories">{{
+        language.t().resources.categoryFields.books.bookTypeStories
+      }}</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field class="min-w-0">
+    <mat-label>{{ language.t().resources.categoryFields.books.externalUrlLabel }}</mat-label>
+    <input matInput formControlName="externalUrl" (blur)="onBlur()" />
+    @if (form.controls.externalUrl.hasError('pattern')) {
+      <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+    }
+  </mat-form-field>
+</div>

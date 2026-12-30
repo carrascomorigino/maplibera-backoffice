@@ -21,6 +21,7 @@ import {
   ReactiveFormsModule,
   ValidationErrors,
   Validator,
+  Validators,
 } from '@angular/forms';
 import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
@@ -31,12 +32,15 @@ import { ImageValue } from '../../models/image-value.model';
 import { GalleryImage } from '../../models/gallery-image.model';
 import { GalleryImageValue } from '../../models/gallery-image-value.model';
 import { fallbackCaption, savedImageOf } from '../../utils/gallery-captions';
-import { MAX_GALLERY_IMAGES } from '../../utils/gallery-limits';
+import { GALLERY_IMAGE_CREDIT_MAX_LENGTH, MAX_GALLERY_IMAGES } from '../../utils/gallery-limits';
+import { URL_PATTERN } from '../../utils/patterns';
 import { LanguageService } from '../../../core/i18n/language.service';
 
 type GalleryRowGroup = FormGroup<{
   image: FormControl<ImageValue | undefined>;
   description: FormControl<string>;
+  credit: FormControl<string>;
+  creditUrl: FormControl<string>;
   saved: FormControl<GalleryImage | undefined>;
 }>;
 
@@ -68,6 +72,8 @@ export class ImageGalleryInput implements ControlValueAccessor, Validator, After
   readonly descriptionMaxLength = input<number | undefined>(undefined);
   readonly maxImages = input(MAX_GALLERY_IMAGES);
 
+  protected readonly creditMaxLength = GALLERY_IMAGE_CREDIT_MAX_LENGTH;
+
   readonly rows = new FormArray<GalleryRowGroup>([]);
 
   private readonly addButtonRef = viewChild('addButton', { read: ElementRef<HTMLButtonElement> });
@@ -80,9 +86,17 @@ export class ImageGalleryInput implements ControlValueAccessor, Validator, After
     this.rows.valueChanges.subscribe((values) => {
       const galleryValues = values
         .filter((row) => row.image !== undefined)
-        .map(({ image, description, saved }): GalleryImageValue => {
-          const caption = description?.trim();
-          return { image, ...(caption && { description: caption }), ...(saved && { saved }) };
+        .map(({ image, saved, ...texts }): GalleryImageValue => {
+          const description = texts.description?.trim();
+          const credit = texts.credit?.trim();
+          const creditUrl = texts.creditUrl?.trim();
+          return {
+            image,
+            ...(description && { description }),
+            ...(credit && { credit }),
+            ...(creditUrl && { creditUrl }),
+            ...(saved && { saved }),
+          };
         });
       this.onChange(galleryValues);
     });
@@ -165,7 +179,7 @@ export class ImageGalleryInput implements ControlValueAccessor, Validator, After
   }
 
   private buildRow(item?: GalleryImageValue): GalleryRowGroup {
-    return new FormGroup({
+    const row: GalleryRowGroup = new FormGroup({
       // Pass a boxed FormControlState so an `undefined` value is preserved
       // as-is: passing `undefined` directly as the constructor's first
       // argument would trigger Angular's own default parameter (which
@@ -175,10 +189,29 @@ export class ImageGalleryInput implements ControlValueAccessor, Validator, After
         { nonNullable: true },
       ),
       description: new FormControl(item?.description ?? '', { nonNullable: true }),
+      credit: new FormControl(item?.credit ?? '', { nonNullable: true }),
+      creditUrl: new FormControl(item?.creditUrl ?? '', {
+        nonNullable: true,
+        validators: Validators.pattern(URL_PATTERN),
+      }),
       saved: new FormControl<GalleryImage | undefined>(
         { value: item?.saved, disabled: false },
         { nonNullable: true },
       ),
     });
+    // Another picture has another author: the stored credit must not stay on it.
+    row.controls.image.valueChanges.subscribe((image) => {
+      const { saved, credit, creditUrl } = row.getRawValue();
+      if (!saved || savedImageOf({ image, saved })) {
+        return;
+      }
+      if (saved.credit && credit === saved.credit) {
+        row.controls.credit.setValue('');
+      }
+      if (saved.creditUrl && creditUrl === saved.creditUrl) {
+        row.controls.creditUrl.setValue('');
+      }
+    });
+    return row;
   }
 }

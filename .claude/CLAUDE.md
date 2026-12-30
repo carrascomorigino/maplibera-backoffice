@@ -32,7 +32,9 @@ long-term, the resume file can't do that on its own.
 
 ## Content pictures
 
-- Use only pictures that need no credit: CC0, public domain, or our own. If there is none, the item gets no picture.
+- First choice: pictures that need no credit (CC0, public domain, or our own).
+- Pictures that need a credit are allowed since 2026-12-30. Check the license on the page of the source, and fill the
+  credit and the license link of the picture. If the license is not clear, the item gets no picture.
 
 ## Code Conventions
 

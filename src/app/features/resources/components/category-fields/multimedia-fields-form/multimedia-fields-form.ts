@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, forwardRef, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, forwardRef, inject, signal } from '@angular/core';
 import {
   AbstractControl,
   ControlValueAccessor,
@@ -39,6 +39,8 @@ export interface MultimediaFieldsValue {
 })
 export class MultimediaFieldsForm implements ControlValueAccessor, Validator {
   protected readonly language = inject(LanguageService);
+  /** An item saved as a book before the category `books`: it keeps its type until someone changes it. */
+  protected readonly isLegacyBook = signal(false);
 
   readonly form = new FormGroup({
     mediaType: new FormControl<MultimediaType>('documentary', {
@@ -61,6 +63,7 @@ export class MultimediaFieldsForm implements ControlValueAccessor, Validator {
   }
 
   writeValue(value: MultimediaFieldsValue | undefined): void {
+    this.isLegacyBook.set(value?.mediaType === 'book');
     this.form.reset(
       {
         mediaType: value?.mediaType ?? 'documentary',

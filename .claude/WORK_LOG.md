@@ -12,6 +12,33 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-30 — Picture credits, and the critics of the books change (not deployed)
+
+Owner decision, 2026-12-30: pictures that need a credit are allowed now. This changes the decision of 2026-12-28 (only
+pictures with no credit): 5 items had no picture because of it. Each gallery picture can have `credit` (one text for
+every language) and `creditUrl` (the page of the license). Both are optional.
+
+- The credit is in the picture row of every form. Another picture in the row drops the stored credit.
+- **Order:** this back office must be live before a picture with a credit is saved: the old one deletes the credit.
+- **Critics:** they ran on data safety and on plain language. The script now stops on notes, runs once, handles the
+  trash, and has `restore.js`. The 7 video recipes were checked against the text of each video. The Wellington had
+  other ingredients than our text, so the text changed and it links to the written page. The ají de champiñones video
+  lists no ingredients, so its text is general now.
+
+## 2026-12-30 — Books, recipes as links, vegan label, easier questions (not deployed)
+
+- New category Books with a type, new media types Recipe and E-book, and a vegan label with a proof link on every
+  resource. The old category Recipes shows only while an item still has it, and nobody can add one.
+- **Label rule:** `vegan` = it presents itself as vegan or is made for vegans. `vegan-friendly` = it only touches the
+  subject or is useful. With a label, do not write it again in the description.
+- **Question rule (owner):** a small situation that a person can reason from the text of the section. No laws, dates
+  or technical facts. Texts are for every country; a text about one country needs `availableCountries`.
+- `docs/seed/` still has the old shapes and texts: do not import it again.
+
+**Order to go live:** backend, back office, app, data script. The old back office breaks on a `books` item and the old
+app hides the books, so the script runs last. The new app reads both shapes. `restore.js` undoes the script. The script is `migrate.js` in
+`Documents/Development/maplibera-backups/2026-12-30-books-labels-questions/` (test run by default, `--write` to write).
+
 ## 2026-12-29 — Delete forever, and a banner for old items
 
 **Button.** Every item in the trash has "Delete forever" with a confirm step. This changes the decision of

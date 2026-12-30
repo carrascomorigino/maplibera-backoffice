@@ -8,7 +8,7 @@ It manages four content modules — Guide sections, Resources, News & Events, an
 
 - **Four content modules**, lazy-loaded and independently routed:
   - **Guide sections** (`/guide/sections`) — ordered sections with rich content, an optional quiz question (yes/no, single or multiple choice) and per-country availability.
-  - **Resources** (`/resources`) — a discriminated-union model with four categories: nutrition, recipes, multimedia (documentary/book/podcast) and apps, each with its own fields and drag-and-drop ordering.
+  - **Resources** (`/resources`) — a discriminated-union model with five categories: nutrition, books, multimedia (films, podcasts, recipes, e-books), apps and games, each with its own fields and drag-and-drop ordering.
   - **News & Events** (`/news`) — dated entries with subtitle, source links and an optional event date.
   - **Organizations** (`/organizations`) — a directory of local groups, NGOs, social networks and campaigns, with global/country/city scope and a fixed set of contact links.
 - **Content in four languages** (`es`, `en`, `fr`, `pt`) — every item stores a `translations` map, so languages can be added one at a time.
@@ -144,7 +144,7 @@ src/
 │   │   ├── guide/            Guide sections
 │   │   ├── news/             News & events
 │   │   ├── organizations/    Organization directory
-│   │   └── resources/        Nutrition, recipes, multimedia, apps
+│   │   └── resources/        Nutrition, books, multimedia, apps, games
 │   ├── shared/               Reusable components, models and services
 │   ├── app.routes.ts         Lazy-loaded feature routes
 │   └── app.config.ts         Router, hydration, HTTP client, animations

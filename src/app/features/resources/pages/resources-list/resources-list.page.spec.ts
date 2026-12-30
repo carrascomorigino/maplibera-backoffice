@@ -38,6 +38,7 @@ describe('ResourcesListPage', () => {
     const sharedFields: Record<string, unknown> = {
       nutrition: { sourceLinks: [], pdfUrls: [] },
       recipes: { preparationMinutes: 10 },
+      books: { bookType: 'ethics', externalUrl: 'https://example.com' },
       multimedia: { mediaType: 'podcast', externalUrl: 'https://example.com' },
       apps: {},
       games: { externalUrl: 'https://example.com', platforms: [] },
@@ -126,6 +127,23 @@ describe('ResourcesListPage', () => {
     expect(native.querySelector('[data-testid="category-section-apps"]')).toBeNull();
   });
 
+  it('shows the old recipes category only while an item has it, and never offers to add one', () => {
+    const fixture = createFixture();
+    const find = (id: string) => fixture.nativeElement.querySelector(`[data-testid="${id}"]`);
+
+    expect(find('category-section-books')).not.toBeNull();
+    expect(find('category-section-recipes')).toBeNull();
+    expect(find('filter-recipes')).toBeNull();
+
+    service.seed([resourceFixture('recipes', 'soup')]);
+    fixture.detectChanges();
+
+    expect(find('category-section-recipes')).not.toBeNull();
+    expect(find('filter-recipes')).not.toBeNull();
+    expect(find('add-recipes-button')).toBeNull();
+    expect(find('add-books-button')).not.toBeNull();
+  });
+
   it('opens the drawer with the category locked when an "add" button is clicked', () => {
     const fixture = createFixture();
 
@@ -171,22 +189,25 @@ describe('ResourcesListPage', () => {
     ['to-top', 'c', ['c', 'a', 'b']],
     ['up', 'c', ['a', 'c', 'b']],
     ['down', 'a', ['b', 'a', 'c']],
-  ])('moves an item with the move-%s button, only inside its own group', async (name, slug, order) => {
-    const items = ['a', 'b', 'c'].map((s, i) => resourceFixture('nutrition', s, i));
-    service.seed([...items, resourceFixture('recipes', 'other', 0)]);
-    const fixture = createFixture();
-    const buttons = fixture.nativeElement.querySelectorAll(
-      `[data-testid="move-${name}-button"]`,
-    ) as NodeListOf<HTMLButtonElement>;
-    const button = [...buttons].find((b) => b.getAttribute('aria-label')!.includes(` ${slug} `))!;
+  ])(
+    'moves an item with the move-%s button, only inside its own group',
+    async (name, slug, order) => {
+      const items = ['a', 'b', 'c'].map((s, i) => resourceFixture('nutrition', s, i));
+      service.seed([...items, resourceFixture('recipes', 'other', 0)]);
+      const fixture = createFixture();
+      const buttons = fixture.nativeElement.querySelectorAll(
+        `[data-testid="move-${name}-button"]`,
+      ) as NodeListOf<HTMLButtonElement>;
+      const button = [...buttons].find((b) => b.getAttribute('aria-label')!.includes(` ${slug} `))!;
 
-    button.click();
-    await new Promise((resolve) => setTimeout(resolve));
+      button.click();
+      await new Promise((resolve) => setTimeout(resolve));
 
-    const moved = service.resources().filter((x) => x.slug !== 'other');
-    expect(moved.sort((x, y) => x.order - y.order).map((x) => x.slug)).toEqual(order);
-    expect(service.resources().find((x) => x.slug === 'other')!.order).toBe(0);
-  });
+      const moved = service.resources().filter((x) => x.slug !== 'other');
+      expect(moved.sort((x, y) => x.order - y.order).map((x) => x.slug)).toEqual(order);
+      expect(service.resources().find((x) => x.slug === 'other')!.order).toBe(0);
+    },
+  );
 
   it('closes the drawer when the form emits saved', () => {
     const fixture = createFixture();
