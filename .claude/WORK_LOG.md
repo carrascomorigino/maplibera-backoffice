@@ -25,7 +25,8 @@ notes), then `add-pictures.js --write`.
 - **To undo:** first the pictures (`pictures-before-*.json`), then `restore.js run-2026-12-30T15-30-10-143Z.json --write`,
   then the back office, then `update-traffic` to `maplibera-backend-00019-j5k`. `restore.js` also removes the pictures.
 - **Bug found on the screen:** the help text of the credit field covered the next field. Fixed before the deploy.
-- **Open:** Escape with a list open in a form closes the whole form, and the typed text is lost.
+- **Escape** with a list open closed the whole form. `SelectEscapeDirective` stops that: import it in every form with a
+  `mat-select`. Live since 2026-12-30.
 
 ## 2026-12-30 — Picture credits, and the critics of the books change
 

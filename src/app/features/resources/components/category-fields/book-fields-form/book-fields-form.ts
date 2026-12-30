@@ -16,6 +16,7 @@ import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
 import { BookType } from '../../../models/resource.model';
 import { URL_PATTERN } from '../../../../../shared/utils/patterns';
+import { SelectEscapeDirective } from '../../../../../shared/directives/select-escape.directive';
 import { LanguageService } from '../../../../../core/i18n/language.service';
 
 export interface BookFieldsValue {
@@ -25,7 +26,13 @@ export interface BookFieldsValue {
 
 @Component({
   selector: 'app-book-fields-form',
-  imports: [ReactiveFormsModule, MatFormFieldModule, MatInputModule, MatSelectModule],
+  imports: [
+    ReactiveFormsModule,
+    MatFormFieldModule,
+    MatInputModule,
+    MatSelectModule,
+    SelectEscapeDirective,
+  ],
   templateUrl: './book-fields-form.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [

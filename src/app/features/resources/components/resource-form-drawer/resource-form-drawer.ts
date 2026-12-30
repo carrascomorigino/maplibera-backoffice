@@ -48,6 +48,7 @@ import { GALLERY_IMAGE_DESCRIPTION_MAX_LENGTH } from '../../../../shared/utils/g
 import { SHORT_DESCRIPTION_MAX_LENGTH, TITLE_MAX_LENGTH } from '../../utils/field-limits';
 import { categoryLabel } from '../../utils/category-labels';
 import { BusyOverlay } from '../../../../shared/components/busy-overlay/busy-overlay';
+import { SelectEscapeDirective } from '../../../../shared/directives/select-escape.directive';
 import { LanguageService } from '../../../../core/i18n/language.service';
 
 /** Category-scoped shared (non-translated) field keys living inside `categoryFields`. Images and
@@ -88,6 +89,7 @@ const DEFAULT_CATEGORY_FIELDS: Record<ResourceCategory, Record<string, unknown>>
     MatFormFieldModule,
     MatInputModule,
     MatSelectModule,
+    SelectEscapeDirective,
     ImageGalleryInput,
     NutritionFieldsForm,
     RecipeFieldsForm,
