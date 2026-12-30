@@ -12,7 +12,22 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
-## 2026-12-30 — Picture credits, and the critics of the books change (not deployed)
+## 2026-12-30 — Books, vegan label and picture credits are live
+
+Owner OK on 2026-12-30, after the screens were checked on local data. Order done: backend revision
+`maplibera-backend-00020-tzd`, back office, release app on the owner's phone, `migrate.js --write` (87 documents, no
+notes), then `add-pictures.js --write`.
+
+- **5 pictures:** Dominion, Pignorant, Open Food Facts, Princess Mononoke, Pom Poko. The reason: these items had no
+  picture before credits were allowed. Sources and licenses are in `pictures.md` in the data script folder.
+- **Ghibli:** the site says "use freely within common sense". That is not a standard license. The owner accepted it.
+- **No label** on `silver-spoon` and `beastars` (owner): one eats the pig, the other is not about real animals.
+- **To undo:** first the pictures (`pictures-before-*.json`), then `restore.js run-2026-12-30T15-30-10-143Z.json --write`,
+  then the back office, then `update-traffic` to `maplibera-backend-00019-j5k`. `restore.js` also removes the pictures.
+- **Bug found on the screen:** the help text of the credit field covered the next field. Fixed before the deploy.
+- **Open:** Escape with a list open in a form closes the whole form, and the typed text is lost.
+
+## 2026-12-30 — Picture credits, and the critics of the books change
 
 Owner decision, 2026-12-30: pictures that need a credit are allowed now. This changes the decision of 2026-12-28 (only
 pictures with no credit): 5 items had no picture because of it. Each gallery picture can have `credit` (one text for
@@ -25,7 +40,7 @@ every language) and `creditUrl` (the page of the license). Both are optional.
   other ingredients than our text, so the text changed and it links to the written page. The ají de champiñones video
   lists no ingredients, so its text is general now.
 
-## 2026-12-30 — Books, recipes as links, vegan label, easier questions (not deployed)
+## 2026-12-30 — Books, recipes as links, vegan label, easier questions
 
 - New category Books with a type, new media types Recipe and E-book, and a vegan label with a proof link on every
   resource. The old category Recipes shows only while an item still has it, and nobody can add one.
