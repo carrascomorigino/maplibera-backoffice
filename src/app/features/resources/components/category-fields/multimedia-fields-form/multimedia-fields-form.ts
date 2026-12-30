@@ -16,6 +16,7 @@ import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
 import { MultimediaType } from '../../../models/resource.model';
 import { URL_PATTERN } from '../../../../../shared/utils/patterns';
+import { SelectEscapeDirective } from '../../../../../shared/directives/select-escape.directive';
 import { LanguageService } from '../../../../../core/i18n/language.service';
 
 export interface MultimediaFieldsValue {
@@ -25,7 +26,13 @@ export interface MultimediaFieldsValue {
 
 @Component({
   selector: 'app-multimedia-fields-form',
-  imports: [ReactiveFormsModule, MatFormFieldModule, MatInputModule, MatSelectModule],
+  imports: [
+    ReactiveFormsModule,
+    MatFormFieldModule,
+    MatInputModule,
+    MatSelectModule,
+    SelectEscapeDirective,
+  ],
   templateUrl: './multimedia-fields-form.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [
