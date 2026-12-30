@@ -31,6 +31,8 @@ export function toGalleryValues(
   return (images ?? []).map((image) => ({
     image: { kind: 'url', url: image.url },
     description: captionsByLanguage(image)[language],
+    credit: image.credit,
+    creditUrl: image.creditUrl,
     saved: image,
   }));
 }
@@ -56,6 +58,9 @@ export function toGalleryPayload(
           ...(await resolveImagePayload(row.image)),
           description,
           descriptions: description ? descriptions : undefined,
+          // Only what the form holds, never the stored credit: an editor must be able to clear it.
+          credit: row.credit?.trim() || undefined,
+          creditUrl: row.creditUrl?.trim() || undefined,
         };
       }),
   );

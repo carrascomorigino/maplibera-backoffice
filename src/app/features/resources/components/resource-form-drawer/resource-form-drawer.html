@@ -123,7 +123,33 @@
       }
     </mat-form-field>
 
+    <!-- The hint has several lines: "dynamic" gives it room. -->
+    <mat-form-field class="min-w-0" subscriptSizing="dynamic">
+      <mat-label>{{ language.t().resources.resourceForm.veganLabelLabel }}</mat-label>
+      <mat-select formControlName="veganLabel" data-testid="vegan-label-select">
+        <mat-option value="">{{ language.t().resources.veganLabels.none }}</mat-option>
+        <mat-option value="vegan">{{ language.t().resources.veganLabels.vegan }}</mat-option>
+        <mat-option value="vegan-friendly">{{
+          language.t().resources.veganLabels['vegan-friendly']
+        }}</mat-option>
+      </mat-select>
+      <mat-hint>{{ language.t().resources.resourceForm.veganLabelHint }}</mat-hint>
+    </mat-form-field>
+
+    @if (form.controls.veganLabel.value) {
+      <mat-form-field class="min-w-0">
+        <mat-label>{{ language.t().resources.resourceForm.veganSourceUrlLabel }}</mat-label>
+        <input matInput formControlName="veganSourceUrl" />
+        @if (form.controls.veganSourceUrl.hasError('pattern')) {
+          <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+        }
+      </mat-form-field>
+    }
+
     @switch (category()) {
+      @case ('books') {
+        <app-book-fields-form formControlName="categoryFields" />
+      }
       @case ('nutrition') {
         <app-nutrition-fields-form formControlName="categoryFields" />
       }

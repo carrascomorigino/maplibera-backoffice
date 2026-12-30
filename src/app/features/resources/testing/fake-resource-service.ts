@@ -53,10 +53,11 @@ export class FakeResourceService {
   readonly resourcesByCategory = computed<Record<ResourceCategory, Resource[]>>(() => {
     const groups: Record<ResourceCategory, Resource[]> = {
       nutrition: [],
-      recipes: [],
+      books: [],
       multimedia: [],
       apps: [],
       games: [],
+      recipes: [],
     };
     for (const resource of this.resources()) {
       groups[resource.category].push(resource);

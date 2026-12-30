@@ -199,6 +199,54 @@ describe('ResourceFormDrawer', () => {
     expect(updated.translations.en?.steps).toEqual(['Boil', 'Season']);
   });
 
+  describe('vegan label', () => {
+    const book = {
+      category: 'books',
+      slug: 'a-book',
+      bookType: 'recipes',
+      externalUrl: 'https://example.com/book',
+      images: [],
+      veganLabel: 'vegan',
+      veganSourceUrl: 'https://example.com/about',
+      translations: { en: { title: 'A book', shortDescription: 'Cooking' } },
+    } as unknown as Partial<Resource>;
+
+    function openBook() {
+      service.seed([makeResource(book)]);
+      const fixture = TestBed.createComponent(ResourceFormDrawer);
+      fixture.componentRef.setInput('resource', service.resources()[0]);
+      fixture.componentRef.setInput('category', 'books');
+      fixture.componentRef.setInput('targetLanguage', 'en');
+      fixture.detectChanges();
+      return fixture;
+    }
+
+    it('keeps the label, its proof and the type of the book on save', async () => {
+      const fixture = openBook();
+      buttons(fixture).save.click();
+      await settle();
+
+      expect(service.updateSharedFields.mock.calls[0][1]).toMatchObject({
+        bookType: 'recipes',
+        veganLabel: 'vegan',
+        veganSourceUrl: 'https://example.com/about',
+      });
+    });
+
+    it('drops the proof when the label is taken off', async () => {
+      const fixture = openBook();
+      fixture.componentInstance.form.controls.veganSourceUrl.setValue('not a link');
+      fixture.componentInstance.form.controls.veganLabel.setValue('');
+      fixture.detectChanges();
+      buttons(fixture).save.click();
+      await settle();
+
+      const sent = service.updateSharedFields.mock.calls[0][1];
+      expect(sent['veganLabel']).toBeNull();
+      expect(sent['veganSourceUrl']).toBeNull();
+    });
+  });
+
   describe('images gallery', () => {
     it('round-trips existing resource images into the gallery for editing', () => {
       const created = makeResource({

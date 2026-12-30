@@ -9,13 +9,20 @@ export interface GalleryCaptions {
   descriptions?: Partial<Record<ContentLanguage, string>>;
 }
 
+export interface GalleryCredit {
+  /** Who made it and its license. The same text in every language. */
+  credit?: string;
+  /** The page of the license. */
+  creditUrl?: string;
+}
+
 /** An image as the backend stores it. */
-export interface GalleryImage extends GalleryCaptions {
+export interface GalleryImage extends GalleryCaptions, GalleryCredit {
   url: string;
 }
 
 /** An image as the backend accepts it: an existing `url`, or an upload in `data`. */
-export interface GalleryImagePayload extends GalleryCaptions {
+export interface GalleryImagePayload extends GalleryCaptions, GalleryCredit {
   url?: string;
   data?: string;
 }

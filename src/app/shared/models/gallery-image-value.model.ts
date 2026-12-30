@@ -1,7 +1,7 @@
-import { GalleryImage } from './gallery-image.model';
+import { GalleryCredit, GalleryImage } from './gallery-image.model';
 import { ImageValue } from './image-value.model';
 
-export interface GalleryImageValue {
+export interface GalleryImageValue extends GalleryCredit {
   image?: ImageValue;
   /** The caption in the language of the form. */
   description?: string;

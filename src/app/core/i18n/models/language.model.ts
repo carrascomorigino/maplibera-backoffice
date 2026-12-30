@@ -74,6 +74,9 @@ export interface Translations {
     removeRowAria: string;
     imageCountLabel: (current: number, max: number) => string;
     otherCaptionHint: (caption: string) => string;
+    creditLabel: string;
+    creditHint: string;
+    creditUrlLabel: string;
   };
   busyOverlay: {
     label: string;
@@ -244,17 +247,20 @@ export interface Translations {
     resourcesList: {
       heading: string;
       addNutritionButton: string;
+      addBookButton: string;
       addRecipeButton: string;
       addMultimediaButton: string;
       addAppButton: string;
       addGameButton: string;
       filterAllLabel: string;
       filterNutritionLabel: string;
+      filterBooksLabel: string;
       filterRecipesLabel: string;
       filterMultimediaLabel: string;
       filterAppsLabel: string;
       filterGamesLabel: string;
       categoryHeadingNutrition: string;
+      categoryHeadingBooks: string;
       categoryHeadingRecipes: string;
       categoryHeadingMultimedia: string;
       categoryHeadingApps: string;
@@ -267,6 +273,11 @@ export interface Translations {
       moveToTopAriaLabel: (slug: string) => string;
       moveUpAriaLabel: (slug: string) => string;
       moveDownAriaLabel: (slug: string) => string;
+    };
+    veganLabels: {
+      none: string;
+      vegan: string;
+      'vegan-friendly': string;
     };
     resourceForm: {
       editHeading: (category: string) => string;
@@ -281,6 +292,9 @@ export interface Translations {
       addImageButton: string;
       imageDescriptionLabel: string;
       videoUrlLabel: string;
+      veganLabelLabel: string;
+      veganLabelHint: string;
+      veganSourceUrlLabel: string;
       saveButton: string;
       publishButton: string;
       cancelButton: string;
@@ -304,6 +318,16 @@ export interface Translations {
         ingredientsLabel: string;
         stepsLabel: string;
       };
+      books: {
+        bookTypeLabel: string;
+        bookTypeEthics: string;
+        bookTypeGuide: string;
+        bookTypeRecipes: string;
+        bookTypeHealth: string;
+        bookTypeChildren: string;
+        bookTypeStories: string;
+        externalUrlLabel: string;
+      };
       multimedia: {
         mediaTypeLabel: string;
         mediaTypeDocumentary: string;
@@ -312,6 +336,8 @@ export interface Translations {
         mediaTypeCartoon: string;
         mediaTypeBook: string;
         mediaTypePodcast: string;
+        mediaTypeRecipe: string;
+        mediaTypeEbook: string;
         externalUrlLabel: string;
         trailerUrlLabel: string;
       };

@@ -72,6 +72,14 @@
 >
   {{ translation()?.title }}
 </p>
+@if (resource().veganLabel; as label) {
+  <span
+    data-testid="vegan-label"
+    class="w-fit rounded-full bg-brand-100 px-2 py-1 text-xs font-medium text-brand-700"
+  >
+    {{ language.t().resources.veganLabels[label] }}
+  </span>
+}
 <p class="line-clamp-3 break-words text-sm text-ink-500">{{ translation()?.shortDescription }}</p>
 
 <app-language-tags

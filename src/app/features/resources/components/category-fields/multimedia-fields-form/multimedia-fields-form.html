@@ -14,12 +14,20 @@
       <mat-option value="cartoon">{{
         language.t().resources.categoryFields.multimedia.mediaTypeCartoon
       }}</mat-option>
-      <mat-option value="book">{{
-        language.t().resources.categoryFields.multimedia.mediaTypeBook
-      }}</mat-option>
       <mat-option value="podcast">{{
         language.t().resources.categoryFields.multimedia.mediaTypePodcast
       }}</mat-option>
+      <mat-option value="recipe">{{
+        language.t().resources.categoryFields.multimedia.mediaTypeRecipe
+      }}</mat-option>
+      <mat-option value="ebook">{{
+        language.t().resources.categoryFields.multimedia.mediaTypeEbook
+      }}</mat-option>
+      @if (isLegacyBook()) {
+        <mat-option value="book">{{
+          language.t().resources.categoryFields.multimedia.mediaTypeBook
+        }}</mat-option>
+      }
     </mat-select>
   </mat-form-field>
 

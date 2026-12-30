@@ -18,8 +18,14 @@ import {
 import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
+import { MatSelectModule } from '@angular/material/select';
 import { MatSnackBar } from '@angular/material/snack-bar';
-import { Resource, ResourceCategory, ResourceTranslation } from '../../models/resource.model';
+import {
+  Resource,
+  ResourceCategory,
+  ResourceTranslation,
+  VeganLabel,
+} from '../../models/resource.model';
 import {
   ContentLanguage,
   CONTENT_LANGUAGE_LABELS,
@@ -29,6 +35,7 @@ import { TranslationSuggestionService } from '../../../../shared/services/transl
 import { StaleTranslationSuggestionCache } from '../../../../shared/services/stale-translation-suggestion-cache.service';
 import { NutritionFieldsForm } from '../category-fields/nutrition-fields-form/nutrition-fields-form';
 import { RecipeFieldsForm } from '../category-fields/recipe-fields-form/recipe-fields-form';
+import { BookFieldsForm } from '../category-fields/book-fields-form/book-fields-form';
 import { MultimediaFieldsForm } from '../category-fields/multimedia-fields-form/multimedia-fields-form';
 import { AppFieldsForm } from '../category-fields/app-fields-form/app-fields-form';
 import { GameFieldsForm } from '../category-fields/game-fields-form/game-fields-form';
@@ -48,6 +55,7 @@ import { LanguageService } from '../../../../core/i18n/language.service';
 const SHARED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
   nutrition: ['sourceLinks', 'pdfUrls'],
   recipes: ['preparationMinutes'],
+  books: ['bookType', 'externalUrl'],
   multimedia: ['mediaType', 'externalUrl'],
   apps: ['appStoreUrl', 'playStoreUrl'],
   games: ['externalUrl', 'platforms'],
@@ -56,6 +64,7 @@ const SHARED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
 const TRANSLATED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
   nutrition: [],
   recipes: ['ingredients', 'steps'],
+  books: [],
   multimedia: [],
   apps: [],
   games: [],
@@ -64,6 +73,7 @@ const TRANSLATED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
 const DEFAULT_CATEGORY_FIELDS: Record<ResourceCategory, Record<string, unknown>> = {
   nutrition: { sourceLinks: [], pdfUrls: [] },
   recipes: { preparationMinutes: 0, ingredients: [], steps: [] },
+  books: { bookType: 'ethics', externalUrl: '' },
   multimedia: { mediaType: 'documentary', externalUrl: '' },
   apps: { appStoreUrl: '', playStoreUrl: '' },
   games: { externalUrl: '', platforms: [] },
@@ -77,9 +87,11 @@ const DEFAULT_CATEGORY_FIELDS: Record<ResourceCategory, Record<string, unknown>>
     MatButtonModule,
     MatFormFieldModule,
     MatInputModule,
+    MatSelectModule,
     ImageGalleryInput,
     NutritionFieldsForm,
     RecipeFieldsForm,
+    BookFieldsForm,
     MultimediaFieldsForm,
     AppFieldsForm,
     GameFieldsForm,
@@ -160,6 +172,11 @@ export class ResourceFormDrawer {
       nonNullable: true,
       validators: Validators.pattern(URL_PATTERN),
     }),
+    veganLabel: new FormControl<VeganLabel | ''>('', { nonNullable: true }),
+    veganSourceUrl: new FormControl('', {
+      nonNullable: true,
+      validators: Validators.pattern(URL_PATTERN),
+    }),
     categoryFields: new FormControl<Record<string, unknown>>({}, { nonNullable: true }),
   });
 
@@ -171,6 +188,12 @@ export class ResourceFormDrawer {
     });
     this.form.controls.slug.valueChanges.subscribe(() => {
       this.slugManuallyEdited.set(true);
+    });
+    // The proof field hides without a label: a bad link left in it would block the save.
+    this.form.controls.veganLabel.valueChanges.subscribe((label) => {
+      if (!label) {
+        this.form.controls.veganSourceUrl.setValue('');
+      }
     });
 
     effect(() => {
@@ -208,6 +231,8 @@ export class ResourceFormDrawer {
           shortDescription: (existing?.['shortDescription'] as string) ?? '',
           images: toGalleryValues(resource?.images, targetLanguage),
           videoUrl: (resource as unknown as { videoUrl?: string } | undefined)?.videoUrl ?? '',
+          veganLabel: resource?.veganLabel ?? '',
+          veganSourceUrl: resource?.veganSourceUrl ?? '',
           categoryFields: {
             ...DEFAULT_CATEGORY_FIELDS[category],
             ...sharedValues,
@@ -438,8 +463,16 @@ export class ResourceFormDrawer {
   }
 
   private async persist(): Promise<Resource> {
-    const { title, slug, shortDescription, images, videoUrl, categoryFields } =
-      this.form.getRawValue();
+    const {
+      title,
+      slug,
+      shortDescription,
+      images,
+      videoUrl,
+      veganLabel,
+      veganSourceUrl,
+      categoryFields,
+    } = this.form.getRawValue();
     const category = this.category();
     const sharedKeys = SHARED_FIELD_KEYS[category];
     const sharedFields: Record<string, unknown> = {};
@@ -456,8 +489,13 @@ export class ResourceFormDrawer {
     const imagesPayload = await toGalleryPayload(images, this.targetLanguage());
     sharedFields['images'] = imagesPayload;
     sharedFields['videoUrl'] = videoUrl || undefined;
-
     const existing = this.resource();
+    // On an update the server needs null to clear a label: an absent field stays as it is.
+    const none = existing ? null : undefined;
+    sharedFields['veganLabel'] = veganLabel || none;
+    // A proof with no label says nothing.
+    sharedFields['veganSourceUrl'] = (veganLabel && veganSourceUrl) || none;
+
     if (existing) {
       await this.resourceService.updateSharedFields(existing.id, sharedFields);
       return this.resourceService.saveTranslation(

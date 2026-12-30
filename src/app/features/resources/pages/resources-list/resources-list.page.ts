@@ -13,7 +13,12 @@ import { MatButtonToggleModule } from '@angular/material/button-toggle';
 import { MatDialog } from '@angular/material/dialog';
 import { MatDrawer, MatDrawerContainer, MatDrawerContent } from '@angular/material/sidenav';
 import { MatSnackBar } from '@angular/material/snack-bar';
-import { RESOURCE_CATEGORIES, Resource, ResourceCategory } from '../../models/resource.model';
+import {
+  CURRENT_CATEGORIES,
+  RESOURCE_CATEGORIES,
+  Resource,
+  ResourceCategory,
+} from '../../models/resource.model';
 import { ContentLanguage } from '../../../guide/models/content-language.model';
 import { ResourceService } from '../../services/resource.service';
 import { ResourceFormDrawer } from '../../components/resource-form-drawer/resource-form-drawer';
@@ -73,12 +78,19 @@ export class ResourcesListPage {
   private readonly injector = inject(Injector);
   protected readonly language = inject(LanguageService);
 
-  protected readonly categories = RESOURCE_CATEGORIES;
+  protected readonly addCategories = CURRENT_CATEGORIES;
   protected readonly resourcesByCategory = this.resourceService.resourcesByCategory;
+  /** The old category `recipes` shows only while an item still has it. */
+  protected readonly categories = computed(() =>
+    RESOURCE_CATEGORIES.filter(
+      (category) =>
+        CURRENT_CATEGORIES.includes(category) || this.resourcesByCategory()[category].length > 0,
+    ),
+  );
   protected readonly activeFilter = signal<ResourceCategory | 'all'>('all');
   protected readonly visibleCategories = computed<readonly ResourceCategory[]>(() => {
     const filter = this.activeFilter();
-    return filter === 'all' ? this.categories : [filter];
+    return filter === 'all' ? this.categories() : [filter];
   });
 
   protected readonly selectedIds = signal<ReadonlySet<string>>(new Set());
@@ -193,6 +205,8 @@ export class ResourcesListPage {
         return labels.addNutritionButton;
       case 'recipes':
         return labels.addRecipeButton;
+      case 'books':
+        return labels.addBookButton;
       case 'multimedia':
         return labels.addMultimediaButton;
       case 'apps':
@@ -209,6 +223,8 @@ export class ResourcesListPage {
         return labels.filterNutritionLabel;
       case 'recipes':
         return labels.filterRecipesLabel;
+      case 'books':
+        return labels.filterBooksLabel;
       case 'multimedia':
         return labels.filterMultimediaLabel;
       case 'apps':

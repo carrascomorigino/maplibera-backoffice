@@ -60,9 +60,26 @@ describe('MultimediaFieldsForm', () => {
       labels.mediaTypeMovie,
       labels.mediaTypeSeries,
       labels.mediaTypeCartoon,
-      labels.mediaTypeBook,
       labels.mediaTypePodcast,
+      labels.mediaTypeRecipe,
+      labels.mediaTypeEbook,
     ]);
+  });
+
+  it('still shows the type of an item that was saved as a book', async () => {
+    const fixture = createFixture();
+    fixture.componentInstance.control.setValue({
+      mediaType: 'book',
+      externalUrl: 'https://example.com/book',
+    });
+    fixture.detectChanges();
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    const labels = TestBed.inject(LanguageService).t().resources.categoryFields.multimedia;
+    expect(fixture.nativeElement.querySelector('mat-select').textContent).toContain(
+      labels.mediaTypeBook,
+    );
   });
 
   it('is invalid when the external URL is not a valid URL', () => {

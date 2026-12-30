@@ -12,6 +12,8 @@ export function categoryLabel(
       return labels.categoryHeadingNutrition;
     case 'recipes':
       return labels.categoryHeadingRecipes;
+    case 'books':
+      return labels.categoryHeadingBooks;
     case 'multimedia':
       return labels.categoryHeadingMultimedia;
     case 'apps':
