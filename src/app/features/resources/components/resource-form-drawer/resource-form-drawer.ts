@@ -16,6 +16,7 @@ import {
   Validators,
 } from '@angular/forms';
 import { MatButtonModule } from '@angular/material/button';
+import { MatCheckboxModule } from '@angular/material/checkbox';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
@@ -86,6 +87,7 @@ const DEFAULT_CATEGORY_FIELDS: Record<ResourceCategory, Record<string, unknown>>
     BusyOverlay,
     ReactiveFormsModule,
     MatButtonModule,
+    MatCheckboxModule,
     MatFormFieldModule,
     MatInputModule,
     MatSelectModule,
@@ -179,6 +181,7 @@ export class ResourceFormDrawer {
       nonNullable: true,
       validators: Validators.pattern(URL_PATTERN),
     }),
+    sensitiveContent: new FormControl(false, { nonNullable: true }),
     categoryFields: new FormControl<Record<string, unknown>>({}, { nonNullable: true }),
   });
 
@@ -235,6 +238,7 @@ export class ResourceFormDrawer {
           videoUrl: (resource as unknown as { videoUrl?: string } | undefined)?.videoUrl ?? '',
           veganLabel: resource?.veganLabel ?? '',
           veganSourceUrl: resource?.veganSourceUrl ?? '',
+          sensitiveContent: resource?.sensitiveContent ?? false,
           categoryFields: {
             ...DEFAULT_CATEGORY_FIELDS[category],
             ...sharedValues,
@@ -473,6 +477,7 @@ export class ResourceFormDrawer {
       videoUrl,
       veganLabel,
       veganSourceUrl,
+      sensitiveContent,
       categoryFields,
     } = this.form.getRawValue();
     const category = this.category();
@@ -497,6 +502,7 @@ export class ResourceFormDrawer {
     sharedFields['veganLabel'] = veganLabel || none;
     // A proof with no label says nothing.
     sharedFields['veganSourceUrl'] = (veganLabel && veganSourceUrl) || none;
+    sharedFields['sensitiveContent'] = sensitiveContent || none;
 
     if (existing) {
       await this.resourceService.updateSharedFields(existing.id, sharedFields);

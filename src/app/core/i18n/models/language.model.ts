@@ -274,6 +274,7 @@ export interface Translations {
       moveUpAriaLabel: (slug: string) => string;
       moveDownAriaLabel: (slug: string) => string;
     };
+    sensitiveContentLabel: string;
     veganLabels: {
       none: string;
       vegan: string;
@@ -295,6 +296,7 @@ export interface Translations {
       veganLabelLabel: string;
       veganLabelHint: string;
       veganSourceUrlLabel: string;
+      sensitiveContentHint: string;
       saveButton: string;
       publishButton: string;
       cancelButton: string;

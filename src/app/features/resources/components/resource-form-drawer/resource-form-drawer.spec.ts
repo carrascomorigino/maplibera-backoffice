@@ -247,6 +247,50 @@ describe('ResourceFormDrawer', () => {
     });
   });
 
+  describe('sensitive content', () => {
+    async function savedFlag(stored: boolean | undefined, toggle: boolean) {
+      service.seed([
+        makeResource({
+          category: 'games',
+          slug: 'a-game',
+          externalUrl: 'https://example.com/game',
+          platforms: [],
+          images: [],
+          sensitiveContent: stored,
+          translations: { en: { title: 'A game', shortDescription: 'Fun' } },
+        } as unknown as Partial<Resource>),
+      ]);
+      const fixture = TestBed.createComponent(ResourceFormDrawer);
+      fixture.componentRef.setInput('resource', service.resources()[0]);
+      fixture.componentRef.setInput('category', 'games');
+      fixture.componentRef.setInput('targetLanguage', 'en');
+      fixture.detectChanges();
+      if (toggle) {
+        (
+          fixture.nativeElement.querySelector(
+            '[data-testid="sensitive-content-checkbox"] input',
+          ) as HTMLInputElement
+        ).click();
+        fixture.detectChanges();
+      }
+      buttons(fixture).save.click();
+      await settle();
+      return service.updateSharedFields.mock.calls[0][1]['sensitiveContent'];
+    }
+
+    it('sends the flag when it is turned on', async () => {
+      expect(await savedFlag(undefined, true)).toBe(true);
+    });
+
+    it('keeps a stored flag on save', async () => {
+      expect(await savedFlag(true, false)).toBe(true);
+    });
+
+    it('sends null to clear the flag when it is turned off', async () => {
+      expect(await savedFlag(true, true)).toBeNull();
+    });
+  });
+
   describe('images gallery', () => {
     it('round-trips existing resource images into the gallery for editing', () => {
       const created = makeResource({

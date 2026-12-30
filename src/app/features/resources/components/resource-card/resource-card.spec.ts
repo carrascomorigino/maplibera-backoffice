@@ -71,6 +71,18 @@ describe('ResourceCard', () => {
     expect(img.src).toBe('https://example.com/soup.png');
   });
 
+  it('shows the sensitive content label only on an item that has the flag', () => {
+    const label = (resource: Resource) =>
+      createFixture(resource).nativeElement.querySelector(
+        '[data-testid="sensitive-content-label"]',
+      ) as HTMLElement | null;
+
+    expect(label(nutritionResource())).toBeNull();
+    expect(label({ ...nutritionResource(), sensitiveContent: true })?.textContent).toContain(
+      language.t().resources.sensitiveContentLabel,
+    );
+  });
+
   describe('move buttons', () => {
     function button(fixture: ReturnType<typeof createFixture>, name: string) {
       return fixture.nativeElement.querySelector(
@@ -107,8 +119,7 @@ describe('ResourceCard', () => {
 
     it('disables the moves that are not possible for the first and the last item', () => {
       const fixture = createFixture(nutritionResource());
-      const disabled = () =>
-        ['to-top', 'up', 'down'].map((name) => button(fixture, name).disabled);
+      const disabled = () => ['to-top', 'up', 'down'].map((name) => button(fixture, name).disabled);
 
       fixture.componentRef.setInput('isFirst', true);
       fixture.detectChanges();

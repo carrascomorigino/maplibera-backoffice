@@ -72,6 +72,15 @@
 >
   {{ translation()?.title }}
 </p>
+@if (resource().sensitiveContent) {
+  <span
+    data-testid="sensitive-content-label"
+    class="flex w-fit items-center gap-1 rounded-full bg-(--mat-sys-tertiary-container) px-2 py-1 text-xs font-medium text-(--mat-sys-on-tertiary-container)"
+  >
+    <mat-icon aria-hidden="true" class="!size-4 !text-base !leading-4">warning_amber</mat-icon>
+    {{ language.t().resources.sensitiveContentLabel }}
+  </span>
+}
 @if (resource().veganLabel; as label) {
   <span
     data-testid="vegan-label"
