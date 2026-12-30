@@ -12,6 +12,11 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-30 — "Contenido sensible" label
+
+A checkbox in the resource form sets `sensitiveContent`; the card shows a warning label in the theme's tertiary color.
+The description still says why. Release the backend first: the old one drops the flag in silence.
+
 ## 2026-12-30 — Books, vegan label and picture credits are live
 
 Owner OK on 2026-12-30, after the screens were checked on local data. Order done: backend revision

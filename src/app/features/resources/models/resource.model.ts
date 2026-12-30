@@ -27,6 +27,8 @@ interface ResourceBase {
   veganLabel?: VeganLabel;
   /** The page that shows why it has that label. */
   veganSourceUrl?: string;
+  /** The app warns the reader before the item is open. The description says why. */
+  sensitiveContent?: boolean;
   staleLanguages?: Partial<Record<ContentLanguage, ContentLanguage>>;
 }
 

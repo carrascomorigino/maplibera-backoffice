@@ -146,6 +146,19 @@
       </mat-form-field>
     }
 
+    <div class="flex flex-col">
+      <mat-checkbox
+        formControlName="sensitiveContent"
+        data-testid="sensitive-content-checkbox"
+        aria-describedby="sensitive-content-hint"
+      >
+        {{ language.t().resources.sensitiveContentLabel }}
+      </mat-checkbox>
+      <p id="sensitive-content-hint" class="px-4 text-xs text-ink-500">
+        {{ language.t().resources.resourceForm.sensitiveContentHint }}
+      </p>
+    </div>
+
     @switch (category()) {
       @case ('books') {
         <app-book-fields-form formControlName="categoryFields" />

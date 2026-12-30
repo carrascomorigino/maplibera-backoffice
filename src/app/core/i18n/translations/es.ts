@@ -289,6 +289,7 @@ export const es: Translations = {
       moveUpAriaLabel: (slug) => `Mover ${slug} hacia arriba`,
       moveDownAriaLabel: (slug) => `Mover ${slug} hacia abajo`,
     },
+    sensitiveContentLabel: 'Contenido sensible',
     veganLabels: {
       none: 'Sin etiqueta',
       vegan: 'Vegano',
@@ -311,6 +312,7 @@ export const es: Translations = {
       veganLabelHint:
         'Vegano: se presenta como vegano o está hecho para veganos. Vegan friendly: solo toca el tema o sirve de ayuda.',
       veganSourceUrlLabel: 'Enlace que lo demuestra',
+      sensitiveContentHint: 'La app muestra una advertencia. Explica el motivo en la descripción.',
       saveButton: 'Guardar',
       publishButton: 'Publicar',
       cancelButton: 'Cancelar',
