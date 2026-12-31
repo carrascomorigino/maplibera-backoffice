@@ -12,6 +12,26 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-31 — Film types, new texts and recipe pages are live
+
+Order done: backend revision `maplibera-backend-00023-hfl`, back office, release app on the owner's phone, then
+`migrate.js --write` (57 documents). The script, the undo and the sources are in
+`Documents/Development/maplibera-backups/2026-12-30-types-seals-bullfights/`.
+
+Owner decisions for the content:
+- **Vegan labels:** never say that reading the ingredients is enough. A certified product is always better, and nobody
+  is judged. "Auditoría" is right for V-Label and The Vegan Society; Certified Vegan reviews documents.
+- **Bullfights** are a problem of many countries, so that section has no country filter now.
+- An **international** organization does not speak of one country.
+- **Humans are one more animal species.** Write "los demás animales". Also in the guide sections since 2026-12-31: 40 sentences
+  in 15 sections. Fixed terms such as "origen animal" stay. Script and undo:
+  `Documents/Development/maplibera-backups/2026-12-31-humans-are-animals/`,
+  `restore.js run-2026-12-31T06-13-59-822Z.json --write`. This undo goes first, before the undo below.
+- **Recipes:** pages with many vegan recipes, not single ones. The 12 single recipes are in the trash.
+- **Hard documentaries:** nobody must watch them, but do not deny what happens.
+- **To undo:** `restore.js run-2026-12-31T05-34-26-780Z.json --write`, then the old revision `maplibera-backend-00022-b99`.
+- **Not confirmed:** the bullfight list is from June 2024, except Mexico and Colombia.
+
 ## 2026-12-30 — Short films, and animation as a mark
 
 Owner decision: the type of a multimedia item says the format (film, short, series) and a checkbox "Es animación" says
