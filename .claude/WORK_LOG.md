@@ -10,7 +10,11 @@ a non-obvious decision), add an entry at the top of the list below, in the same 
 ones. Keep entries short — link the PR/commit for the diff itself, and use the entry for the *why* and
 any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exploration.
 
-## 2026-12-31 — A link for each language of a resource (not live yet)
+## 2026-12-31 — A link for each language of a resource (live)
+
+**Live since 2026-12-31**, with the 11 works, the English of 6 guide topics and of 15 picture captions. Owner decision: only the sure links went
+in. 20 items with a doubt stay as before, so they show in both languages: `doubtful` in `changes.js` of the backup folder, and the "?" in
+`docs/language-links-2026-12-31.md`. Open question for them: does the automatic translation of YouTube count?
 
 The rule is in `CLAUDE.md` ("Which languages a resource shows in"). Books, multimedia and games have a link for each language
 (`LanguageLinksInput`), and an app has its languages. The card says in which translated languages the phone app hides it.

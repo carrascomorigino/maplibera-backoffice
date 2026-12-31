@@ -1,6 +1,6 @@
 # Links and languages: the list for the owner (2026-12-31)
 
-Not live yet. Made by `maplibera-backups/2026-12-31-language-links/make-list.js`. "?" = the proof is weak: look at it.
+Live since 2026-12-31, but only the sure ones: a row with "?" stays as it was before. Made by `maplibera-backups/2026-12-31-language-links/make-list.js`. "?" = the proof is weak: look at it.
 
 ## The 11 new works
 
