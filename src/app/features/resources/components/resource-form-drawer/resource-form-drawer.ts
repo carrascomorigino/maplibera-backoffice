@@ -58,7 +58,7 @@ const SHARED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
   nutrition: ['sourceLinks', 'pdfUrls'],
   recipes: ['preparationMinutes'],
   books: ['bookType', 'externalUrl'],
-  multimedia: ['mediaType', 'externalUrl'],
+  multimedia: ['mediaType', 'animated', 'externalUrl'],
   apps: ['appStoreUrl', 'playStoreUrl'],
   games: ['externalUrl', 'platforms'],
 };
@@ -76,7 +76,7 @@ const DEFAULT_CATEGORY_FIELDS: Record<ResourceCategory, Record<string, unknown>>
   nutrition: { sourceLinks: [], pdfUrls: [] },
   recipes: { preparationMinutes: 0, ingredients: [], steps: [] },
   books: { bookType: 'ethics', externalUrl: '' },
-  multimedia: { mediaType: 'documentary', externalUrl: '' },
+  multimedia: { mediaType: 'documentary', animated: false, externalUrl: '' },
   apps: { appStoreUrl: '', playStoreUrl: '' },
   games: { externalUrl: '', platforms: [] },
 };

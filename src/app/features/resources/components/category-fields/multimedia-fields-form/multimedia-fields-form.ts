@@ -1,4 +1,11 @@
-import { ChangeDetectionStrategy, Component, forwardRef, inject, signal } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  forwardRef,
+  inject,
+  signal,
+} from '@angular/core';
 import {
   AbstractControl,
   ControlValueAccessor,
@@ -11,6 +18,7 @@ import {
   Validator,
   Validators,
 } from '@angular/forms';
+import { MatCheckboxModule } from '@angular/material/checkbox';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
@@ -21,13 +29,18 @@ import { LanguageService } from '../../../../../core/i18n/language.service';
 
 export interface MultimediaFieldsValue {
   mediaType: MultimediaType;
+  animated?: boolean;
   externalUrl: string;
 }
+
+/** The types that can be animated. The checkbox shows only for these. */
+const ANIMATED_TYPES: readonly MultimediaType[] = ['movie', 'short', 'series'];
 
 @Component({
   selector: 'app-multimedia-fields-form',
   imports: [
     ReactiveFormsModule,
+    MatCheckboxModule,
     MatFormFieldModule,
     MatInputModule,
     MatSelectModule,
@@ -46,34 +59,42 @@ export interface MultimediaFieldsValue {
 })
 export class MultimediaFieldsForm implements ControlValueAccessor, Validator {
   protected readonly language = inject(LanguageService);
-  /** An item saved as a book before the category `books`: it keeps its type until someone changes it. */
-  protected readonly isLegacyBook = signal(false);
+  /** An item saved with a type that new items cannot have: it keeps it until someone changes it. */
+  protected readonly legacyType = signal<'book' | 'cartoon' | undefined>(undefined);
 
   readonly form = new FormGroup({
     mediaType: new FormControl<MultimediaType>('documentary', {
       nonNullable: true,
       validators: Validators.required,
     }),
+    animated: new FormControl(false, { nonNullable: true }),
     externalUrl: new FormControl('', {
       nonNullable: true,
       validators: [Validators.required, Validators.pattern(URL_PATTERN)],
     }),
   });
 
+  private readonly mediaType = signal<MultimediaType>('documentary');
+  protected readonly canBeAnimated = computed(() => ANIMATED_TYPES.includes(this.mediaType()));
+
   private onChange: (value: MultimediaFieldsValue) => void = () => {};
   private onTouched: () => void = () => {};
   private onValidatorChange: () => void = () => {};
 
   constructor() {
-    this.form.valueChanges.subscribe(() => this.onChange(this.form.getRawValue()));
+    this.form.controls.mediaType.valueChanges.subscribe((type) => this.mediaType.set(type));
+    this.form.valueChanges.subscribe(() => this.onChange(this.value()));
     this.form.statusChanges.subscribe(() => this.onValidatorChange());
   }
 
   writeValue(value: MultimediaFieldsValue | undefined): void {
-    this.isLegacyBook.set(value?.mediaType === 'book');
+    const type = value?.mediaType ?? 'documentary';
+    this.legacyType.set(type === 'book' || type === 'cartoon' ? type : undefined);
+    this.mediaType.set(type);
     this.form.reset(
       {
-        mediaType: value?.mediaType ?? 'documentary',
+        mediaType: type,
+        animated: value?.animated ?? false,
         externalUrl: value?.externalUrl ?? '',
       },
       { emitEvent: false },
@@ -106,5 +127,11 @@ export class MultimediaFieldsForm implements ControlValueAccessor, Validator {
 
   onBlur(): void {
     this.onTouched();
+  }
+
+  /** The mark of a hidden checkbox does not go out: a podcast is not animated. */
+  private value(): MultimediaFieldsValue {
+    const value = this.form.getRawValue();
+    return { ...value, animated: value.animated && ANIMATED_TYPES.includes(value.mediaType) };
   }
 }

@@ -425,6 +425,7 @@ describe('ResourceFormDrawer', () => {
       component.form.controls.shortDescription.setValue('A documentary');
       component.form.controls.categoryFields.setValue({
         mediaType: 'movie',
+        animated: true,
         externalUrl: 'https://example.com/watch',
       });
       component.form.controls.videoUrl.setValue('https://example.com/trailer');
@@ -434,6 +435,7 @@ describe('ResourceFormDrawer', () => {
 
       const updated = service.resources()[0] as MultimediaResource;
       expect(updated.mediaType).toBe('movie');
+      expect(updated.animated).toBe(true);
       expect(updated.videoUrl).toBe('https://example.com/trailer');
     });
   });

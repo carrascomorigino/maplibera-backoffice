@@ -8,11 +8,11 @@
       <mat-option value="movie">{{
         language.t().resources.categoryFields.multimedia.mediaTypeMovie
       }}</mat-option>
+      <mat-option value="short">{{
+        language.t().resources.categoryFields.multimedia.mediaTypeShort
+      }}</mat-option>
       <mat-option value="series">{{
         language.t().resources.categoryFields.multimedia.mediaTypeSeries
-      }}</mat-option>
-      <mat-option value="cartoon">{{
-        language.t().resources.categoryFields.multimedia.mediaTypeCartoon
       }}</mat-option>
       <mat-option value="podcast">{{
         language.t().resources.categoryFields.multimedia.mediaTypePodcast
@@ -23,13 +23,24 @@
       <mat-option value="ebook">{{
         language.t().resources.categoryFields.multimedia.mediaTypeEbook
       }}</mat-option>
-      @if (isLegacyBook()) {
+      @if (legacyType() === 'cartoon') {
+        <mat-option value="cartoon">{{
+          language.t().resources.categoryFields.multimedia.mediaTypeCartoon
+        }}</mat-option>
+      }
+      @if (legacyType() === 'book') {
         <mat-option value="book">{{
           language.t().resources.categoryFields.multimedia.mediaTypeBook
         }}</mat-option>
       }
     </mat-select>
   </mat-form-field>
+
+  @if (canBeAnimated()) {
+    <mat-checkbox formControlName="animated" data-testid="animated-checkbox" (blur)="onBlur()">
+      {{ language.t().resources.categoryFields.multimedia.animatedLabel }}
+    </mat-checkbox>
+  }
 
   <mat-form-field class="min-w-0">
     <mat-label>{{ language.t().resources.categoryFields.multimedia.externalUrlLabel }}</mat-label>

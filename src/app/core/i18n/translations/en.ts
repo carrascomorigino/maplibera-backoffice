@@ -348,6 +348,8 @@ export const en: Translations = {
         mediaTypeLabel: 'Type',
         mediaTypeDocumentary: 'Documentary',
         mediaTypeMovie: 'Film',
+        mediaTypeShort: 'Short film',
+        animatedLabel: 'It is animated',
         mediaTypeSeries: 'Series',
         mediaTypeCartoon: 'Cartoon',
         mediaTypeBook: 'Book',

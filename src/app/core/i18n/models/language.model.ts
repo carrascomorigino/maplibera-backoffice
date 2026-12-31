@@ -334,6 +334,8 @@ export interface Translations {
         mediaTypeLabel: string;
         mediaTypeDocumentary: string;
         mediaTypeMovie: string;
+        mediaTypeShort: string;
+        animatedLabel: string;
         mediaTypeSeries: string;
         mediaTypeCartoon: string;
         mediaTypeBook: string;
