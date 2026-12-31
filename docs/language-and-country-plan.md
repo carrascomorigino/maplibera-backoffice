@@ -1,6 +1,6 @@
 # Language and country rules: request and state (2026-12-31)
 
-The 5 rules and the 11 works are live since 2026-12-31. The 20 items with a doubt are open. Apps: this back office, `NodeJS/maplibera-backend`, `React Native/maplibera`.
+The 5 rules and the 11 works are live since 2026-12-31. The 20 items with a doubt are decided and live too (19 changed, Santa Fiesta stays). Apps: this back office, `NodeJS/maplibera-backend`, `React Native/maplibera`.
 
 ## What the owner asked
 
