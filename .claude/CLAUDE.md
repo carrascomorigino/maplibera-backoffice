@@ -59,7 +59,8 @@ same link in two languages is fine when it serves both.
 
 - **Books:** there is an edition in that language, and the link goes to that edition. A shop page that the browser translates
   does not count.
-- **Films, series, videos:** there is audio or subtitles in that language.
+- **Films, series, videos:** there is audio or subtitles in that language. The automatic subtitles, translation or dub of
+  YouTube count (owner, 2026-12-31): if there is a way to see it in a language, add that language.
 - **Podcasts:** the audio or a transcript is in that language.
 - **Apps and games:** the app or the game has that language.
 - **Nutrition texts and web pages** (the page itself is the content, such as recipes): the page is in that language, or the

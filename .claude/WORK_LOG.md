@@ -14,7 +14,8 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 **Live since 2026-12-31**, with the 11 works, the English of 6 guide topics and of 15 picture captions. Owner decision: only the sure links went
 in. 20 items with a doubt stay as before, so they show in both languages: `doubtful` in `changes.js` of the backup folder, and the "?" in
-`docs/language-links-2026-12-31.md`. Open question for them: does the automatic translation of YouTube count?
+`docs/language-links-2026-12-31.md`. **Done later that day:** the automatic translation counts; 19 of the 20 are
+live with their links (`maplibera-backups/2026-12-31-doubt-links`), and Santa Fiesta stays.
 
 The rule is in `CLAUDE.md` ("Which languages a resource shows in"). Books, multimedia and games have a link for each language
 (`LanguageLinksInput`), and an app has its languages. The card says in which translated languages the phone app hides it.

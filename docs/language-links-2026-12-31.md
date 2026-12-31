@@ -1,6 +1,6 @@
 # Links and languages: the list for the owner (2026-12-31)
 
-Live since 2026-12-31, but only the sure ones: a row with "?" stays as it was before. Made by `maplibera-backups/2026-12-31-language-links/make-list.js`. "?" = the proof is weak: look at it.
+Live since 2026-12-31, but only the sure ones: the rows with a doubt were decided later the same day (see below). Made by `maplibera-backups/2026-12-31-language-links/make-list.js`. "?" = the proof is weak: look at it.
 
 ## The 11 new works
 
@@ -63,6 +63,20 @@ Their texts:
   - ES: El etólogo (estudia la conducta animal) Jonathan Balcombe muestra que los peces sienten, piensan y se relacionan entre ellos. Ayuda a verlos como individuos.
   - EN (What a Fish Knows): Jonathan Balcombe, who studies animal behaviour, shows that fish feel, think and have social lives. It helps you see them as individuals.
 
+## The 20 items with a doubt (decided by the owner, live since 2026-12-31)
+
+This section replaces "With a doubt" below. Written by `maplibera-backups/2026-12-31-doubt-links/apply-doubts.js` (19 items).
+
+- YouTube automatic translation and dub count. A Prime Video AI voice (beta) counts too (Blackfish, US only).
+- Hidden in Spanish: Nadia, Sentient, VegVisor, VGN Social. Hidden in English: Empatía, Matadero, Todo Vegan.
+- Paused: Carnage (the BBC does not offer it now).
+- Santa Fiesta did not change: English is not proven. The owner can play one minute of it.
+- A Carne é Fraca: the official Instituto Nina Rosa playlists with Spanish and English subtitles; Portuguese keeps the old link.
+- Weak proof: Pignorant in Spanish (JustWatch data, not played); VegVisor and VGN Social as English only (check on a phone).
+- Region: Filmin is Spain only (Empatía ES, Kimba ES). United States store or service: Blackfish ES and EN, Nadia EN, Olé EN, Sentient EN.
+- Texts that changed: Blackfish (es) says the AI voice; Pignorant (es) says Spanish subtitles; A Carne é Fraca (es, en) says subtitles;
+  The Dying Trade (es) says the automatic dub; El precio de un recuerdo amazónico (en) says the automatic subtitles.
+
 ## Live resources that disappear
 
 The sure ones:
@@ -99,35 +113,35 @@ With a doubt. With "sure ones only" these stay as they are today:
 | Veganismo | [open](https://www.marcialpons.es/libros/veganismo/9788412683592/) | **no** | Publisher site https://www.litera-libros.com/ not opened (no response) |
 | ¿Y el veganismo, qué? | [open](https://podcasts.apple.com/us/podcast/id1881037998) | **no** |  |
 | Zoópolis, una revolución animalista | [open](https://erratanaturae.com/product/zoopolis-una-revolucion-animalista/) | [open](https://global.oup.com/academic/product/zoopolis-9780199673018) | OUP page opens in a browser; curl gets an empty 202 |
-| A Carne é Fraca (La carne es débil) ? | **no** | **no** | Portuguese only at the present link. The Spanish-subtitled upload is by a third party; the owner can decide. institutoninarosa.org.br answered HTTP 403. |
+| A Carne é Fraca (La carne es débil) | [open](https://www.youtube.com/playlist?list=PLD614444B253E39A2) | [open](https://www.youtube.com/playlist?list=PLF8541B2744FCA4D9) | Decided and live, see "The 20 items with a doubt". |
 | Babe, el puerquito valiente | [open](https://tv.apple.com/pe/movie/babe-el-puerquito-valiente/umc.cmc.2f9aiwdhwb610cgsyj2mfrzfi) | [open](https://tv.apple.com/us/movie/babe/umc.cmc.2f9aiwdhwb610cgsyj2mfrzfi) | The Mexico page (present link) also has Spanish audio only. |
-| Blackfish ? | **no** | [open](https://tv.apple.com/us/movie/blackfish/umc.cmc.6d6hof760zepawofq0xkao3cl) | Present link magpictures.com/blackfish only forwards to blackfishfilm.com. filmin.es/pelicula/blackfish opens but shows no languages. Full Spanish copies on YouTube are unofficial. A web search summary reports automatic Spanish subtitles on some Prime Video page; automatic, not counted. |
+| Blackfish | [open](https://www.amazon.com/gp/video/detail/B00G4I0DNG) | [open](https://tv.apple.com/us/movie/blackfish/umc.cmc.6d6hof760zepawofq0xkao3cl) | Decided and live, see "The 20 items with a doubt". |
 | BoJack Horseman: Chickens (temporada 2, episodio 5) | [open](https://www.netflix.com/title/70300800) | [open](https://www.netflix.com/title/70300800) | Checked for Peru only (Netflix redirects to the Peru page).  Link opens the series page, not the episode. |
-| Chimp Crazy ? | [open](https://www.hbomax.com/pe/es/show/026bb0da-933f-4111-9a30-234d5b0f392d) | [open](https://www.hbomax.com/show/026bb0da-933f-4111-9a30-234d5b0f392d) | Spanish audio not proven on an opened page. Prime Video shows the show as unavailable from here. |
+| Chimp Crazy | [open](https://www.hbomax.com/pe/es/show/026bb0da-933f-4111-9a30-234d5b0f392d) | [open](https://www.hbomax.com/show/026bb0da-933f-4111-9a30-234d5b0f392d) | Decided and live, see "The 20 items with a doubt". |
 | Cowspiracy: el secreto de la sostenibilidad | [open](https://www.netflix.com/title/80033772) | [open](https://www.netflix.com/title/80033772) | Checked for Peru only (Netflix redirects to the Peru page).  |
 | Dominion | [open](https://www.youtube.com/watch?v=QlaiMB3dobA) | [open](https://www.dominionmovement.com/watch) | YouTube asks to sign in to confirm age. Subtitle files in Spanish also at /subtitles. |
-| Earthlings (Terrícolas) ? | **no** | [open](https://www.youtube.com/watch?v=3XrY2TP0ZyU) | The present Spanish text relies on YouTube auto-translation, which does not count. Third-party Spanish uploads exist (not used). A library record (web search only) says the DVD has Spanish subtitles. |
+| Earthlings (Terrícolas) | [open](https://www.youtube.com/watch?v=3XrY2TP0ZyU) | [open](https://www.youtube.com/watch?v=3XrY2TP0ZyU) | Decided and live, see "The 20 items with a doubt". |
 | El incidente Darwin (Darwin Jihen) | [open](https://www.primevideo.com/detail/The-Darwin-Incident/0G5HKRN0W1F71INMKBJEJ3UJDL) | [open](https://www.primevideo.com/detail/The-Darwin-Incident/0G5HKRN0W1F71INMKBJEJ3UJDL) | Availability by country not checked. |
-| El precio de un recuerdo amazónico ? | [open](https://www.youtube.com/watch?v=6rOLmmx_RIE) | **no** | The English title on YouTube is only a title translation. |
-| Empatía ? | [open](https://www.filmin.es/pelicula/empatia-2017) | **no** | Filmin is a Spain service; Latin America not checked. Official rental link is dead. Present link is a 2017 news article. |
+| El precio de un recuerdo amazónico | [open](https://www.youtube.com/watch?v=6rOLmmx_RIE) | [open](https://www.youtube.com/watch?v=6rOLmmx_RIE) | Decided and live, see "The 20 items with a doubt". |
+| Empatía | [open](https://www.filmin.es/pelicula/empatia-2017) | **no** | Decided and live, see "The 20 items with a doubt". |
 | Gunda | [open](https://www.filmin.es/pelicula/gunda) | [open](https://tv.apple.com/us/movie/gunda/umc.cmc.6qm3lmiek1mvla9c400e9aljb) | Filmin is Spain only; Apple TV Peru and Spain pages answer 404. No Latin America watch page found. |
 | Henrietta Finds a Nest | [open](https://www.youtube.com/watch?v=u9x9RIhRtHI) | [open](https://www.youtube.com/watch?v=hlWNSaInMKU) | A film with no dialogue counts for both languages. No Spanish subtitles seen; on-screen titles are in English. |
-| Kimba, el león blanco (Jungle Emperor) ? | [open](https://www.filmin.es/serie/kimba-el-leon-blanco) | [open](https://www.primevideo.com/detail/0HMQXBWZO1Q2TYOSJOLE73YCI5) | Filmin is Spain only; Prime offer is through a channel and region not checked. Present tezukaosamu.net link is an info page, not a place to watch. |
+| Kimba, el león blanco (Jungle Emperor) | [open](https://www.filmin.es/serie/kimba-el-leon-blanco) | [open](https://www.retrocrush.tv/watch/DMR00008465/go-white-lion) | Decided and live, see "The 20 items with a doubt". |
 | La princesa Mononoke | [open](https://www.netflix.com/title/28630857) | [open](https://tv.apple.com/us/movie/la-princesa-mononoke/umc.cmc.5sqttudjos4b07rysh0mlc0fl) | The Netflix link also has English in Peru, but Netflix US does not carry it (web search). |
 | La telaraña de Charlotte | [open](https://tv.apple.com/pe/movie/la-telarana-de-charlotte/umc.cmc.53eklh0aphvssib15c5h6a5i) | [open](https://tv.apple.com/us/movie/charlottes-web/umc.cmc.53eklh0aphvssib15c5h6a5i) | The Colombia page (present link) also has Spanish subtitles. |
-| Los Simpson: Lisa la vegetariana (temporada 7, episodio 5) ? | [open](https://www.disneyplus.com/es-mx/browse/entity-cac75c8f-a9e2-4d95-ac73-1cf1cc7b9568) | [open](https://www.disneyplus.com/browse/entity-cac75c8f-a9e2-4d95-ac73-1cf1cc7b9568) | Series page, not the episode (season 7, episode 5). Present link is only a collection guide. |
+| Los Simpson: Lisa la vegetariana (temporada 7, episodio 5) | [open](https://www.disneyplus.com/es-mx/browse/entity-cac75c8f-a9e2-4d95-ac73-1cf1cc7b9568) | [open](https://www.disneyplus.com/browse/entity-cac75c8f-a9e2-4d95-ac73-1cf1cc7b9568) | Decided and live, see "The 20 items with a doubt". |
 | MAN | [open](https://www.youtube.com/watch?v=WfGMYdalClU) | [open](https://www.youtube.com/watch?v=WfGMYdalClU) |  |
-| Matadero. Lo que la industria cárnica esconde ? | [open](https://www.youtube.com/watch?v=gY0vCambWRA) | **no** | Age-gated: caption tracks cannot be read without sign-in, so English subtitles are unknown. |
-| Nadia: el secreto del agua azul ? | **no** | [open](https://tv.apple.com/us/show/nadia-the-secret-of-blue-water/umc.cmc.38ivx563kkodjuzhc8ldocsow) | Present gkids.com/films/ link forwards to gkids.com/series/. |
+| Matadero. Lo que la industria cárnica esconde | [open](https://www.youtube.com/watch?v=gY0vCambWRA) | **no** | Decided and live, see "The 20 items with a doubt". |
+| Nadia: el secreto del agua azul | **no** | [open](https://tv.apple.com/us/show/nadia-the-secret-of-blue-water/umc.cmc.38ivx563kkodjuzhc8ldocsow) | Decided and live, see "The 20 items with a doubt". |
 | Okja | [open](https://www.netflix.com/title/80091936) | [open](https://www.netflix.com/title/80091936) | Checked for Peru only (Netflix redirects to the Peru page).  |
-| Olé: el viaje de Ferdinand ? | [open](https://www.disneyplus.com/es-mx/browse/entity-c2460089-09ad-42ba-87f5-67a7b93d2046) | [open](https://tv.apple.com/us/movie/ole-el-viaje-de-ferdinand/umc.cmc.52ok5fgzlftre3ug6glre6df9) | Disney+ page does not list languages. The Apple US link also has Spanish audio, but it is the US store. |
-| Pignorant ? | **no** | [open](https://pignorantfilm.com/watch) | Tubi redirects to a not-available-in-Europe page; the Amazon US page answered 404. Spanish subtitles on those services not checked. |
+| Olé: el viaje de Ferdinand | [open](https://www.disneyplus.com/es-mx/browse/entity-c2460089-09ad-42ba-87f5-67a7b93d2046) | [open](https://tv.apple.com/us/movie/ole-el-viaje-de-ferdinand/umc.cmc.52ok5fgzlftre3ug6glre6df9) | Decided and live, see "The 20 items with a doubt". |
+| Pignorant | [open](https://www.justwatch.com/pe/pelicula/pignorant) | [open](https://pignorantfilm.com/watch) | Decided and live, see "The 20 items with a doubt". |
 | Pollitos en fuga: el origen de los nuggets | [open](https://www.netflix.com/title/81223025) | [open](https://www.netflix.com/title/81223025) | Checked for Peru only (Netflix redirects to the Peru page).  |
 | Pom Poko | [open](https://www.netflix.com/title/70035036) | [open](https://tv.apple.com/us/movie/pom-poko/umc.cmc.58mi6echhbaozyx8pbxgmxkde) | The Netflix link also has English in Peru. |
 | Santa Fiesta ? | [open](https://www.youtube.com/watch?v=q-8zQjnr6_U) | [open](https://www.youtube.com/watch?v=q-8zQjnr6_U) | Sources disagree: JustWatch and Sitges list Spanish as language (web search). Play it once to check for speech. |
 | Save Ralph | [open](https://www.youtube.com/watch?v=cmlITg5xIb0) | [open](https://www.youtube.com/watch?v=G393z8s8nFY) |  |
-| Sentient ? | **no** | [open](https://www.docplay.com/shows/sentient) | DocPlay is for Australia and New Zealand. Present madman.com.au page is a cinema page. |
-| The Dying Trade ? | **no** | [open](https://www.youtube.com/watch?v=3qb-9Q0YhVA) | Auto-dub only: the owner can decide if it counts. |
+| Sentient | **no** | [open](https://www.amazon.com/gp/video/detail/amzn1.dv.gti.b9fb450f-040e-4bf0-8aea-20b2aed1b4a1) | Decided and live, see "The 20 items with a doubt". |
+| The Dying Trade | [open](https://www.youtube.com/watch?v=3qb-9Q0YhVA) | [open](https://www.youtube.com/watch?v=3qb-9Q0YhVA) | Decided and live, see "The 20 items with a doubt". |
 | Carnage | paused | paused | Present link does not play. The YouTube link https://www.youtube.com/watch?v=6dXG0_yr7HE is a 30-second clip. Do not use Apple TV id umc.cmc.2hr51imv5xwzdky4esx1ukml5: it is a different film (Un dios salvaje). |
 
 ## Apps
@@ -141,17 +155,17 @@ With a doubt. With "sure ones only" these stay as they are today:
 | Cruelty Cutter: escanea y reclama | **no** | yes |
 | HappyCow: lugares con comida vegana | yes | yes |
 | Is It Vegan?: escáner de ingredientes | **no** | yes |
-| NAE: calzado vegano ? | yes | yes |
+| NAE: calzado vegano | yes | yes |
 | Open Food Facts: base abierta de alimentos | yes | yes |
 | PETA: activismo por los animales | yes | yes |
-| Todo Vegan: productos con sello V-Label ? | yes | **no** |
+| Todo Vegan: productos con sello V-Label | yes | **no** |
 | Vegamecum: recetas veganas | yes | yes |
 | Vegan Map: comida vegana cerca de ti | yes | yes |
 | Veganicapp: escáner vegano | yes | yes |
 | Vegano en 21 Días | yes | yes |
 | VeGuide: empieza en el veganismo | **no** | yes |
-| VegVisor: escáner vegano ? | **no** | yes |
-| VGN Social: comunidad vegana ? | **no** | yes |
+| VegVisor: escáner vegano | **no** | yes |
+| VGN Social: comunidad vegana | **no** | yes |
 
 ## English texts that change, because the link is another one
 
@@ -164,8 +178,8 @@ With a doubt. With "sure ones only" these stay as they are today:
 - Un paso adelante en defensa de los animales (en): "Book in Spanish by Oscar Horta." → "Book by Oscar Horta."
 - Un paso adelante en defensa de los animales (en): "Also offered as open access." → removed
 - Recetas de Veganuary (en): "In Spanish." → removed
-- Earthlings (Terrícolas) (en): ", in English; YouTube can show automatically translated Spanish subtitles." → ", in English."
-- Sentient (en): "Released in Australian cinemas." → "On DocPlay, for Australia and New Zealand."
+- Earthlings (Terrícolas) (en): ", in English; YouTube can show automatically translated Spanish subtitles." → ", in English." (NOT live: the owner kept the old text)
+- Sentient (en): "Released in Australian cinemas." → "On DocPlay, for Australia and New Zealand." (NOT live: the owner kept the old text)
 
 ## Picture captions that get English (15)
 
