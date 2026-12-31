@@ -58,29 +58,80 @@ describe('MultimediaFieldsForm', () => {
     expect(options).toEqual([
       labels.mediaTypeDocumentary,
       labels.mediaTypeMovie,
+      labels.mediaTypeShort,
       labels.mediaTypeSeries,
-      labels.mediaTypeCartoon,
       labels.mediaTypePodcast,
       labels.mediaTypeRecipe,
       labels.mediaTypeEbook,
     ]);
   });
 
-  it('still shows the type of an item that was saved as a book', async () => {
+  it('lets a film, a short or a series be animated, and no other type', () => {
+    const fixture = createFixture();
+    const checkbox = () =>
+      fixture.nativeElement.querySelector(
+        '[data-testid="animated-checkbox"] input',
+      ) as HTMLInputElement | null;
+    const setType = (mediaType: MultimediaFieldsValue['mediaType'], animated?: boolean) => {
+      fixture.componentInstance.control.setValue({
+        mediaType,
+        animated,
+        externalUrl: 'https://example.com/film',
+      });
+      fixture.detectChanges();
+    };
+
+    setType('podcast');
+    expect(checkbox()).toBeNull();
+    for (const type of ['movie', 'short', 'series'] as const) {
+      setType(type, true);
+      expect(checkbox()?.checked).toBe(true);
+    }
+    setType('short');
+    checkbox()?.click();
+    expect(fixture.componentInstance.control.value.animated).toBe(true);
+  });
+
+  it('takes the animated mark off when the type cannot have it', async () => {
     const fixture = createFixture();
     fixture.componentInstance.control.setValue({
-      mediaType: 'book',
-      externalUrl: 'https://example.com/book',
+      mediaType: 'movie',
+      animated: true,
+      externalUrl: 'https://example.com/film',
     });
     fixture.detectChanges();
+
+    (fixture.nativeElement.querySelector('.mat-mdc-select-trigger') as HTMLElement).click();
+    fixture.detectChanges();
     await fixture.whenStable();
+    (document.querySelector('mat-option') as HTMLElement).click();
     fixture.detectChanges();
 
-    const labels = TestBed.inject(LanguageService).t().resources.categoryFields.multimedia;
-    expect(fixture.nativeElement.querySelector('mat-select').textContent).toContain(
-      labels.mediaTypeBook,
-    );
+    expect(fixture.componentInstance.control.value).toMatchObject({
+      mediaType: 'documentary',
+      animated: false,
+    });
   });
+
+  it.each([
+    ['book', 'mediaTypeBook'],
+    ['cartoon', 'mediaTypeCartoon'],
+  ] as const)(
+    'still shows the old type of an item that was saved as a %s',
+    async (mediaType, word) => {
+      const fixture = createFixture();
+      fixture.componentInstance.control.setValue({
+        mediaType,
+        externalUrl: 'https://example.com/book',
+      });
+      fixture.detectChanges();
+      await fixture.whenStable();
+      fixture.detectChanges();
+
+      const labels = TestBed.inject(LanguageService).t().resources.categoryFields.multimedia;
+      expect(fixture.nativeElement.querySelector('mat-select').textContent).toContain(labels[word]);
+    },
+  );
 
   it('is invalid when the external URL is not a valid URL', () => {
     const fixture = createFixture();

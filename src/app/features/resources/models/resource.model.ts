@@ -4,9 +4,18 @@ import { ContentLanguage } from '../../guide/models/content-language.model';
 /** `recipes` is legacy: a recipe is now a `multimedia` item of type `recipe`. Old ones can still be edited. */
 export type ResourceCategory = 'nutrition' | 'books' | 'multimedia' | 'apps' | 'games' | 'recipes';
 export type ResourceStatus = 'draft' | 'published' | 'paused';
-/** `book` is legacy: printed books are now the category `books`. */
+/** `book` is legacy: printed books are now the category `books`. `cartoon` is legacy too: it is now a film, a
+ * short or a series that is `animated`. */
 export type MultimediaType =
-  'documentary' | 'movie' | 'series' | 'cartoon' | 'podcast' | 'recipe' | 'ebook' | 'book';
+  | 'documentary'
+  | 'movie'
+  | 'short'
+  | 'series'
+  | 'podcast'
+  | 'recipe'
+  | 'ebook'
+  | 'cartoon'
+  | 'book';
 export type BookType = 'ethics' | 'guide' | 'recipes' | 'health' | 'children' | 'stories';
 /** `vegan`: it presents itself as vegan or is made for vegans. `vegan-friendly`: it only touches the
  * subject, or is useful to a vegan. */
@@ -86,6 +95,8 @@ export interface MultimediaTranslation {
 export interface MultimediaResource extends ResourceBase {
   category: 'multimedia';
   mediaType: MultimediaType;
+  /** A film, short or series made with drawings, computer images or puppets. */
+  animated?: boolean;
   externalUrl: string;
   /** Absent on documents saved before the multi-image gallery was introduced. */
   images?: GalleryImage[];

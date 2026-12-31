@@ -351,6 +351,8 @@ export const es: Translations = {
         mediaTypeLabel: 'Tipo',
         mediaTypeDocumentary: 'Documental',
         mediaTypeMovie: 'Película',
+        mediaTypeShort: 'Corto',
+        animatedLabel: 'Es animación',
         mediaTypeSeries: 'Serie',
         mediaTypeCartoon: 'Dibujo animado',
         mediaTypeBook: 'Libro',

@@ -12,6 +12,12 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-30 — Short films, and animation as a mark
+
+Owner decision: the type of a multimedia item says the format (film, short, series) and a checkbox "Es animación" says
+how it is made. Before, the same kind of work was sometimes "Dibujo animado" and sometimes "Película" or "Serie". The
+old type shows only while an item has it, as with books. Release order: backend, back office, app, data script.
+
 ## 2026-12-30 — "Contenido sensible" label
 
 A checkbox in the resource form sets `sensitiveContent`; the card shows a warning label in the theme's tertiary color.

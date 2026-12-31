@@ -69,6 +69,7 @@ export type ResourceCreateInput =
       slug: string;
       sharedFields: VeganLabelFields & {
         mediaType: MultimediaType;
+        animated?: boolean;
         externalUrl: string;
         images?: GalleryImagePayload[];
         videoUrl?: string;
