@@ -36,6 +36,21 @@ long-term, the resume file can't do that on its own.
 - Pictures that need a credit are allowed since 2026-12-30. Check the license on the page of the source, and fill the
   credit and the license link of the picture. If the license is not clear, the item gets no picture.
 
+## Which resources go in, and their labels
+
+Owner rules since 2026-12-30:
+
+- Every book, film, series, app and game needs a vegan label. If neither label fits, it does not go in. Nutrition
+  texts need no label.
+- `vegan`: it is against all use of animals, and the work itself or its official page says that it is vegan. An
+  interview with the director is not enough.
+- `vegan-friendly`: it is about one species or one type of use, or it never says that it is vegan.
+- Nothing that makes eating or using animals look normal, such as a story that loves an animal and then eats it. A sad
+  end is not a problem when the work is on the side of the animals.
+- An item with violence, hard images or adult themes gets the `sensitiveContent` mark. Its description then ends with
+  one sentence that says why: "Advertencia: <motivo>." in Spanish, "Warning: <reason>." in English.
+- No ages (16+, PG-13) in a description.
+
 ## Code Conventions
 
 You are an expert in TypeScript, Angular, and scalable web application development. You write functional, maintainable, performant, and accessible code following Angular and TypeScript best practices.
