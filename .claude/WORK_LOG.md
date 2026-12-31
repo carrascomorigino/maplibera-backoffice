@@ -12,6 +12,34 @@ any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exp
 
 ---
 
+## 2026-12-31 — Source of the live pictures (do not ask the owner again)
+
+Checked 38 live pictures. Wikimedia, Flickr, StockSnap (14): free license on the source page. Dominion, Pignorant, Open Food
+Facts: credit in the data. Ghibli (2): accepted by the owner. Not checked: the rawpixel bullring (the site blocks scripts).
+**18 pictures of the 6 first guide sections:** the owner says that another session added them; no source was found.
+15 of them were replaced on 2026-12-31 with the CC0 or public domain pictures below (old and new side by side in
+`docs/new-pictures-2026-12-31.html`). 3 old ones stay, no good free picture yet: the "stop eating animals" sign, the woman
+with a pig, the child with a calf. Script and undo: `Documents/Development/maplibera-backups/2026-12-31-section-pictures/`,
+`restore.js run-2026-12-31T06-48-43-341Z.json --write`. That undo puts the whole old documents back.
+
+| Section | # | Source page | License |
+|---|---|---|---|
+| 0Rxtm | 1 | https://commons.wikimedia.org/wiki/File:Sus_scrofa_domesticus,_miniature_pig,_juvenile.jpg | CC0 |
+| 0Rxtm | 2 | https://www.flickr.com/photos/41284017@N08/9306471022 | pdm |
+| 0Rxtm | 3 | https://www.rawpixel.com/image/8733842/photo-image-public-domain-animal | cc0 |
+| 0VIw2 | 1 | https://www.flickr.com/photos/96541566@N06/51957055789 | cc0 |
+| 0VIw2 | 2 | https://www.flickr.com/photos/43288043@N04/51858976597 | pdm |
+| 0VIw2 | 3 | https://commons.wikimedia.org/wiki/File:Kitchen_Companions,_Cooking_Together.jpg | CC0 |
+| DACBC | 1 | https://www.flickr.com/photos/45843037@N03/23759873986 | pdm |
+| DACBC | 2 | https://www.flickr.com/photos/93799642@N07/23605334758 | pdm |
+| DACBC | 3 | https://www.flickr.com/photos/41284017@N08/7339544518 | pdm |
+| DQBBx | 1 | https://www.flickr.com/photos/130902927@N03/17426232668 | pdm |
+| DQBBx | 2 | https://commons.wikimedia.org/wiki/File:Rooster_in_Kathmandu,_Nepal.jpg | CC0 |
+| DQBBx | 3 | https://commons.wikimedia.org/wiki/File:Inkognito._-_Flickr_-_simon_berger.jpg | CC0 |
+| jTPRm | 1 | https://commons.wikimedia.org/wiki/File:Demonstration_gegen_Tierprodukte.jpg | CC0 |
+| jTPRm | 3 | https://commons.wikimedia.org/wiki/File:Horses_grazing_at_the_Danje_Pasture_03.jpg | CC0 |
+| w62By | 3 | https://commons.wikimedia.org/wiki/File:The_USDA_Farmers_Market_on_the_National_Mall_during_the_2023_market_season_is_the_Department%E2%80%99s_own_%E2%80%9Cliving_laboratory%E2%80%9D_for_farmers_market_operations_across_the_country_-_6.jpg | Public domain |
+
 ## 2026-12-31 — Film types, new texts and recipe pages are live
 
 Order done: backend revision `maplibera-backend-00023-hfl`, back office, release app on the owner's phone, then
