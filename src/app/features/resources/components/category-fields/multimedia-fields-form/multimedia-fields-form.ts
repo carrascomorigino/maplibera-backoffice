@@ -20,17 +20,19 @@ import {
 } from '@angular/forms';
 import { MatCheckboxModule } from '@angular/material/checkbox';
 import { MatFormFieldModule } from '@angular/material/form-field';
-import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
-import { MultimediaType } from '../../../models/resource.model';
-import { URL_PATTERN } from '../../../../../shared/utils/patterns';
+import { LanguageLinks, MultimediaType } from '../../../models/resource.model';
+import {
+  LanguageLinksInput,
+  languageLinksValidator,
+} from '../../language-links-input/language-links-input';
 import { SelectEscapeDirective } from '../../../../../shared/directives/select-escape.directive';
 import { LanguageService } from '../../../../../core/i18n/language.service';
 
 export interface MultimediaFieldsValue {
   mediaType: MultimediaType;
   animated?: boolean;
-  externalUrl: string;
+  externalUrls: LanguageLinks;
 }
 
 /** The types that can be animated. The checkbox shows only for these. */
@@ -42,7 +44,7 @@ const ANIMATED_TYPES: readonly MultimediaType[] = ['movie', 'short', 'series'];
     ReactiveFormsModule,
     MatCheckboxModule,
     MatFormFieldModule,
-    MatInputModule,
+    LanguageLinksInput,
     MatSelectModule,
     SelectEscapeDirective,
   ],
@@ -68,9 +70,9 @@ export class MultimediaFieldsForm implements ControlValueAccessor, Validator {
       validators: Validators.required,
     }),
     animated: new FormControl(false, { nonNullable: true }),
-    externalUrl: new FormControl('', {
+    externalUrls: new FormControl<LanguageLinks>({}, {
       nonNullable: true,
-      validators: [Validators.required, Validators.pattern(URL_PATTERN)],
+      validators: languageLinksValidator,
     }),
   });
 
@@ -95,7 +97,7 @@ export class MultimediaFieldsForm implements ControlValueAccessor, Validator {
       {
         mediaType: type,
         animated: value?.animated ?? false,
-        externalUrl: value?.externalUrl ?? '',
+        externalUrls: value?.externalUrls ?? {},
       },
       { emitEvent: false },
     );

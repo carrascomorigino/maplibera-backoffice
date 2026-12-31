@@ -12,16 +12,18 @@ import {
   Validators,
 } from '@angular/forms';
 import { MatFormFieldModule } from '@angular/material/form-field';
-import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
-import { BookType } from '../../../models/resource.model';
-import { URL_PATTERN } from '../../../../../shared/utils/patterns';
+import { BookType, LanguageLinks } from '../../../models/resource.model';
+import {
+  LanguageLinksInput,
+  languageLinksValidator,
+} from '../../language-links-input/language-links-input';
 import { SelectEscapeDirective } from '../../../../../shared/directives/select-escape.directive';
 import { LanguageService } from '../../../../../core/i18n/language.service';
 
 export interface BookFieldsValue {
   bookType: BookType;
-  externalUrl: string;
+  externalUrls: LanguageLinks;
 }
 
 @Component({
@@ -29,7 +31,7 @@ export interface BookFieldsValue {
   imports: [
     ReactiveFormsModule,
     MatFormFieldModule,
-    MatInputModule,
+    LanguageLinksInput,
     MatSelectModule,
     SelectEscapeDirective,
   ],
@@ -52,9 +54,9 @@ export class BookFieldsForm implements ControlValueAccessor, Validator {
       nonNullable: true,
       validators: Validators.required,
     }),
-    externalUrl: new FormControl('', {
+    externalUrls: new FormControl<LanguageLinks>({}, {
       nonNullable: true,
-      validators: [Validators.required, Validators.pattern(URL_PATTERN)],
+      validators: languageLinksValidator,
     }),
   });
 
@@ -71,7 +73,7 @@ export class BookFieldsForm implements ControlValueAccessor, Validator {
     this.form.reset(
       {
         bookType: value?.bookType ?? 'ethics',
-        externalUrl: value?.externalUrl ?? '',
+        externalUrls: value?.externalUrls ?? {},
       },
       { emitEvent: false },
     );

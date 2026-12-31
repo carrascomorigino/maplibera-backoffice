@@ -21,6 +21,17 @@ export type BookType = 'ethics' | 'guide' | 'recipes' | 'health' | 'children' | 
  * subject, or is useful to a vegan. */
 export type VeganLabel = 'vegan' | 'vegan-friendly';
 
+/** The link of each language. A language with no link does not show the item. */
+export type LanguageLinks = Partial<Record<ContentLanguage, string>>;
+
+/** For the categories whose content is behind one link. */
+interface LinkFields {
+  /** For phones with an old app. The backend writes it from `externalUrls`. */
+  externalUrl: string;
+  /** Absent when nobody has said yet which languages it has. */
+  externalUrls?: LanguageLinks;
+}
+
 interface ResourceBase {
   /** Stable backend identifier — unlike slug, this never changes on rename. */
   id: string;
@@ -77,11 +88,9 @@ export interface BookTranslation {
   shortDescription: string;
 }
 
-export interface BookResource extends ResourceBase {
+export interface BookResource extends ResourceBase, LinkFields {
   category: 'books';
   bookType: BookType;
-  /** The page of the book: publisher, shop or library. */
-  externalUrl: string;
   images?: GalleryImage[];
   videoUrl?: string;
   translations: Partial<Record<ContentLanguage, BookTranslation>>;
@@ -92,12 +101,11 @@ export interface MultimediaTranslation {
   shortDescription: string;
 }
 
-export interface MultimediaResource extends ResourceBase {
+export interface MultimediaResource extends ResourceBase, LinkFields {
   category: 'multimedia';
   mediaType: MultimediaType;
   /** A film, short or series made with drawings, computer images or puppets. */
   animated?: boolean;
-  externalUrl: string;
   /** Absent on documents saved before the multi-image gallery was introduced. */
   images?: GalleryImage[];
   /** Trailer or preview. */
@@ -114,6 +122,8 @@ export interface AppResource extends ResourceBase {
   category: 'apps';
   appStoreUrl?: string;
   playStoreUrl?: string;
+  /** The languages of the app itself. Absent when nobody has said yet. */
+  appLanguages?: ContentLanguage[];
   /** Absent on documents saved before the multi-image gallery was introduced. */
   images?: GalleryImage[];
   videoUrl?: string;
@@ -125,10 +135,8 @@ export interface GameTranslation {
   shortDescription: string;
 }
 
-export interface GameResource extends ResourceBase {
+export interface GameResource extends ResourceBase, LinkFields {
   category: 'games';
-  /** Page where people can get or play the game today. */
-  externalUrl: string;
   platforms: string[];
   images?: GalleryImage[];
   /** Trailer or gameplay. */

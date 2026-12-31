@@ -23,11 +23,9 @@
     </mat-select>
   </mat-form-field>
 
-  <mat-form-field class="min-w-0">
-    <mat-label>{{ language.t().resources.categoryFields.books.externalUrlLabel }}</mat-label>
-    <input matInput formControlName="externalUrl" (blur)="onBlur()" />
-    @if (form.controls.externalUrl.hasError('pattern')) {
-      <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
-    }
-  </mat-form-field>
+  <app-language-links-input
+    formControlName="externalUrls"
+    [label]="language.t().resources.categoryFields.books.externalUrlLabel"
+    (focusout)="onBlur()"
+  />
 </div>

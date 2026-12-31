@@ -71,6 +71,23 @@ describe('ResourceCard', () => {
     expect(img.src).toBe('https://example.com/soup.png');
   });
 
+  it('says in which translated languages the phone app hides the item', () => {
+    const hidden = (resource: Resource) =>
+      createFixture(resource).nativeElement.querySelector('[data-testid="hidden-languages"]');
+    const text = { title: 'T', shortDescription: 'S' };
+    const book = (externalUrls?: object) =>
+      makeResource({
+        category: 'books',
+        externalUrl: 'https://example.com',
+        externalUrls,
+        translations: { es: text, en: text },
+      } as Partial<Resource>);
+
+    expect(hidden(book())).toBeNull();
+    expect(hidden(book({ es: 'https://example.com', en: 'https://example.com' }))).toBeNull();
+    expect(hidden(book({ es: 'https://example.com' }))?.textContent).toContain('English');
+  });
+
   it('shows the sensitive content label only on an item that has the flag', () => {
     const label = (resource: Resource) =>
       createFixture(resource).nativeElement.querySelector(

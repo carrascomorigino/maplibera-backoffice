@@ -10,6 +10,7 @@ import {
   BookTranslation,
   BookType,
   GameTranslation,
+  LanguageLinks,
   MultimediaTranslation,
   MultimediaType,
   NutritionTranslation,
@@ -57,7 +58,7 @@ export type ResourceCreateInput =
       slug: string;
       sharedFields: VeganLabelFields & {
         bookType: BookType;
-        externalUrl: string;
+        externalUrls: LanguageLinks;
         images?: GalleryImagePayload[];
         videoUrl?: string;
       };
@@ -70,7 +71,7 @@ export type ResourceCreateInput =
       sharedFields: VeganLabelFields & {
         mediaType: MultimediaType;
         animated?: boolean;
-        externalUrl: string;
+        externalUrls: LanguageLinks;
         images?: GalleryImagePayload[];
         videoUrl?: string;
       };
@@ -83,6 +84,7 @@ export type ResourceCreateInput =
       sharedFields: VeganLabelFields & {
         appStoreUrl?: string;
         playStoreUrl?: string;
+        appLanguages: ContentLanguage[];
         images?: GalleryImagePayload[];
         videoUrl?: string;
       };
@@ -93,7 +95,7 @@ export type ResourceCreateInput =
       category: 'games';
       slug: string;
       sharedFields: VeganLabelFields & {
-        externalUrl: string;
+        externalUrls: LanguageLinks;
         platforms: string[];
         images?: GalleryImagePayload[];
         videoUrl?: string;

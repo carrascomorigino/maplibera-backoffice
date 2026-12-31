@@ -12,7 +12,7 @@ import { BookFieldsForm, BookFieldsValue } from './book-fields-form';
 })
 class HostComponent {
   control = new FormControl<BookFieldsValue>(
-    { bookType: 'ethics', externalUrl: '' },
+    { bookType: 'ethics', externalUrls: {} },
     { nonNullable: true },
   );
 }
@@ -32,9 +32,9 @@ describe('BookFieldsForm', () => {
     const { control } = createFixture().componentInstance;
 
     expect(control.valid).toBe(false);
-    control.setValue({ bookType: 'recipes', externalUrl: 'not-a-url' });
+    control.setValue({ bookType: 'recipes', externalUrls: { es: 'not-a-url' } });
     expect(control.valid).toBe(false);
-    control.setValue({ bookType: 'recipes', externalUrl: 'https://example.com/book' });
+    control.setValue({ bookType: 'recipes', externalUrls: { es: 'https://example.com/book' } });
     expect(control.valid).toBe(true);
   });
 

@@ -10,6 +10,51 @@ a non-obvious decision), add an entry at the top of the list below, in the same 
 ones. Keep entries short — link the PR/commit for the diff itself, and use the entry for the *why* and
 any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exploration.
 
+## 2026-12-31 — A link for each language of a resource (not live yet)
+
+The rule is in `CLAUDE.md` ("Which languages a resource shows in"). Books, multimedia and games have a link for each language
+(`LanguageLinksInput`), and an app has its languages. The card says in which translated languages the phone app hides it.
+
+- **An item from before starts with its one link in each language that it has a text in**, so a save changes nothing on the phone.
+- **A form inside a form is not there yet at the first validity check:** `languageLinksValidator` is on the outer control too.
+- **Data:** `maplibera-backups/2026-12-31-language-links` has the checks of each link, the script and its undo. Test it on the
+  emulator first: `emulator-load.js`, then `apply.js`.
+
+## 2026-12-31 — Vegan labels for the titles that are not in the app
+
+Nothing was added to the app. The list is `docs/media-labels-2026-12-31.md`: one row for each work, with an id, the label or
+the discard, the reason, the proof link and a doubt note. The owner chooses from it.
+
+- **"clear"** = official page and no doubt. **"look first"** = weak proof or a call that could go the other way.
+- **Calls not in the rules yet** are at the top of the list (9 points). If the owner changes one, the rows change too.
+- **Before an item goes in:** open its page again, check hard content where the list says "?", and show the owner its texts.
+- **The new list wins** over the older entry below: That's Why We Don't Eat Animals is `vegan`, I Could Never Go Vegan is
+  `vegan-friendly`.
+- **Names:** VGN lists short films from UnchainedTV with the same name as famous works. "Home on the Range" and "Bad Vegan: The
+  Original Recipe" are not the Disney film and not the Netflix series. Compare the year and the text of the VGN list page.
+- **Do not use:** theendofmeat.com, whenpigsescape.com, askekintza.org and tauromaquia.net show spam now. VGN forbids bulk
+  copying of its pages in robots.txt.
+
+---
+
+## 2026-12-31 — Film and book lists compared
+
+Nothing was added to the app. The full table (all titles, one row each) is `docs/media-compare-2026-12-31.md`.
+
+- **Counts:** VGN 353 films and 249 books (same titles in Spanish). Wikipedia 73 and 19 (list page and animal rights category together). all-creatures 107 films.
+  UPF 54 films. ProVeg España 17. App 30 films (2 more in the trash) and 8 books.
+- **Spanish:** one search found no big book list. Unchecked leads from it, not in the app: Lucha animal, Animales. La
+  revolución pendiente, Los derechos de los animales (Salt), Guía definitiva de iniciación al veganismo, Vegano fácil.
+  UPF (read in the browser, scripts get 403) and ProVeg have films only.
+- **Do not use:** plant-based.org (redirects to another site), icouldnevergovegan.com (same).
+- **Already checked on the official page** (not in the app; the owner has not chosen yet; open the page again before
+  publishing). `vegan`: How to Go (and Stay) Vegan, How to Argue With a Meat Eater, I Could Never Go Vegan (weak).
+  `vegan-friendly`: Speciesism: The Movie, Christspiracy, HOGWOOD (hard images), The Last Pig, Peaceable Kingdom,
+  Seaspiracy (hard images), Rowdy Girl, Esther the Wonder Pig (Spanish), That's Why We Don't Eat Animals.
+  Not verified: Land of Hope and Glory (403), The End of Medicine (no official page).
+- The list comparison is done: do not compare these lists again. All other titles in the table are **not** checked on
+  an official page.
+
 ---
 
 ## 2026-12-31 — Source of the live pictures (do not ask the owner again)

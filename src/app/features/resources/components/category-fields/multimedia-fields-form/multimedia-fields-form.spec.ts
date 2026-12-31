@@ -12,7 +12,7 @@ import { MultimediaFieldsForm, MultimediaFieldsValue } from './multimedia-fields
 })
 class HostComponent {
   control = new FormControl<MultimediaFieldsValue>(
-    { mediaType: 'documentary', externalUrl: '' },
+    { mediaType: 'documentary', externalUrls: {} },
     { nonNullable: true },
   );
 }
@@ -39,7 +39,7 @@ describe('MultimediaFieldsForm', () => {
 
     fixture.componentInstance.control.setValue({
       mediaType: 'podcast',
-      externalUrl: 'https://open.spotify.com/show/123',
+      externalUrls: { es: 'https://open.spotify.com/show/123' },
     });
     fixture.detectChanges();
 
@@ -76,7 +76,7 @@ describe('MultimediaFieldsForm', () => {
       fixture.componentInstance.control.setValue({
         mediaType,
         animated,
-        externalUrl: 'https://example.com/film',
+        externalUrls: { es: 'https://example.com/film' },
       });
       fixture.detectChanges();
     };
@@ -97,7 +97,7 @@ describe('MultimediaFieldsForm', () => {
     fixture.componentInstance.control.setValue({
       mediaType: 'movie',
       animated: true,
-      externalUrl: 'https://example.com/film',
+      externalUrls: { es: 'https://example.com/film' },
     });
     fixture.detectChanges();
 
@@ -122,7 +122,7 @@ describe('MultimediaFieldsForm', () => {
       const fixture = createFixture();
       fixture.componentInstance.control.setValue({
         mediaType,
-        externalUrl: 'https://example.com/book',
+        externalUrls: { es: 'https://example.com/book' },
       });
       fixture.detectChanges();
       await fixture.whenStable();
@@ -138,7 +138,7 @@ describe('MultimediaFieldsForm', () => {
 
     fixture.componentInstance.control.setValue({
       mediaType: 'book',
-      externalUrl: 'not-a-url',
+      externalUrls: { es: 'not-a-url' },
     });
     fixture.detectChanges();
 

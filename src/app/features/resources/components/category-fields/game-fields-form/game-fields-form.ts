@@ -9,22 +9,23 @@ import {
   ReactiveFormsModule,
   ValidationErrors,
   Validator,
-  Validators,
 } from '@angular/forms';
-import { MatFormFieldModule } from '@angular/material/form-field';
-import { MatInputModule } from '@angular/material/input';
+import { LanguageLinks } from '../../../models/resource.model';
 import { StringListEditor } from '../../../../../shared/components/string-list-editor/string-list-editor';
-import { URL_PATTERN } from '../../../../../shared/utils/patterns';
+import {
+  LanguageLinksInput,
+  languageLinksValidator,
+} from '../../language-links-input/language-links-input';
 import { LanguageService } from '../../../../../core/i18n/language.service';
 
 export interface GameFieldsValue {
-  externalUrl: string;
+  externalUrls: LanguageLinks;
   platforms: string[];
 }
 
 @Component({
   selector: 'app-game-fields-form',
-  imports: [ReactiveFormsModule, MatFormFieldModule, MatInputModule, StringListEditor],
+  imports: [ReactiveFormsModule, LanguageLinksInput, StringListEditor],
   templateUrl: './game-fields-form.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [
@@ -36,9 +37,9 @@ export class GameFieldsForm implements ControlValueAccessor, Validator {
   protected readonly language = inject(LanguageService);
 
   readonly form = new FormGroup({
-    externalUrl: new FormControl('', {
+    externalUrls: new FormControl<LanguageLinks>({}, {
       nonNullable: true,
-      validators: [Validators.required, Validators.pattern(URL_PATTERN)],
+      validators: languageLinksValidator,
     }),
     platforms: new FormControl<string[]>([], { nonNullable: true }),
   });
@@ -55,7 +56,7 @@ export class GameFieldsForm implements ControlValueAccessor, Validator {
   writeValue(value: GameFieldsValue | undefined): void {
     this.form.reset(
       {
-        externalUrl: value?.externalUrl ?? '',
+        externalUrls: value?.externalUrls ?? {},
         platforms: value?.platforms ?? [],
       },
       { emitEvent: false },

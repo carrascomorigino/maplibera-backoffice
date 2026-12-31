@@ -106,7 +106,7 @@ describe('ResourceFormDrawer', () => {
     component.form.controls.title.setValue('A game');
     component.form.controls.shortDescription.setValue('About animals');
     component.form.controls.categoryFields.setValue({
-      externalUrl: 'https://example.com/game',
+      externalUrls: { en: 'https://example.com/game' },
       platforms: ['Web'],
     });
     fixture.detectChanges();
@@ -115,7 +115,7 @@ describe('ResourceFormDrawer', () => {
 
     const game = service.resources()[0] as GameResource;
     expect(game.category).toBe('games');
-    expect(game.externalUrl).toBe('https://example.com/game');
+    expect(game.externalUrls).toEqual({ en: 'https://example.com/game' });
     expect(game.platforms).toEqual(['Web']);
     expect(game.translations.en).toEqual({ title: 'A game', shortDescription: 'About animals' });
   });
@@ -233,6 +233,16 @@ describe('ResourceFormDrawer', () => {
       });
     });
 
+    it('an item with one link keeps it in the languages that it has', async () => {
+      const fixture = openBook();
+      buttons(fixture).save.click();
+      await settle();
+
+      const sent = service.updateSharedFields.mock.calls[0][1];
+      expect(sent['externalUrls']).toEqual({ en: 'https://example.com/book' });
+      expect(sent).not.toHaveProperty('externalUrl');
+    });
+
     it('drops the proof when the label is taken off', async () => {
       const fixture = openBook();
       fixture.componentInstance.form.controls.veganSourceUrl.setValue('not a link');
@@ -327,7 +337,7 @@ describe('ResourceFormDrawer', () => {
       component.form.controls.shortDescription.setValue('A documentary');
       component.form.controls.categoryFields.setValue({
         mediaType: 'documentary',
-        externalUrl: 'https://example.com/watch',
+        externalUrls: { en: 'https://example.com/watch' },
       });
       (
         fixture.nativeElement.querySelector(
@@ -408,6 +418,11 @@ describe('ResourceFormDrawer', () => {
 
       component.form.controls.title.setValue('My app');
       component.form.controls.shortDescription.setValue('Useful');
+      component.form.controls.categoryFields.setValue({
+        appStoreUrl: '',
+        playStoreUrl: '',
+        appLanguages: ['en'],
+      });
       component.form.controls.videoUrl.setValue('https://example.com/video.mp4');
       fixture.detectChanges();
       buttons(fixture).save.click();
@@ -426,7 +441,7 @@ describe('ResourceFormDrawer', () => {
       component.form.controls.categoryFields.setValue({
         mediaType: 'movie',
         animated: true,
-        externalUrl: 'https://example.com/watch',
+        externalUrls: { en: 'https://example.com/watch' },
       });
       component.form.controls.videoUrl.setValue('https://example.com/trailer');
       fixture.detectChanges();
