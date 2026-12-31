@@ -10,6 +10,24 @@ a non-obvious decision), add an entry at the top of the list below, in the same 
 ones. Keep entries short — link the PR/commit for the diff itself, and use the entry for the *why* and
 any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exploration.
 
+## 2026-12-31 — Film and book lists compared
+
+Nothing was added to the app. The full table (all titles, one row each) is `docs/media-compare-2026-12-31.md`.
+
+- **Counts:** VGN 353 films and 249 books (same titles in Spanish). Wikipedia 73 and 19 (list page and animal rights category together). all-creatures 107 films.
+  UPF 54 films. ProVeg España 17. App 30 films (2 more in the trash) and 8 books.
+- **Spanish:** one search found no big book list. Unchecked leads from it, not in the app: Lucha animal, Animales. La
+  revolución pendiente, Los derechos de los animales (Salt), Guía definitiva de iniciación al veganismo, Vegano fácil.
+  UPF (read in the browser, scripts get 403) and ProVeg have films only.
+- **Do not use:** plant-based.org (redirects to another site), icouldnevergovegan.com (same).
+- **Already checked on the official page** (not in the app; the owner has not chosen yet; open the page again before
+  publishing). `vegan`: How to Go (and Stay) Vegan, How to Argue With a Meat Eater, I Could Never Go Vegan (weak).
+  `vegan-friendly`: Speciesism: The Movie, Christspiracy, HOGWOOD (hard images), The Last Pig, Peaceable Kingdom,
+  Seaspiracy (hard images), Rowdy Girl, Esther the Wonder Pig (Spanish), That's Why We Don't Eat Animals.
+  Not verified: Land of Hope and Glory (403), The End of Medicine (no official page).
+- The list comparison is done: do not compare these lists again. All other titles in the table are **not** checked on
+  an official page.
+
 ---
 
 ## 2026-12-31 — Source of the live pictures (do not ask the owner again)
