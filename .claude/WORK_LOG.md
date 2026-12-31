@@ -10,6 +10,23 @@ a non-obvious decision), add an entry at the top of the list below, in the same 
 ones. Keep entries short — link the PR/commit for the diff itself, and use the entry for the *why* and
 any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exploration.
 
+## 2026-12-31 — Vegan labels for the titles that are not in the app
+
+Nothing was added to the app. The list is `docs/media-labels-2026-12-31.md`: one row for each work, with an id, the label or
+the discard, the reason, the proof link and a doubt note. The owner chooses from it.
+
+- **"clear"** = official page and no doubt. **"look first"** = weak proof or a call that could go the other way.
+- **Calls not in the rules yet** are at the top of the list (9 points). If the owner changes one, the rows change too.
+- **Before an item goes in:** open its page again, check hard content where the list says "?", and show the owner its texts.
+- **The new list wins** over the older entry below: That's Why We Don't Eat Animals is `vegan`, I Could Never Go Vegan is
+  `vegan-friendly`.
+- **Names:** VGN lists short films from UnchainedTV with the same name as famous works. "Home on the Range" and "Bad Vegan: The
+  Original Recipe" are not the Disney film and not the Netflix series. Compare the year and the text of the VGN list page.
+- **Do not use:** theendofmeat.com, whenpigsescape.com, askekintza.org and tauromaquia.net show spam now. VGN forbids bulk
+  copying of its pages in robots.txt.
+
+---
+
 ## 2026-12-31 — Film and book lists compared
 
 Nothing was added to the app. The full table (all titles, one row each) is `docs/media-compare-2026-12-31.md`.
