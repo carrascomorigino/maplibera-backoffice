@@ -1,7 +1,6 @@
 # Language and country rules: request and state (2026-12-31)
 
-The 5 rules are built and tested, in the branches `claude/add-links-per-language` (here and in the backend) and
-`claude/add-language-and-country-choice` (phone app). Nothing is live yet. Apps: this back office, `NodeJS/maplibera-backend`, `React Native/maplibera`.
+The 5 rules and the 11 works are live since 2026-12-31. The 20 items with a doubt are open. Apps: this back office, `NodeJS/maplibera-backend`, `React Native/maplibera`.
 
 ## What the owner asked
 
@@ -28,19 +27,11 @@ Also asked while building: the number of each type of resource is a badge on its
 - Country code that exists in the phone app: `deviceCountryCode.ts`, `Availability.ts`, `PreferencesProvider.tsx`.
 - The backend and phone repositories have uncommitted changes from other work. Look at them before a new branch.
 
-## The 11 works (texts approved by the owner on 2026-12-31, NOT in the app)
+## The 11 works (in the app since 2026-12-31)
 
 The final list, with the links of each language, is in [language-links-2026-12-31.md](language-links-2026-12-31.md). It also says which live
 resources disappear in Spanish or in English. The script is in `Documents/Development/maplibera-backups/2026-12-31-language-links/`
 (`apply.js`, `restore.js`). It was tested on the emulator with a copy of the live data, and undone with no loss.
-
-Order to go live, with every back office tab closed:
-
-1. `git fetch` in the backend and the phone app: another session can have written their work logs. Then commit and merge.
-2. Backend.
-3. In the folder of the backend: `apply.js languages guide captions works --write`. Add `--sure-only` to leave the items with a doubt as they
-   are. Then wait 5 minutes, or run the Redis `DEL` of the backend work log: a list from before could write old links back.
-4. Back office, then the phone app.
 
 Known and accepted: an old back office tab cannot change a link any more, and does not say so. `restore.js` also undoes a later reorder.
 Not decided: does the automatic translation of YouTube count as subtitles?
