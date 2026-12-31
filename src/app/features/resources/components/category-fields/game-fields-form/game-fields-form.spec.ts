@@ -11,7 +11,7 @@ import { GameFieldsForm, GameFieldsValue } from './game-fields-form';
 })
 class HostComponent {
   control = new FormControl<GameFieldsValue>(
-    { externalUrl: '', platforms: [] },
+    { externalUrls: {}, platforms: [] },
     { nonNullable: true },
   );
 }
@@ -31,10 +31,10 @@ describe('GameFieldsForm', () => {
     const { control } = createFixture().componentInstance;
     expect(control.valid).toBe(false);
 
-    control.setValue({ externalUrl: 'on Steam', platforms: [] });
+    control.setValue({ externalUrls: { es: 'on Steam' }, platforms: [] });
     expect(control.valid).toBe(false);
 
-    control.setValue({ externalUrl: 'https://example.com/game', platforms: [] });
+    control.setValue({ externalUrls: { es: 'https://example.com/game' }, platforms: [] });
     expect(control.valid).toBe(true);
   });
 
@@ -42,7 +42,7 @@ describe('GameFieldsForm', () => {
     const fixture = createFixture();
 
     fixture.componentInstance.control.setValue({
-      externalUrl: 'https://example.com/game',
+      externalUrls: { es: 'https://example.com/game' },
       platforms: ['Web', 'Android'],
     });
     fixture.detectChanges();

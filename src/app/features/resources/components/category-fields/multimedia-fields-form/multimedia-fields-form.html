@@ -42,8 +42,9 @@
     </mat-checkbox>
   }
 
-  <mat-form-field class="min-w-0">
-    <mat-label>{{ language.t().resources.categoryFields.multimedia.externalUrlLabel }}</mat-label>
-    <input matInput formControlName="externalUrl" (blur)="onBlur()" />
-  </mat-form-field>
+  <app-language-links-input
+    formControlName="externalUrls"
+    [label]="language.t().resources.categoryFields.multimedia.externalUrlLabel"
+    (focusout)="onBlur()"
+  />
 </div>

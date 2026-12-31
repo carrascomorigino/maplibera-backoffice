@@ -1,0 +1,25 @@
+<fieldset
+  [formGroup]="form"
+  class="flex min-w-0 flex-col gap-2"
+  aria-describedby="language-links-hint"
+>
+  <legend class="mb-1 text-sm font-medium text-ink-700">{{ label() }}</legend>
+  <p id="language-links-hint" class="mb-1 text-xs text-ink-500">
+    {{ language.t().resources.languageLinks.hint }}
+  </p>
+  @for (lang of languages; track lang) {
+    <mat-form-field class="min-w-0">
+      <mat-label>{{ languageLabels[lang] }}</mat-label>
+      <input
+        matInput
+        type="url"
+        [formControlName]="lang"
+        [attr.data-testid]="'link-' + lang"
+        (blur)="onBlur()"
+      />
+      @if (form.controls[lang].hasError('pattern')) {
+        <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+      }
+    </mat-form-field>
+  }
+</fieldset>

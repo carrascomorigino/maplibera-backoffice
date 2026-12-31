@@ -310,6 +310,10 @@ export interface Translations {
       actionFailedNotice: string;
       actionFailedDismiss: string;
     };
+    languageLinks: {
+      hint: string;
+      hiddenIn: (languages: string) => string;
+    };
     categoryFields: {
       nutrition: {
         sourceLinksLabel: string;
@@ -348,6 +352,8 @@ export interface Translations {
       apps: {
         appStoreUrlLabel: string;
         playStoreUrlLabel: string;
+        appLanguagesLabel: string;
+        appLanguagesHint: string;
       };
       games: {
         externalUrlLabel: string;

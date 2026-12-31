@@ -23,6 +23,7 @@ import { ResourceService } from '../../services/resource.service';
 import { BusyOverlay } from '../../../../shared/components/busy-overlay/busy-overlay';
 import { LanguageService } from '../../../../core/i18n/language.service';
 import { LanguageTags } from '../../../../shared/components/language-tags/language-tags';
+import { shownLanguages } from '../../utils/shown-languages';
 import { ConfirmDialog } from '../../../../shared/components/confirm-dialog/confirm-dialog';
 
 export interface ResourceEditRequestedEvent {
@@ -98,6 +99,15 @@ export class ResourceCard {
         (lang) => this.resource().translations[lang],
       ) as ContentLanguage[],
   );
+
+  /** Languages that have a text, and that the phone app hides because the item itself is not in them. */
+  protected readonly hiddenLanguages = computed(() => {
+    const shown = shownLanguages(this.resource());
+    return this.availableLanguages()
+      .filter((lang) => !shown.includes(lang))
+      .map((lang) => this.contentLanguageLabels[lang])
+      .join(', ');
+  });
 
   readonly thumbnailUrl = computed<string | undefined>(() => this.resource().images?.[0]?.url);
 

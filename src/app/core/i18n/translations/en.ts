@@ -324,6 +324,11 @@ export const en: Translations = {
       actionFailedNotice: 'Something went wrong. Please try again.',
       actionFailedDismiss: 'Dismiss',
     },
+    languageLinks: {
+      hint: 
+        'Give at least one link. With no link in a language, the app does not show it in that language. You can repeat the link if the content has audio, subtitles or an edition in that language.',
+      hiddenIn: (languages) => `The app does not show it in: ${languages}`,
+    },
     categoryFields: {
       nutrition: {
         sourceLinksLabel: 'Study/source links',
@@ -362,6 +367,8 @@ export const en: Translations = {
       apps: {
         appStoreUrlLabel: 'App Store URL',
         playStoreUrlLabel: 'Play Store URL',
+        appLanguagesLabel: 'Languages of the app',
+        appLanguagesHint: 'Choose at least one. It shows only in these languages.',
       },
       games: {
         externalUrlLabel: 'Page to get the game',

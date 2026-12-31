@@ -327,6 +327,11 @@ export const es: Translations = {
       actionFailedNotice: 'Algo salió mal. Intentá de nuevo.',
       actionFailedDismiss: 'Descartar',
     },
+    languageLinks: {
+      hint: 
+        'Pon al menos un enlace. Sin enlace en un idioma, la app no lo muestra en ese idioma. Puedes repetir el enlace si el contenido tiene audio, subtítulos o edición en ese idioma.',
+      hiddenIn: (languages) => `La app no lo muestra en: ${languages}`,
+    },
     categoryFields: {
       nutrition: {
         sourceLinksLabel: 'Enlaces a estudios/fuentes',
@@ -365,6 +370,8 @@ export const es: Translations = {
       apps: {
         appStoreUrlLabel: 'URL de App Store',
         playStoreUrlLabel: 'URL de Play Store',
+        appLanguagesLabel: 'Idiomas de la app',
+        appLanguagesHint: 'Elige al menos uno. Solo se muestra en estos idiomas.',
       },
       games: {
         externalUrlLabel: 'Página para conseguir el juego',

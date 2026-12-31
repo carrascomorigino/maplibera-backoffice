@@ -51,6 +51,21 @@ Owner rules since 2026-12-30:
   one sentence that says why: "Advertencia: <motivo>." in Spanish, "Warning: <reason>." in English.
 - No ages (16+, PG-13) in a description.
 
+### Which languages a resource shows in
+
+Owner rule since 2026-12-31: a resource shows in a language only if a person can use it in that language. Each language has
+its own link. When a separate edition, version or page exists in a language, the link of that language goes to it. The
+same link in two languages is fine when it serves both.
+
+- **Books:** there is an edition in that language, and the link goes to that edition. A shop page that the browser translates
+  does not count.
+- **Films, series, videos:** there is audio or subtitles in that language.
+- **Podcasts:** the audio or a transcript is in that language.
+- **Apps and games:** the app or the game has that language.
+- **Nutrition texts and web pages** (the page itself is the content, such as recipes): the page is in that language, or the
+  browser can translate it. Nutrition texts are our own words, so they show in each language that has a text.
+- The phone app offers only Spanish and English until there is content in French and Portuguese.
+
 ## Code Conventions
 
 You are an expert in TypeScript, Angular, and scalable web application development. You write functional, maintainable, performant, and accessible code following Angular and TypeScript best practices.

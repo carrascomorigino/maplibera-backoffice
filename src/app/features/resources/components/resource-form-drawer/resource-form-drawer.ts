@@ -47,6 +47,7 @@ import { slugify } from '../../../../shared/utils/slugify';
 import { SLUG_PATTERN, URL_PATTERN } from '../../../../shared/utils/patterns';
 import { GALLERY_IMAGE_DESCRIPTION_MAX_LENGTH } from '../../../../shared/utils/gallery-limits';
 import { SHORT_DESCRIPTION_MAX_LENGTH, TITLE_MAX_LENGTH } from '../../utils/field-limits';
+import { startingLanguages, startingLinks } from '../../utils/shown-languages';
 import { categoryLabel } from '../../utils/category-labels';
 import { BusyOverlay } from '../../../../shared/components/busy-overlay/busy-overlay';
 import { SelectEscapeDirective } from '../../../../shared/directives/select-escape.directive';
@@ -57,10 +58,10 @@ import { LanguageService } from '../../../../core/i18n/language.service';
 const SHARED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
   nutrition: ['sourceLinks', 'pdfUrls'],
   recipes: ['preparationMinutes'],
-  books: ['bookType', 'externalUrl'],
-  multimedia: ['mediaType', 'animated', 'externalUrl'],
-  apps: ['appStoreUrl', 'playStoreUrl'],
-  games: ['externalUrl', 'platforms'],
+  books: ['bookType', 'externalUrls'],
+  multimedia: ['mediaType', 'animated', 'externalUrls'],
+  apps: ['appStoreUrl', 'playStoreUrl', 'appLanguages'],
+  games: ['externalUrls', 'platforms'],
 };
 
 const TRANSLATED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
@@ -75,10 +76,10 @@ const TRANSLATED_FIELD_KEYS: Record<ResourceCategory, readonly string[]> = {
 const DEFAULT_CATEGORY_FIELDS: Record<ResourceCategory, Record<string, unknown>> = {
   nutrition: { sourceLinks: [], pdfUrls: [] },
   recipes: { preparationMinutes: 0, ingredients: [], steps: [] },
-  books: { bookType: 'ethics', externalUrl: '' },
-  multimedia: { mediaType: 'documentary', animated: false, externalUrl: '' },
-  apps: { appStoreUrl: '', playStoreUrl: '' },
-  games: { externalUrl: '', platforms: [] },
+  books: { bookType: 'ethics', externalUrls: {} },
+  multimedia: { mediaType: 'documentary', animated: false, externalUrls: {} },
+  apps: { appStoreUrl: '', playStoreUrl: '', appLanguages: [] },
+  games: { externalUrls: {}, platforms: [] },
 };
 
 @Component({
@@ -220,6 +221,12 @@ export class ResourceFormDrawer {
         const rawResource = resource as unknown as Record<string, unknown>;
         for (const key of SHARED_FIELD_KEYS[category]) {
           sharedValues[key] = rawResource[key];
+        }
+        if ('externalUrls' in sharedValues) {
+          sharedValues['externalUrls'] = startingLinks(resource, targetLanguage);
+        }
+        if ('appLanguages' in sharedValues) {
+          sharedValues['appLanguages'] = startingLanguages(resource, targetLanguage);
         }
       }
       const translatedValues: Record<string, unknown> = {};

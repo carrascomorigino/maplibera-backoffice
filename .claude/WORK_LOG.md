@@ -10,6 +10,16 @@ a non-obvious decision), add an entry at the top of the list below, in the same 
 ones. Keep entries short — link the PR/commit for the diff itself, and use the entry for the *why* and
 any follow-ups, not a restatement of the diff. Don't log routine/uncommitted exploration.
 
+## 2026-12-31 — A link for each language of a resource (not live yet)
+
+The rule is in `CLAUDE.md` ("Which languages a resource shows in"). Books, multimedia and games have a link for each language
+(`LanguageLinksInput`), and an app has its languages. The card says in which translated languages the phone app hides it.
+
+- **An item from before starts with its one link in each language that it has a text in**, so a save changes nothing on the phone.
+- **A form inside a form is not there yet at the first validity check:** `languageLinksValidator` is on the outer control too.
+- **Data:** `maplibera-backups/2026-12-31-language-links` has the checks of each link, the script and its undo. Test it on the
+  emulator first: `emulator-load.js`, then `apply.js`.
+
 ## 2026-12-31 — Vegan labels for the titles that are not in the app
 
 Nothing was added to the app. The list is `docs/media-labels-2026-12-31.md`: one row for each work, with an id, the label or

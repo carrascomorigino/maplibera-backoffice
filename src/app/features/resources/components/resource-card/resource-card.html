@@ -100,6 +100,11 @@
   (translateRequested)="onTranslateRequested($event)"
   (languageRemoved)="onLanguageRemoved($event)"
 />
+@if (hiddenLanguages(); as languages) {
+  <p data-testid="hidden-languages" class="text-xs text-ink-500">
+    {{ language.t().resources.languageLinks.hiddenIn(languages) }}
+  </p>
+}
 
 <div class="mt-auto flex flex-wrap gap-2">
   <button mat-stroked-button type="button" data-testid="edit-button" (click)="onEdit()">

@@ -13,17 +13,31 @@ import {
 } from '@angular/forms';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
+import { MatSelectModule } from '@angular/material/select';
+import {
+  ContentLanguage,
+  CONTENT_LANGUAGES,
+  CONTENT_LANGUAGE_LABELS,
+} from '../../../../guide/models/content-language.model';
+import { SelectEscapeDirective } from '../../../../../shared/directives/select-escape.directive';
 import { URL_PATTERN } from '../../../../../shared/utils/patterns';
 import { LanguageService } from '../../../../../core/i18n/language.service';
 
 export interface AppFieldsValue {
   appStoreUrl: string;
   playStoreUrl: string;
+  appLanguages: ContentLanguage[];
 }
 
 @Component({
   selector: 'app-app-fields-form',
-  imports: [ReactiveFormsModule, MatFormFieldModule, MatInputModule],
+  imports: [
+    ReactiveFormsModule,
+    MatFormFieldModule,
+    MatInputModule,
+    MatSelectModule,
+    SelectEscapeDirective,
+  ],
   templateUrl: './app-fields-form.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [
@@ -33,6 +47,8 @@ export interface AppFieldsValue {
 })
 export class AppFieldsForm implements ControlValueAccessor, Validator {
   protected readonly language = inject(LanguageService);
+  protected readonly contentLanguages = CONTENT_LANGUAGES;
+  protected readonly contentLanguageLabels = CONTENT_LANGUAGE_LABELS;
 
   readonly form = new FormGroup({
     appStoreUrl: new FormControl('', {
@@ -42,6 +58,10 @@ export class AppFieldsForm implements ControlValueAccessor, Validator {
     playStoreUrl: new FormControl('', {
       nonNullable: true,
       validators: Validators.pattern(URL_PATTERN),
+    }),
+    appLanguages: new FormControl<ContentLanguage[]>([], {
+      nonNullable: true,
+      validators: Validators.required,
     }),
   });
 
@@ -59,6 +79,7 @@ export class AppFieldsForm implements ControlValueAccessor, Validator {
       {
         appStoreUrl: value?.appStoreUrl ?? '',
         playStoreUrl: value?.playStoreUrl ?? '',
+        appLanguages: value?.appLanguages ?? [],
       },
       { emitEvent: false },
     );

@@ -2,10 +2,34 @@
   <mat-form-field class="min-w-0">
     <mat-label>{{ language.t().resources.categoryFields.apps.appStoreUrlLabel }}</mat-label>
     <input matInput formControlName="appStoreUrl" (blur)="onBlur()" />
+    @if (form.controls.appStoreUrl.hasError('pattern')) {
+      <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+    }
   </mat-form-field>
 
   <mat-form-field class="min-w-0">
     <mat-label>{{ language.t().resources.categoryFields.apps.playStoreUrlLabel }}</mat-label>
     <input matInput formControlName="playStoreUrl" (blur)="onBlur()" />
+    @if (form.controls.playStoreUrl.hasError('pattern')) {
+      <mat-error>{{ language.t().stringListEditor.invalidUrlError }}</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field class="min-w-0" subscriptSizing="dynamic">
+    <mat-label>{{ language.t().resources.categoryFields.apps.appLanguagesLabel }}</mat-label>
+    <mat-select
+      formControlName="appLanguages"
+      multiple
+      data-testid="app-languages-select"
+      (blur)="onBlur()"
+    >
+      @for (lang of contentLanguages; track lang) {
+        <mat-option [value]="lang">{{ contentLanguageLabels[lang] }}</mat-option>
+      }
+    </mat-select>
+    <mat-hint>{{ language.t().resources.categoryFields.apps.appLanguagesHint }}</mat-hint>
+    @if (form.controls.appLanguages.hasError('required')) {
+      <mat-error>{{ language.t().resources.categoryFields.apps.appLanguagesHint }}</mat-error>
+    }
   </mat-form-field>
 </div>
